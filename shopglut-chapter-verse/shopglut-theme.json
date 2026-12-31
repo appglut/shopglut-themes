@@ -1,0 +1,390 @@
+{
+ "format": 1,
+ "id": "store-fiftythree",
+ "name": "Chapter & Verse",
+ "slug": "shopglut-chapter-verse",
+ "tier": "free",
+ "style": {
+  "accent": "#1f5a6b",
+  "hf": "Lora",
+  "bf": "Work Sans",
+  "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-stripe",
+  "hs-rule"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to basket</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to basket</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#1f5a6b",
+  "bg": "#f5f2ec",
+  "ink": "#1b2629",
+  "hf": "Lora",
+  "bf": "Work Sans"
+ },
+ "designs": [
+  {
+   "id": "t-store-fiftythree-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Chapter & Verse: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "themes/demo-fiftythree/product-03.html",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-fiftythree-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Chapter & Verse: Free delivery meter cart",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "themes/demo-fiftythree/cart-02.html",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fiftythree-cart-pantry-cart-compact-rows",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Chapter & Verse: Pantry cart, compact rows",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "themes/demo-fiftythree/cart-03.html",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "compact",
+    "shipstyle": "cards",
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fiftythree-checkout-numbered-cards-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Chapter & Verse: Numbered cards checkout",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "themes/demo-fiftythree/checkout-02.html",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "address",
+     "shipping",
+     "payment"
+    ],
+    "shipstyle": "cards",
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fiftythree-checkout-delivery-slots-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Chapter & Verse: Delivery slots checkout",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "themes/demo-fiftythree/checkout-03.html",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ],
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fiftythree-my-account-dashboard-with-order-table",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Chapter & Verse: Dashboard with order table",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "themes/demo-fiftythree/my-account-03.html",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "dash": [
+     "hello",
+     "orders",
+     "addresses"
+    ],
+    "layout": "side"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fiftythree-order-complete-parcel-preview",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Chapter & Verse: Parcel preview",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "themes/demo-fiftythree/order-complete-02.html",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "gallery",
+     "totals",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fiftythree-order-complete-market-confirmation-with-reward",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Chapter & Verse: Market confirmation with reward",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "themes/demo-fiftythree/order-complete-03.html",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "reward",
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-fiftythree-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Chapter & Verse: Left filters, three columns",
+   "theme": {
+    "id": "store-fiftythree",
+    "name": "Chapter & Verse"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#1f5a6b",
+    "hf": "Lora",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-fiftythree/product-03.html": "t-store-fiftythree-product-dark-jewellery-spotlight",
+  "themes/demo-fiftythree/cart-02.html": "t-store-fiftythree-cart-free-delivery-meter-cart",
+  "themes/demo-fiftythree/cart-03.html": "t-store-fiftythree-cart-pantry-cart-compact-rows",
+  "themes/demo-fiftythree/checkout-02.html": "t-store-fiftythree-checkout-numbered-cards-checkout",
+  "themes/demo-fiftythree/checkout-03.html": "t-store-fiftythree-checkout-delivery-slots-checkout",
+  "themes/demo-fiftythree/my-account-03.html": "t-store-fiftythree-my-account-dashboard-with-order-table",
+  "themes/demo-fiftythree/order-complete-02.html": "t-store-fiftythree-order-complete-parcel-preview",
+  "themes/demo-fiftythree/order-complete-03.html": "t-store-fiftythree-order-complete-market-confirmation-with-reward",
+  "demo-fiftythree/shop.html": "t-store-fiftythree-shop-left-filters-three-columns",
+  "demo-fiftythree/shop-list.html": "t-store-fiftythree-shop-left-filters-three-columns",
+  "demo-fiftythree/shop-full-width.html": "t-store-fiftythree-shop-left-filters-three-columns",
+  "demo-fiftythree/product-detail.html": "t-store-fiftythree-product-dark-jewellery-spotlight",
+  "demo-fiftythree/product-variable.html": "t-store-fiftythree-product-dark-jewellery-spotlight",
+  "demo-fiftythree/cart.html": "t-store-fiftythree-cart-free-delivery-meter-cart",
+  "demo-fiftythree/checkout.html": "t-store-fiftythree-checkout-numbered-cards-checkout",
+  "demo-fiftythree/my-account.html": "t-store-fiftythree-my-account-dashboard-with-order-table",
+  "demo-fiftythree/account-dashboard.html": "t-store-fiftythree-my-account-dashboard-with-order-table",
+  "demo-fiftythree/order-complete.html": "t-store-fiftythree-order-complete-parcel-preview"
+ }
+}

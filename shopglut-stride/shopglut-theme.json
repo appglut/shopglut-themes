@@ -1,0 +1,400 @@
+{
+ "format": 1,
+ "id": "store-eleven",
+ "name": "Stride",
+ "slug": "shopglut-stride",
+ "tier": "free",
+ "style": {
+  "accent": "#82a020",
+  "hf": "Space Grotesk",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+ },
+ "body_class": [
+  "cs-brutal",
+  "hs-num"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 5,
+   "card": "<article class=\"fc\"><div class=\"media\" style=\"--ar:1\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"></div><h3><a href=\"{{url}}\">{{name}}</a></h3><p class=\"price\">{{price}}</p></article>"
+  },
+  {
+   "count": 8,
+   "card": "<article class=\"card\" data-in=\"w\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to cart</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to cart</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#c6f432",
+  "bg": "#0d0f14",
+  "ink": "#f3f4f6",
+  "hf": "Space Grotesk",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-eleven-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Stride: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "themes/demo-eleven/product-03.html",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-eleven-cart-gift-cart-with-wrap-option",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Stride: Gift cart with wrap option",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "themes/demo-eleven/cart-02.html",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table",
+    "shipstyle": "cards",
+    "extra": [
+     "giftwrap",
+     "note"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eleven-cart-option-store-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Stride: Option store cart",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "themes/demo-eleven/cart-03.html",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "extra": [
+     "note"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eleven-checkout-short-numbered-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Stride: Short numbered checkout",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "themes/demo-eleven/checkout-02.html",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "compact": true,
+    "sections": [
+     "address",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eleven-checkout-flat-numbered-steps",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Stride: Flat numbered steps",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "themes/demo-eleven/checkout-03.html",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eleven-my-account-tile-dashboard",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Stride: Tile dashboard",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "themes/demo-eleven/my-account-03.html",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "dash": [
+     "hello",
+     "tiles",
+     "orders"
+    ],
+    "layout": "side",
+    "navstyle": "card"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eleven-order-complete-soft-title-two-columns",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Stride: Soft title, two columns",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "themes/demo-eleven/order-complete-02.html",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "hero": "card",
+    "layout": "two",
+    "main": [
+     "details",
+     "addresses"
+    ],
+    "aside": [
+     "next",
+     "help"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eleven-order-complete-receipt-with-suggestions",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Stride: Receipt with suggestions",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "themes/demo-eleven/order-complete-03.html",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "hero": "card",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-eleven-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Stride: Left filters, three columns",
+   "theme": {
+    "id": "store-eleven",
+    "name": "Stride"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#82a020",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-eleven/product-03.html": "t-store-eleven-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-eleven/cart-02.html": "t-store-eleven-cart-gift-cart-with-wrap-option",
+  "themes/demo-eleven/cart-03.html": "t-store-eleven-cart-option-store-cart",
+  "themes/demo-eleven/checkout-02.html": "t-store-eleven-checkout-short-numbered-checkout",
+  "themes/demo-eleven/checkout-03.html": "t-store-eleven-checkout-flat-numbered-steps",
+  "themes/demo-eleven/my-account-03.html": "t-store-eleven-my-account-tile-dashboard",
+  "themes/demo-eleven/order-complete-02.html": "t-store-eleven-order-complete-soft-title-two-columns",
+  "themes/demo-eleven/order-complete-03.html": "t-store-eleven-order-complete-receipt-with-suggestions",
+  "demo-eleven/shop.html": "t-store-eleven-shop-left-filters-three-columns",
+  "demo-eleven/shop-list.html": "t-store-eleven-shop-left-filters-three-columns",
+  "demo-eleven/shop-full-width.html": "t-store-eleven-shop-left-filters-three-columns",
+  "demo-eleven/product-detail.html": "t-store-eleven-product-classic-gallery-with-boxed-tabs",
+  "demo-eleven/product-variable.html": "t-store-eleven-product-classic-gallery-with-boxed-tabs",
+  "demo-eleven/cart.html": "t-store-eleven-cart-gift-cart-with-wrap-option",
+  "demo-eleven/checkout.html": "t-store-eleven-checkout-short-numbered-checkout",
+  "demo-eleven/my-account.html": "t-store-eleven-my-account-tile-dashboard",
+  "demo-eleven/account-dashboard.html": "t-store-eleven-my-account-tile-dashboard",
+  "demo-eleven/order-complete.html": "t-store-eleven-order-complete-soft-title-two-columns"
+ }
+}

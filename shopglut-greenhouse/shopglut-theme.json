@@ -1,0 +1,397 @@
+{
+ "format": 1,
+ "id": "store-sixtyone",
+ "name": "Greenhouse",
+ "slug": "shopglut-greenhouse",
+ "tier": "free",
+ "style": {
+  "accent": "#2f9e5b",
+  "hf": "Fredoka",
+  "bf": "Nunito",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-horizontal",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\" data-in=\"leafy-plants\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#2f9e5b",
+  "bg": "#ffffff",
+  "ink": "#16241b",
+  "hf": "Fredoka",
+  "bf": "Nunito"
+ },
+ "designs": [
+  {
+   "id": "t-store-sixtyone-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Greenhouse: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "themes/demo-sixtyone/product-03.html",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-sixtyone-cart-steps-table-and-totals",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Greenhouse: Steps, table and totals",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "themes/demo-sixtyone/cart-02.html",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "below": [
+     "perks",
+     "cross"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-sixtyone-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Greenhouse: Free delivery meter cart",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "themes/demo-sixtyone/cart-03.html",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-sixtyone-checkout-notices-billing-and-order-box",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Greenhouse: Notices, billing and order box",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "themes/demo-sixtyone/checkout-02.html",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login",
+     "code"
+    ],
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-sixtyone-checkout-four-part-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Greenhouse: Four-part checkout",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "themes/demo-sixtyone/checkout-03.html",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-sixtyone-my-account-login-and-register-cards",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Greenhouse: Login and register cards",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "themes/demo-sixtyone/my-account-03.html",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "auth": "two-cards"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-sixtyone-order-complete-details-with-address-column",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Greenhouse: Details with address column",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "themes/demo-sixtyone/order-complete-02.html",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-sixtyone-order-complete-address-column-first",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Greenhouse: Address column first",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "themes/demo-sixtyone/order-complete-03.html",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "tint",
+    "layout": "two-rev",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-sixtyone-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Greenhouse: Left filters, three columns",
+   "theme": {
+    "id": "store-sixtyone",
+    "name": "Greenhouse"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#2f9e5b",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-sixtyone/product-03.html": "t-store-sixtyone-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-sixtyone/cart-02.html": "t-store-sixtyone-cart-steps-table-and-totals",
+  "themes/demo-sixtyone/cart-03.html": "t-store-sixtyone-cart-free-delivery-meter-cart",
+  "themes/demo-sixtyone/checkout-02.html": "t-store-sixtyone-checkout-notices-billing-and-order-box",
+  "themes/demo-sixtyone/checkout-03.html": "t-store-sixtyone-checkout-four-part-checkout",
+  "themes/demo-sixtyone/my-account-03.html": "t-store-sixtyone-my-account-login-and-register-cards",
+  "themes/demo-sixtyone/order-complete-02.html": "t-store-sixtyone-order-complete-details-with-address-column",
+  "themes/demo-sixtyone/order-complete-03.html": "t-store-sixtyone-order-complete-address-column-first",
+  "demo-sixtyone/shop.html": "t-store-sixtyone-shop-left-filters-three-columns",
+  "demo-sixtyone/shop-list.html": "t-store-sixtyone-shop-left-filters-three-columns",
+  "demo-sixtyone/shop-full-width.html": "t-store-sixtyone-shop-left-filters-three-columns",
+  "demo-sixtyone/product-detail.html": "t-store-sixtyone-product-classic-gallery-with-boxed-tabs",
+  "demo-sixtyone/product-variable.html": "t-store-sixtyone-product-classic-gallery-with-boxed-tabs",
+  "demo-sixtyone/cart.html": "t-store-sixtyone-cart-steps-table-and-totals",
+  "demo-sixtyone/checkout.html": "t-store-sixtyone-checkout-notices-billing-and-order-box",
+  "demo-sixtyone/my-account.html": "t-store-sixtyone-my-account-login-and-register-cards",
+  "demo-sixtyone/account-dashboard.html": "t-store-sixtyone-my-account-login-and-register-cards",
+  "demo-sixtyone/order-complete.html": "t-store-sixtyone-order-complete-details-with-address-column"
+ }
+}

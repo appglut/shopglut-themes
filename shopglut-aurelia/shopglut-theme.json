@@ -1,0 +1,385 @@
+{
+ "format": 1,
+ "id": "store-thirtysix",
+ "name": "Aurelia",
+ "slug": "shopglut-aurelia",
+ "tier": "free",
+ "style": {
+  "accent": "#a8834c",
+  "hf": "Playfair Display",
+  "bf": "Lato",
+  "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+ },
+ "body_class": [
+  "cs-minimal",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to bag\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to bag</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to bag\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to bag</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#a8834c",
+  "bg": "#faf8f5",
+  "ink": "#1a1714",
+  "hf": "Playfair Display",
+  "bf": "Lato"
+ },
+ "designs": [
+  {
+   "id": "t-store-thirtysix-product-thumbnails-with-framed-related-items",
+   "kind": "product",
+   "tier": "free",
+   "title": "Aurelia: Thumbnails with framed related items",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "themes/demo-thirtysix/product-03.html",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "underline",
+    "card": "framed",
+    "mid": [
+     "stockbar"
+    ],
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related",
+     "perks"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-thirtysix-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Aurelia: Free delivery meter cart",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "themes/demo-thirtysix/cart-02.html",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-thirtysix-cart-nursery-cart-with-delivery-area",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Aurelia: Nursery cart with delivery area",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "themes/demo-thirtysix/cart-03.html",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table-framed",
+    "below": [],
+    "shipstyle": "cards"
+   },
+   "slots": [
+    "coupon",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-thirtysix-checkout-compact-single-column",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Aurelia: Compact single column",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "themes/demo-thirtysix/checkout-02.html",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "single",
+    "secstyle": "tint",
+    "compact": true,
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-thirtysix-checkout-numbered-cards-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Aurelia: Numbered cards checkout",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "themes/demo-thirtysix/checkout-03.html",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "address",
+     "shipping",
+     "payment"
+    ],
+    "shipstyle": "cards",
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-thirtysix-my-account-centred-tabbed-sign-in",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Aurelia: Centred tabbed sign in",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "themes/demo-thirtysix/my-account-03.html",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "auth": "centre-tabs"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-thirtysix-order-complete-inline-thank-you-bar",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Aurelia: Inline thank-you bar",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "themes/demo-thirtysix/order-complete-02.html",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "inline",
+    "strip": "tint",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "summary",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-thirtysix-order-complete-parcel-preview",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Aurelia: Parcel preview",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "themes/demo-thirtysix/order-complete-03.html",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "gallery",
+     "totals",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-thirtysix-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Aurelia: Left filters, three columns",
+   "theme": {
+    "id": "store-thirtysix",
+    "name": "Aurelia"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#a8834c",
+    "hf": "Playfair Display",
+    "bf": "Lato",
+    "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@400;700;900&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-thirtysix/product-03.html": "t-store-thirtysix-product-thumbnails-with-framed-related-items",
+  "themes/demo-thirtysix/cart-02.html": "t-store-thirtysix-cart-free-delivery-meter-cart",
+  "themes/demo-thirtysix/cart-03.html": "t-store-thirtysix-cart-nursery-cart-with-delivery-area",
+  "themes/demo-thirtysix/checkout-02.html": "t-store-thirtysix-checkout-compact-single-column",
+  "themes/demo-thirtysix/checkout-03.html": "t-store-thirtysix-checkout-numbered-cards-checkout",
+  "themes/demo-thirtysix/my-account-03.html": "t-store-thirtysix-my-account-centred-tabbed-sign-in",
+  "themes/demo-thirtysix/order-complete-02.html": "t-store-thirtysix-order-complete-inline-thank-you-bar",
+  "themes/demo-thirtysix/order-complete-03.html": "t-store-thirtysix-order-complete-parcel-preview",
+  "demo-thirtysix/shop.html": "t-store-thirtysix-shop-left-filters-three-columns",
+  "demo-thirtysix/shop-list.html": "t-store-thirtysix-shop-left-filters-three-columns",
+  "demo-thirtysix/shop-full-width.html": "t-store-thirtysix-shop-left-filters-three-columns",
+  "demo-thirtysix/product-detail.html": "t-store-thirtysix-product-thumbnails-with-framed-related-items",
+  "demo-thirtysix/product-variable.html": "t-store-thirtysix-product-thumbnails-with-framed-related-items",
+  "demo-thirtysix/cart.html": "t-store-thirtysix-cart-free-delivery-meter-cart",
+  "demo-thirtysix/checkout.html": "t-store-thirtysix-checkout-compact-single-column",
+  "demo-thirtysix/my-account.html": "t-store-thirtysix-my-account-centred-tabbed-sign-in",
+  "demo-thirtysix/account-dashboard.html": "t-store-thirtysix-my-account-centred-tabbed-sign-in",
+  "demo-thirtysix/order-complete.html": "t-store-thirtysix-order-complete-inline-thank-you-bar"
+ }
+}

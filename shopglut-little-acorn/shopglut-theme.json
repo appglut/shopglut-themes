@@ -1,0 +1,396 @@
+{
+ "format": 1,
+ "id": "store-fortyone",
+ "name": "Little Acorn",
+ "slug": "shopglut-little-acorn",
+ "tier": "free",
+ "style": {
+  "accent": "#d4721f",
+  "hf": "Fredoka",
+  "bf": "Nunito",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-polaroid",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to basket</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to basket</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#ec7f22",
+  "bg": "#fffaf0",
+  "ink": "#2d2a26",
+  "hf": "Fredoka",
+  "bf": "Nunito"
+ },
+ "designs": [
+  {
+   "id": "t-store-fortyone-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Little Acorn: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "themes/demo-fortyone/product-03.html",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-fortyone-cart-option-store-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Little Acorn: Option store cart",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "themes/demo-fortyone/cart-02.html",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "extra": [
+     "note"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fortyone-cart-gift-cart-with-wrap-option",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Little Acorn: Gift cart with wrap option",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "themes/demo-fortyone/cart-03.html",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table",
+    "shipstyle": "cards",
+    "extra": [
+     "giftwrap",
+     "note"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fortyone-checkout-delivery-slots-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Little Acorn: Delivery slots checkout",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "themes/demo-fortyone/checkout-02.html",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ],
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fortyone-checkout-short-numbered-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Little Acorn: Short numbered checkout",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "themes/demo-fortyone/checkout-03.html",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "compact": true,
+    "sections": [
+     "address",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fortyone-my-account-orders-and-account-details",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Little Acorn: Orders and account details",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "themes/demo-fortyone/my-account-03.html",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "dash": [
+     "hello",
+     "orders",
+     "details"
+    ],
+    "layout": "side",
+    "navstyle": "dark"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fortyone-order-complete-market-confirmation-with-reward",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Little Acorn: Market confirmation with reward",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "themes/demo-fortyone/order-complete-02.html",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "reward",
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fortyone-order-complete-soft-title-two-columns",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Little Acorn: Soft title, two columns",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "themes/demo-fortyone/order-complete-03.html",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "hero": "card",
+    "layout": "two",
+    "main": [
+     "details",
+     "addresses"
+    ],
+    "aside": [
+     "next",
+     "help"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-fortyone-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Little Acorn: Left filters, three columns",
+   "theme": {
+    "id": "store-fortyone",
+    "name": "Little Acorn"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#d4721f",
+    "hf": "Fredoka",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-fortyone/product-03.html": "t-store-fortyone-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-fortyone/cart-02.html": "t-store-fortyone-cart-option-store-cart",
+  "themes/demo-fortyone/cart-03.html": "t-store-fortyone-cart-gift-cart-with-wrap-option",
+  "themes/demo-fortyone/checkout-02.html": "t-store-fortyone-checkout-delivery-slots-checkout",
+  "themes/demo-fortyone/checkout-03.html": "t-store-fortyone-checkout-short-numbered-checkout",
+  "themes/demo-fortyone/my-account-03.html": "t-store-fortyone-my-account-orders-and-account-details",
+  "themes/demo-fortyone/order-complete-02.html": "t-store-fortyone-order-complete-market-confirmation-with-reward",
+  "themes/demo-fortyone/order-complete-03.html": "t-store-fortyone-order-complete-soft-title-two-columns",
+  "demo-fortyone/shop.html": "t-store-fortyone-shop-left-filters-three-columns",
+  "demo-fortyone/shop-list.html": "t-store-fortyone-shop-left-filters-three-columns",
+  "demo-fortyone/shop-full-width.html": "t-store-fortyone-shop-left-filters-three-columns",
+  "demo-fortyone/product-detail.html": "t-store-fortyone-product-classic-gallery-with-boxed-tabs",
+  "demo-fortyone/product-variable.html": "t-store-fortyone-product-classic-gallery-with-boxed-tabs",
+  "demo-fortyone/cart.html": "t-store-fortyone-cart-option-store-cart",
+  "demo-fortyone/checkout.html": "t-store-fortyone-checkout-delivery-slots-checkout",
+  "demo-fortyone/my-account.html": "t-store-fortyone-my-account-orders-and-account-details",
+  "demo-fortyone/account-dashboard.html": "t-store-fortyone-my-account-orders-and-account-details",
+  "demo-fortyone/order-complete.html": "t-store-fortyone-order-complete-market-confirmation-with-reward"
+ }
+}

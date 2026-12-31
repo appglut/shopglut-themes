@@ -1,0 +1,391 @@
+{
+ "format": 1,
+ "id": "store-sixtyfour",
+ "name": "Patio & Co",
+ "slug": "shopglut-patio-co",
+ "tier": "free",
+ "style": {
+  "accent": "#a96a4b",
+  "hf": "Cormorant Garamond",
+  "bf": "Jost",
+  "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-stripe",
+  "hs-rule"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to bag\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to bag</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to bag\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to bag</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#a96a4b",
+  "bg": "#faf7f3",
+  "ink": "#2a2422",
+  "hf": "Cormorant Garamond",
+  "bf": "Jost"
+ },
+ "designs": [
+  {
+   "id": "t-store-sixtyfour-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Patio & Co: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "themes/demo-sixtyfour/product-03.html",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-sixtyfour-cart-option-store-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Patio & Co: Option store cart",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "themes/demo-sixtyfour/cart-02.html",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "extra": [
+     "note"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-sixtyfour-cart-item-cards-with-tinted-summary",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Patio & Co: Item cards with tinted summary",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "themes/demo-sixtyfour/cart-03.html",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "layout": "side",
+    "items": "cards",
+    "sumstyle": "tint",
+    "extra": [
+     "note"
+    ],
+    "card": "overlay"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-sixtyfour-checkout-pill-steps-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Patio & Co: Pill steps checkout",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "themes/demo-sixtyfour/checkout-02.html",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "sumstyle": "tint",
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-sixtyfour-checkout-tinted-panels-numbered",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Patio & Co: Tinted panels, numbered",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "themes/demo-sixtyfour/checkout-03.html",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-sixtyfour-my-account-photo-panel-with-tabs",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Patio & Co: Photo panel with tabs",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "themes/demo-sixtyfour/my-account-03.html",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "auth": "split-photo"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-sixtyfour-order-complete-pantry-confirmation-with-timeline",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Patio & Co: Pantry confirmation with timeline",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "themes/demo-sixtyfour/order-complete-02.html",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "timeline",
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-sixtyfour-order-complete-centred-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Patio & Co: Centred receipt",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "themes/demo-sixtyfour/order-complete-03.html",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-sixtyfour-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Patio & Co: Left filters, three columns",
+   "theme": {
+    "id": "store-sixtyfour",
+    "name": "Patio & Co"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#a96a4b",
+    "hf": "Cormorant Garamond",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-sixtyfour/product-03.html": "t-store-sixtyfour-product-dark-jewellery-spotlight",
+  "themes/demo-sixtyfour/cart-02.html": "t-store-sixtyfour-cart-option-store-cart",
+  "themes/demo-sixtyfour/cart-03.html": "t-store-sixtyfour-cart-item-cards-with-tinted-summary",
+  "themes/demo-sixtyfour/checkout-02.html": "t-store-sixtyfour-checkout-pill-steps-checkout",
+  "themes/demo-sixtyfour/checkout-03.html": "t-store-sixtyfour-checkout-tinted-panels-numbered",
+  "themes/demo-sixtyfour/my-account-03.html": "t-store-sixtyfour-my-account-photo-panel-with-tabs",
+  "themes/demo-sixtyfour/order-complete-02.html": "t-store-sixtyfour-order-complete-pantry-confirmation-with-timeline",
+  "themes/demo-sixtyfour/order-complete-03.html": "t-store-sixtyfour-order-complete-centred-receipt",
+  "demo-sixtyfour/shop.html": "t-store-sixtyfour-shop-left-filters-three-columns",
+  "demo-sixtyfour/shop-list.html": "t-store-sixtyfour-shop-left-filters-three-columns",
+  "demo-sixtyfour/shop-full-width.html": "t-store-sixtyfour-shop-left-filters-three-columns",
+  "demo-sixtyfour/product-detail.html": "t-store-sixtyfour-product-dark-jewellery-spotlight",
+  "demo-sixtyfour/product-variable.html": "t-store-sixtyfour-product-dark-jewellery-spotlight",
+  "demo-sixtyfour/cart.html": "t-store-sixtyfour-cart-option-store-cart",
+  "demo-sixtyfour/checkout.html": "t-store-sixtyfour-checkout-pill-steps-checkout",
+  "demo-sixtyfour/my-account.html": "t-store-sixtyfour-my-account-photo-panel-with-tabs",
+  "demo-sixtyfour/account-dashboard.html": "t-store-sixtyfour-my-account-photo-panel-with-tabs",
+  "demo-sixtyfour/order-complete.html": "t-store-sixtyfour-order-complete-pantry-confirmation-with-timeline"
+ }
+}

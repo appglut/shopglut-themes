@@ -1,0 +1,385 @@
+{
+ "format": 1,
+ "id": "store-thirtytwo",
+ "name": "Glow Theory",
+ "slug": "shopglut-glow-theory",
+ "tier": "free",
+ "style": {
+  "accent": "#5f8a68",
+  "hf": "DM Serif Display",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-split"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\" data-in=\"serums\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#5f8a68",
+  "bg": "#f7f6f2",
+  "ink": "#1f2420",
+  "hf": "DM Serif Display",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-thirtytwo-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Glow Theory: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "themes/demo-thirtytwo/product-03.html",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-thirtytwo-cart-fresh-basket-rows",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Glow Theory: Fresh basket rows",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "themes/demo-thirtytwo/cart-02.html",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "side",
+    "items": "compact",
+    "before": [
+     "freebar-done"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-thirtytwo-cart-split-title-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Glow Theory: Split title cart",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "themes/demo-thirtytwo/cart-03.html",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "layout": "side",
+    "items": "table",
+    "sumstyle": "tint",
+    "card": "overlay"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-thirtytwo-checkout-two-card-payment-grid",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Glow Theory: Two-card payment grid",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "themes/demo-thirtytwo/checkout-02.html",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "code"
+    ],
+    "sections": [
+     "address",
+     "shipping",
+     "payment"
+    ],
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-thirtytwo-checkout-pill-steps-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Glow Theory: Pill steps checkout",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "themes/demo-thirtytwo/checkout-03.html",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "sumstyle": "tint",
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-thirtytwo-my-account-sign-in-with-soft-band",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Glow Theory: Sign in with soft band",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "themes/demo-thirtytwo/my-account-03.html",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "auth": "two-cards"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-thirtytwo-order-complete-narrow-confirmation",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Glow Theory: Narrow confirmation",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "themes/demo-thirtytwo/order-complete-02.html",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-thirtytwo-order-complete-pantry-confirmation-with-timeline",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Glow Theory: Pantry confirmation with timeline",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "themes/demo-thirtytwo/order-complete-03.html",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "timeline",
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-thirtytwo-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Glow Theory: Left filters, three columns",
+   "theme": {
+    "id": "store-thirtytwo",
+    "name": "Glow Theory"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#5f8a68",
+    "hf": "DM Serif Display",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-thirtytwo/product-03.html": "t-store-thirtytwo-product-dark-jewellery-spotlight",
+  "themes/demo-thirtytwo/cart-02.html": "t-store-thirtytwo-cart-fresh-basket-rows",
+  "themes/demo-thirtytwo/cart-03.html": "t-store-thirtytwo-cart-split-title-cart",
+  "themes/demo-thirtytwo/checkout-02.html": "t-store-thirtytwo-checkout-two-card-payment-grid",
+  "themes/demo-thirtytwo/checkout-03.html": "t-store-thirtytwo-checkout-pill-steps-checkout",
+  "themes/demo-thirtytwo/my-account-03.html": "t-store-thirtytwo-my-account-sign-in-with-soft-band",
+  "themes/demo-thirtytwo/order-complete-02.html": "t-store-thirtytwo-order-complete-narrow-confirmation",
+  "themes/demo-thirtytwo/order-complete-03.html": "t-store-thirtytwo-order-complete-pantry-confirmation-with-timeline",
+  "demo-thirtytwo/shop.html": "t-store-thirtytwo-shop-left-filters-three-columns",
+  "demo-thirtytwo/shop-list.html": "t-store-thirtytwo-shop-left-filters-three-columns",
+  "demo-thirtytwo/shop-full-width.html": "t-store-thirtytwo-shop-left-filters-three-columns",
+  "demo-thirtytwo/product-detail.html": "t-store-thirtytwo-product-dark-jewellery-spotlight",
+  "demo-thirtytwo/product-variable.html": "t-store-thirtytwo-product-dark-jewellery-spotlight",
+  "demo-thirtytwo/cart.html": "t-store-thirtytwo-cart-fresh-basket-rows",
+  "demo-thirtytwo/checkout.html": "t-store-thirtytwo-checkout-two-card-payment-grid",
+  "demo-thirtytwo/my-account.html": "t-store-thirtytwo-my-account-sign-in-with-soft-band",
+  "demo-thirtytwo/account-dashboard.html": "t-store-thirtytwo-my-account-sign-in-with-soft-band",
+  "demo-thirtytwo/order-complete.html": "t-store-thirtytwo-order-complete-narrow-confirmation"
+ }
+}

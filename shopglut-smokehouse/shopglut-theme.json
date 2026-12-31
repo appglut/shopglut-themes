@@ -1,0 +1,397 @@
+{
+ "format": 1,
+ "id": "store-eight",
+ "name": "Smokehouse",
+ "slug": "shopglut-smokehouse",
+ "tier": "free",
+ "style": {
+  "accent": "#e8391d",
+  "hf": "Outfit",
+  "bf": "Nunito",
+  "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-horizontal",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"mrow\" data-in=\"bu\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><div class=\"mi\"><div class=\"mt\"><h3><a href=\"{{url}}\">{{name}}</a></h3><i class=\"dots\"></i><b>{{price}}</b></div><div class=\"mf\"><span>{{cat}}</span><a class=\"add\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-plus\"></i> Add</a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#e8391d",
+  "bg": "#ffffff",
+  "ink": "#111827",
+  "hf": "Outfit",
+  "bf": "Nunito"
+ },
+ "designs": [
+  {
+   "id": "t-store-eight-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Smokehouse: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "themes/demo-eight/product-03.html",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-eight-cart-steps-table-and-totals",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Smokehouse: Steps, table and totals",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "themes/demo-eight/cart-02.html",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "below": [
+     "perks",
+     "cross"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eight-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Smokehouse: Free delivery meter cart",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "themes/demo-eight/cart-03.html",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eight-checkout-notices-billing-and-order-box",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Smokehouse: Notices, billing and order box",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "themes/demo-eight/checkout-02.html",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login",
+     "code"
+    ],
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eight-checkout-four-part-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Smokehouse: Four-part checkout",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "themes/demo-eight/checkout-03.html",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eight-my-account-login-and-register-cards",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Smokehouse: Login and register cards",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "themes/demo-eight/my-account-03.html",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "auth": "two-cards"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eight-order-complete-details-with-address-column",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Smokehouse: Details with address column",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "themes/demo-eight/order-complete-02.html",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eight-order-complete-address-column-first",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Smokehouse: Address column first",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "themes/demo-eight/order-complete-03.html",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "tint",
+    "layout": "two-rev",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-eight-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Smokehouse: Left filters, three columns",
+   "theme": {
+    "id": "store-eight",
+    "name": "Smokehouse"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#e8391d",
+    "hf": "Outfit",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-eight/product-03.html": "t-store-eight-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-eight/cart-02.html": "t-store-eight-cart-steps-table-and-totals",
+  "themes/demo-eight/cart-03.html": "t-store-eight-cart-free-delivery-meter-cart",
+  "themes/demo-eight/checkout-02.html": "t-store-eight-checkout-notices-billing-and-order-box",
+  "themes/demo-eight/checkout-03.html": "t-store-eight-checkout-four-part-checkout",
+  "themes/demo-eight/my-account-03.html": "t-store-eight-my-account-login-and-register-cards",
+  "themes/demo-eight/order-complete-02.html": "t-store-eight-order-complete-details-with-address-column",
+  "themes/demo-eight/order-complete-03.html": "t-store-eight-order-complete-address-column-first",
+  "demo-eight/shop.html": "t-store-eight-shop-left-filters-three-columns",
+  "demo-eight/shop-list.html": "t-store-eight-shop-left-filters-three-columns",
+  "demo-eight/shop-full-width.html": "t-store-eight-shop-left-filters-three-columns",
+  "demo-eight/product-detail.html": "t-store-eight-product-classic-gallery-with-boxed-tabs",
+  "demo-eight/product-variable.html": "t-store-eight-product-classic-gallery-with-boxed-tabs",
+  "demo-eight/cart.html": "t-store-eight-cart-steps-table-and-totals",
+  "demo-eight/checkout.html": "t-store-eight-checkout-notices-billing-and-order-box",
+  "demo-eight/my-account.html": "t-store-eight-my-account-login-and-register-cards",
+  "demo-eight/account-dashboard.html": "t-store-eight-my-account-login-and-register-cards",
+  "demo-eight/order-complete.html": "t-store-eight-order-complete-details-with-address-column"
+ }
+}
