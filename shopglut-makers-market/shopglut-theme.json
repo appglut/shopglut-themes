@@ -1,0 +1,385 @@
+{
+ "format": 1,
+ "id": "store-eightynine",
+ "name": "Makers Market",
+ "slug": "shopglut-makers-market",
+ "tier": "free",
+ "style": {
+  "accent": "#e2582c",
+  "hf": "Bricolage Grotesque",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-bordered",
+  "hs-num"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to cart</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to cart</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#e2582c",
+  "bg": "#ffffff",
+  "ink": "#1b1a17",
+  "hf": "Bricolage Grotesque",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-eightynine-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Makers Market: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "themes/demo-eightynine/product-03.html",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-eightynine-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Makers Market: Free delivery meter cart",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "themes/demo-eightynine/cart-02.html",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eightynine-cart-stacked-totals-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Makers Market: Stacked totals cart",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "themes/demo-eightynine/cart-03.html",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "layout": "stacked",
+    "items": "table",
+    "sumstyle": "tint",
+    "card": "overlay"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eightynine-checkout-tinted-panels-numbered",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Makers Market: Tinted panels, numbered",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "themes/demo-eightynine/checkout-02.html",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eightynine-checkout-compact-single-column",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Makers Market: Compact single column",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "themes/demo-eightynine/checkout-03.html",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "single",
+    "secstyle": "tint",
+    "compact": true,
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eightynine-my-account-single-login-card",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Makers Market: Single login card",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "themes/demo-eightynine/my-account-03.html",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "auth": "centre-login"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eightynine-order-complete-centred-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Makers Market: Centred receipt",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "themes/demo-eightynine/order-complete-02.html",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eightynine-order-complete-inline-thank-you-bar",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Makers Market: Inline thank-you bar",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "themes/demo-eightynine/order-complete-03.html",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "inline",
+    "strip": "tint",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "summary",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-eightynine-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Makers Market: Left filters, three columns",
+   "theme": {
+    "id": "store-eightynine",
+    "name": "Makers Market"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#e2582c",
+    "hf": "Bricolage Grotesque",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-eightynine/product-03.html": "t-store-eightynine-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-eightynine/cart-02.html": "t-store-eightynine-cart-free-delivery-meter-cart",
+  "themes/demo-eightynine/cart-03.html": "t-store-eightynine-cart-stacked-totals-cart",
+  "themes/demo-eightynine/checkout-02.html": "t-store-eightynine-checkout-tinted-panels-numbered",
+  "themes/demo-eightynine/checkout-03.html": "t-store-eightynine-checkout-compact-single-column",
+  "themes/demo-eightynine/my-account-03.html": "t-store-eightynine-my-account-single-login-card",
+  "themes/demo-eightynine/order-complete-02.html": "t-store-eightynine-order-complete-centred-receipt",
+  "themes/demo-eightynine/order-complete-03.html": "t-store-eightynine-order-complete-inline-thank-you-bar",
+  "demo-eightynine/shop.html": "t-store-eightynine-shop-left-filters-three-columns",
+  "demo-eightynine/shop-list.html": "t-store-eightynine-shop-left-filters-three-columns",
+  "demo-eightynine/shop-full-width.html": "t-store-eightynine-shop-left-filters-three-columns",
+  "demo-eightynine/product-detail.html": "t-store-eightynine-product-classic-gallery-with-boxed-tabs",
+  "demo-eightynine/product-variable.html": "t-store-eightynine-product-classic-gallery-with-boxed-tabs",
+  "demo-eightynine/cart.html": "t-store-eightynine-cart-free-delivery-meter-cart",
+  "demo-eightynine/checkout.html": "t-store-eightynine-checkout-tinted-panels-numbered",
+  "demo-eightynine/my-account.html": "t-store-eightynine-my-account-single-login-card",
+  "demo-eightynine/account-dashboard.html": "t-store-eightynine-my-account-single-login-card",
+  "demo-eightynine/order-complete.html": "t-store-eightynine-order-complete-centred-receipt"
+ }
+}

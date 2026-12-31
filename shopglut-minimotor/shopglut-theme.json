@@ -1,0 +1,397 @@
+{
+ "format": 1,
+ "id": "store-fortyfour",
+ "name": "Minimotor",
+ "slug": "shopglut-minimotor",
+ "tier": "free",
+ "style": {
+  "accent": "#e5383b",
+  "hf": "Lexend",
+  "bf": "Nunito",
+  "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-stripe",
+  "hs-num"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#e5383b",
+  "bg": "#f6f8fb",
+  "ink": "#141a2b",
+  "hf": "Lexend",
+  "bf": "Nunito"
+ },
+ "designs": [
+  {
+   "id": "t-store-fortyfour-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Minimotor: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "themes/demo-fortyfour/product-03.html",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-fortyfour-cart-cart-with-saved-items",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Minimotor: Cart with saved items",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "themes/demo-fortyfour/cart-02.html",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "sumstyle": "tint",
+    "below": [
+     "cross",
+     "wishlist"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fortyfour-cart-fresh-basket-rows",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Minimotor: Fresh basket rows",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "themes/demo-fortyfour/cart-03.html",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "side",
+    "items": "compact",
+    "before": [
+     "freebar-done"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fortyfour-checkout-flat-checkout-with-notes",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Minimotor: Flat checkout with notes",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "themes/demo-fortyfour/checkout-02.html",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fortyfour-checkout-market-checkout-with-free-delivery",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Minimotor: Market checkout with free delivery",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "themes/demo-fortyfour/checkout-03.html",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "side",
+    "before": [
+     "freebar"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fortyfour-my-account-top-tab-dashboard",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Minimotor: Top tab dashboard",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "themes/demo-fortyfour/my-account-03.html",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "dash": [
+     "hello",
+     "orders"
+    ],
+    "layout": "top"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fortyfour-order-complete-receipt-with-perks",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Minimotor: Receipt with perks",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "themes/demo-fortyfour/order-complete-02.html",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "hero": "centre",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "addresses",
+     "buttons",
+     "perks"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fortyfour-order-complete-create-account-prompt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Minimotor: Create-account prompt",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "themes/demo-fortyfour/order-complete-03.html",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "details",
+     "account",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-fortyfour-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Minimotor: Left filters, three columns",
+   "theme": {
+    "id": "store-fortyfour",
+    "name": "Minimotor"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#e5383b",
+    "hf": "Lexend",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-fortyfour/product-03.html": "t-store-fortyfour-product-dark-jewellery-spotlight",
+  "themes/demo-fortyfour/cart-02.html": "t-store-fortyfour-cart-cart-with-saved-items",
+  "themes/demo-fortyfour/cart-03.html": "t-store-fortyfour-cart-fresh-basket-rows",
+  "themes/demo-fortyfour/checkout-02.html": "t-store-fortyfour-checkout-flat-checkout-with-notes",
+  "themes/demo-fortyfour/checkout-03.html": "t-store-fortyfour-checkout-market-checkout-with-free-delivery",
+  "themes/demo-fortyfour/my-account-03.html": "t-store-fortyfour-my-account-top-tab-dashboard",
+  "themes/demo-fortyfour/order-complete-02.html": "t-store-fortyfour-order-complete-receipt-with-perks",
+  "themes/demo-fortyfour/order-complete-03.html": "t-store-fortyfour-order-complete-create-account-prompt",
+  "demo-fortyfour/shop.html": "t-store-fortyfour-shop-left-filters-three-columns",
+  "demo-fortyfour/shop-list.html": "t-store-fortyfour-shop-left-filters-three-columns",
+  "demo-fortyfour/shop-full-width.html": "t-store-fortyfour-shop-left-filters-three-columns",
+  "demo-fortyfour/product-detail.html": "t-store-fortyfour-product-dark-jewellery-spotlight",
+  "demo-fortyfour/product-variable.html": "t-store-fortyfour-product-dark-jewellery-spotlight",
+  "demo-fortyfour/cart.html": "t-store-fortyfour-cart-cart-with-saved-items",
+  "demo-fortyfour/checkout.html": "t-store-fortyfour-checkout-flat-checkout-with-notes",
+  "demo-fortyfour/my-account.html": "t-store-fortyfour-my-account-top-tab-dashboard",
+  "demo-fortyfour/account-dashboard.html": "t-store-fortyfour-my-account-top-tab-dashboard",
+  "demo-fortyfour/order-complete.html": "t-store-fortyfour-order-complete-receipt-with-perks"
+ }
+}

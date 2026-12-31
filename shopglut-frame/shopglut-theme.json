@@ -1,0 +1,403 @@
+{
+ "format": 1,
+ "id": "store-twentyfive",
+ "name": "Frame",
+ "slug": "shopglut-frame",
+ "tier": "free",
+ "style": {
+  "accent": "#c2331d",
+  "hf": "Manrope",
+  "bf": "Manrope",
+  "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-stripe",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to cart</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to cart</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#c2331d",
+  "bg": "#fafaf8",
+  "ink": "#161616",
+  "hf": "Manrope",
+  "bf": "Manrope"
+ },
+ "designs": [
+  {
+   "id": "t-store-twentyfive-product-thumbnails-with-framed-related-items",
+   "kind": "product",
+   "tier": "free",
+   "title": "Frame: Thumbnails with framed related items",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "themes/demo-twentyfive/product-03.html",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "underline",
+    "card": "framed",
+    "mid": [
+     "stockbar"
+    ],
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related",
+     "perks"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-twentyfive-cart-option-store-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Frame: Option store cart",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "themes/demo-twentyfive/cart-02.html",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "extra": [
+     "note"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-twentyfive-cart-cart-with-saved-items",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Frame: Cart with saved items",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "themes/demo-twentyfive/cart-03.html",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "sumstyle": "tint",
+    "below": [
+     "cross",
+     "wishlist"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-twentyfive-checkout-flat-numbered-steps",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Frame: Flat numbered steps",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "themes/demo-twentyfive/checkout-02.html",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-twentyfive-checkout-flat-checkout-with-notes",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Frame: Flat checkout with notes",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "themes/demo-twentyfive/checkout-03.html",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-twentyfive-my-account-account-details-form",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Frame: Account details form",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "themes/demo-twentyfive/my-account-03.html",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "dash": [
+     "details",
+     "addresses"
+    ],
+    "layout": "side"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-twentyfive-order-complete-receipt-with-suggestions",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Frame: Receipt with suggestions",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "themes/demo-twentyfive/order-complete-02.html",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "hero": "card",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-twentyfive-order-complete-receipt-with-perks",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Frame: Receipt with perks",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "themes/demo-twentyfive/order-complete-03.html",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "hero": "centre",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "addresses",
+     "buttons",
+     "perks"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-twentyfive-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Frame: Left filters, three columns",
+   "theme": {
+    "id": "store-twentyfive",
+    "name": "Frame"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#c2331d",
+    "hf": "Manrope",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-twentyfive/product-03.html": "t-store-twentyfive-product-thumbnails-with-framed-related-items",
+  "themes/demo-twentyfive/cart-02.html": "t-store-twentyfive-cart-option-store-cart",
+  "themes/demo-twentyfive/cart-03.html": "t-store-twentyfive-cart-cart-with-saved-items",
+  "themes/demo-twentyfive/checkout-02.html": "t-store-twentyfive-checkout-flat-numbered-steps",
+  "themes/demo-twentyfive/checkout-03.html": "t-store-twentyfive-checkout-flat-checkout-with-notes",
+  "themes/demo-twentyfive/my-account-03.html": "t-store-twentyfive-my-account-account-details-form",
+  "themes/demo-twentyfive/order-complete-02.html": "t-store-twentyfive-order-complete-receipt-with-suggestions",
+  "themes/demo-twentyfive/order-complete-03.html": "t-store-twentyfive-order-complete-receipt-with-perks",
+  "demo-twentyfive/shop.html": "t-store-twentyfive-shop-left-filters-three-columns",
+  "demo-twentyfive/shop-list.html": "t-store-twentyfive-shop-left-filters-three-columns",
+  "demo-twentyfive/shop-full-width.html": "t-store-twentyfive-shop-left-filters-three-columns",
+  "demo-twentyfive/product-detail.html": "t-store-twentyfive-product-thumbnails-with-framed-related-items",
+  "demo-twentyfive/product-variable.html": "t-store-twentyfive-product-thumbnails-with-framed-related-items",
+  "demo-twentyfive/cart.html": "t-store-twentyfive-cart-option-store-cart",
+  "demo-twentyfive/checkout.html": "t-store-twentyfive-checkout-flat-numbered-steps",
+  "demo-twentyfive/my-account.html": "t-store-twentyfive-my-account-account-details-form",
+  "demo-twentyfive/account-dashboard.html": "t-store-twentyfive-my-account-account-details-form",
+  "demo-twentyfive/order-complete.html": "t-store-twentyfive-order-complete-receipt-with-suggestions"
+ }
+}

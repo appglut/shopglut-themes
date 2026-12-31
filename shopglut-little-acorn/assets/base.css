@@ -5,6 +5,8 @@ body.sgwt { margin: 0; }
 .sgwt-main { display: block; min-height: 40vh; }
 .sgwt-page { max-width: 1120px; margin: 0 auto; padding: 32px 20px 56px; }
 .sgwt-page img { max-width: 100%; height: auto; }
+.sgwt-comments input:not([type=checkbox]):not([type=submit]), .sgwt-comments textarea { display: block; width: 100%; max-width: 560px; box-sizing: border-box; padding: 10px 12px; border: 1px solid #c9ccd1; border-radius: 6px; font: inherit; }
+.sgwt-comments .comment-list { padding-left: 20px; }
 .sgt-scope .sgwt-count:empty { display: none; }
 /* A product rail clips what sits inside it, the hidden price texts of WooCommerce included (they widened the page). */
 .sgt-scope .scroll { position: relative; }
@@ -34,10 +36,11 @@ body.sgwt { margin: 0; }
 .mt>.sgwt-card-badges{margin:0;flex:none}
 /* Phones: a cart button beside the wishlist and search icons keeps its icon and number only, so the header fits. */
 @media (max-width:560px){
-.sgt-scope .hIr>.btn[href]{font-size:0;gap:0;padding:0 11px;min-height:42px;display:inline-flex;align-items:center}
+.sgt-scope .hIr>.btn[href]{font-size:0;gap:0;padding:0 7px;min-height:42px;display:inline-flex;align-items:center}
 .sgt-scope .hI{gap:6px}
 .sgt-scope .hIr{gap:4px}
 .sgt-scope .hIr>.btn[href] i{font-size:16px;margin:0}
+.sgt-scope .hIr>.btn[href] .sgwt-btn-count{margin-left:4px;padding:0 5px}
 .sgt-scope .hIr .sgwt-wishlist-spot,.sgt-scope .hIr .sgwt-account-spot{margin-right:0}
 }
 /* The smallest phones: the name and the icons fit without the logo's square. */

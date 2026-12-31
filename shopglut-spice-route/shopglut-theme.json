@@ -1,0 +1,399 @@
+{
+ "format": 1,
+ "id": "store-seventyfour",
+ "name": "Spice Route",
+ "slug": "shopglut-spice-route",
+ "tier": "free",
+ "style": {
+  "accent": "#c2410c",
+  "hf": "Syne",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-stripe",
+  "hs-num"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#c2410c",
+  "bg": "#fbf6ef",
+  "ink": "#22150f",
+  "hf": "Syne",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-seventyfour-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Spice Route: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "themes/demo-seventyfour/product-03.html",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-seventyfour-cart-gift-cart-with-wrap-option",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Spice Route: Gift cart with wrap option",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "themes/demo-seventyfour/cart-02.html",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table",
+    "shipstyle": "cards",
+    "extra": [
+     "giftwrap",
+     "note"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-seventyfour-cart-option-store-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Spice Route: Option store cart",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "themes/demo-seventyfour/cart-03.html",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "extra": [
+     "note"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-seventyfour-checkout-short-numbered-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Spice Route: Short numbered checkout",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "themes/demo-seventyfour/checkout-02.html",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "compact": true,
+    "sections": [
+     "address",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-seventyfour-checkout-flat-numbered-steps",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Spice Route: Flat numbered steps",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "themes/demo-seventyfour/checkout-03.html",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-seventyfour-my-account-tile-dashboard",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Spice Route: Tile dashboard",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "themes/demo-seventyfour/my-account-03.html",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "dash": [
+     "hello",
+     "tiles",
+     "orders"
+    ],
+    "layout": "side",
+    "navstyle": "card"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-seventyfour-order-complete-soft-title-two-columns",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Spice Route: Soft title, two columns",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "themes/demo-seventyfour/order-complete-02.html",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "hero": "card",
+    "layout": "two",
+    "main": [
+     "details",
+     "addresses"
+    ],
+    "aside": [
+     "next",
+     "help"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-seventyfour-order-complete-receipt-with-suggestions",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Spice Route: Receipt with suggestions",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "themes/demo-seventyfour/order-complete-03.html",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "hero": "card",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-seventyfour-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Spice Route: Left filters, three columns",
+   "theme": {
+    "id": "store-seventyfour",
+    "name": "Spice Route"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#c2410c",
+    "hf": "Syne",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-seventyfour/product-03.html": "t-store-seventyfour-product-dark-jewellery-spotlight",
+  "themes/demo-seventyfour/cart-02.html": "t-store-seventyfour-cart-gift-cart-with-wrap-option",
+  "themes/demo-seventyfour/cart-03.html": "t-store-seventyfour-cart-option-store-cart",
+  "themes/demo-seventyfour/checkout-02.html": "t-store-seventyfour-checkout-short-numbered-checkout",
+  "themes/demo-seventyfour/checkout-03.html": "t-store-seventyfour-checkout-flat-numbered-steps",
+  "themes/demo-seventyfour/my-account-03.html": "t-store-seventyfour-my-account-tile-dashboard",
+  "themes/demo-seventyfour/order-complete-02.html": "t-store-seventyfour-order-complete-soft-title-two-columns",
+  "themes/demo-seventyfour/order-complete-03.html": "t-store-seventyfour-order-complete-receipt-with-suggestions",
+  "demo-seventyfour/shop.html": "t-store-seventyfour-shop-left-filters-three-columns",
+  "demo-seventyfour/shop-list.html": "t-store-seventyfour-shop-left-filters-three-columns",
+  "demo-seventyfour/shop-full-width.html": "t-store-seventyfour-shop-left-filters-three-columns",
+  "demo-seventyfour/product-detail.html": "t-store-seventyfour-product-dark-jewellery-spotlight",
+  "demo-seventyfour/product-variable.html": "t-store-seventyfour-product-dark-jewellery-spotlight",
+  "demo-seventyfour/cart.html": "t-store-seventyfour-cart-gift-cart-with-wrap-option",
+  "demo-seventyfour/checkout.html": "t-store-seventyfour-checkout-short-numbered-checkout",
+  "demo-seventyfour/my-account.html": "t-store-seventyfour-my-account-tile-dashboard",
+  "demo-seventyfour/account-dashboard.html": "t-store-seventyfour-my-account-tile-dashboard",
+  "demo-seventyfour/order-complete.html": "t-store-seventyfour-order-complete-soft-title-two-columns"
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "format": 1,
+ "id": "store-seventyone",
+ "name": "Meadow & Comb",
+ "slug": "shopglut-meadow-comb",
+ "tier": "free",
+ "style": {
+  "accent": "#bb7c10",
+  "hf": "Fraunces",
+  "bf": "Mulish",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-minimal",
+  "hs-rule"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to basket</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to basket</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#d08a12",
+  "bg": "#fdf8ee",
+  "ink": "#2b2214",
+  "hf": "Fraunces",
+  "bf": "Mulish"
+ },
+ "designs": [
+  {
+   "id": "t-store-seventyone-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Meadow & Comb: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "themes/demo-seventyone/product-03.html",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-seventyone-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Meadow & Comb: Free delivery meter cart",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "themes/demo-seventyone/cart-02.html",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-seventyone-cart-nursery-cart-with-delivery-area",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Meadow & Comb: Nursery cart with delivery area",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "themes/demo-seventyone/cart-03.html",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table-framed",
+    "below": [],
+    "shipstyle": "cards"
+   },
+   "slots": [
+    "coupon",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-seventyone-checkout-compact-single-column",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Meadow & Comb: Compact single column",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "themes/demo-seventyone/checkout-02.html",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "single",
+    "secstyle": "tint",
+    "compact": true,
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-seventyone-checkout-numbered-cards-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Meadow & Comb: Numbered cards checkout",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "themes/demo-seventyone/checkout-03.html",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "address",
+     "shipping",
+     "payment"
+    ],
+    "shipstyle": "cards",
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-seventyone-my-account-centred-tabbed-sign-in",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Meadow & Comb: Centred tabbed sign in",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "themes/demo-seventyone/my-account-03.html",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "auth": "centre-tabs"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-seventyone-order-complete-inline-thank-you-bar",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Meadow & Comb: Inline thank-you bar",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "themes/demo-seventyone/order-complete-02.html",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "inline",
+    "strip": "tint",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "summary",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-seventyone-order-complete-parcel-preview",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Meadow & Comb: Parcel preview",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "themes/demo-seventyone/order-complete-03.html",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "gallery",
+     "totals",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-seventyone-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Meadow & Comb: Left filters, three columns",
+   "theme": {
+    "id": "store-seventyone",
+    "name": "Meadow & Comb"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#bb7c10",
+    "hf": "Fraunces",
+    "bf": "Mulish",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Mulish:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-seventyone/product-03.html": "t-store-seventyone-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-seventyone/cart-02.html": "t-store-seventyone-cart-free-delivery-meter-cart",
+  "themes/demo-seventyone/cart-03.html": "t-store-seventyone-cart-nursery-cart-with-delivery-area",
+  "themes/demo-seventyone/checkout-02.html": "t-store-seventyone-checkout-compact-single-column",
+  "themes/demo-seventyone/checkout-03.html": "t-store-seventyone-checkout-numbered-cards-checkout",
+  "themes/demo-seventyone/my-account-03.html": "t-store-seventyone-my-account-centred-tabbed-sign-in",
+  "themes/demo-seventyone/order-complete-02.html": "t-store-seventyone-order-complete-inline-thank-you-bar",
+  "themes/demo-seventyone/order-complete-03.html": "t-store-seventyone-order-complete-parcel-preview",
+  "demo-seventyone/shop.html": "t-store-seventyone-shop-left-filters-three-columns",
+  "demo-seventyone/shop-list.html": "t-store-seventyone-shop-left-filters-three-columns",
+  "demo-seventyone/shop-full-width.html": "t-store-seventyone-shop-left-filters-three-columns",
+  "demo-seventyone/product-detail.html": "t-store-seventyone-product-classic-gallery-with-boxed-tabs",
+  "demo-seventyone/product-variable.html": "t-store-seventyone-product-classic-gallery-with-boxed-tabs",
+  "demo-seventyone/cart.html": "t-store-seventyone-cart-free-delivery-meter-cart",
+  "demo-seventyone/checkout.html": "t-store-seventyone-checkout-compact-single-column",
+  "demo-seventyone/my-account.html": "t-store-seventyone-my-account-centred-tabbed-sign-in",
+  "demo-seventyone/account-dashboard.html": "t-store-seventyone-my-account-centred-tabbed-sign-in",
+  "demo-seventyone/order-complete.html": "t-store-seventyone-order-complete-inline-thank-you-bar"
+ }
+}

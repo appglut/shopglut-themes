@@ -1,0 +1,396 @@
+{
+ "format": 1,
+ "id": "store-thirtyone",
+ "name": "Maison Rouge",
+ "slug": "shopglut-maison-rouge",
+ "tier": "free",
+ "style": {
+  "accent": "#a3123a",
+  "hf": "Italiana",
+  "bf": "Jost",
+  "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-minimal",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to bag\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to bag</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to bag\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to bag</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#a3123a",
+  "bg": "#fbf5f3",
+  "ink": "#1c1214",
+  "hf": "Italiana",
+  "bf": "Jost"
+ },
+ "designs": [
+  {
+   "id": "t-store-thirtyone-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Maison Rouge: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "themes/demo-thirtyone/product-03.html",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-thirtyone-cart-gift-cart-with-wrap-option",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Maison Rouge: Gift cart with wrap option",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "themes/demo-thirtyone/cart-02.html",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table",
+    "shipstyle": "cards",
+    "extra": [
+     "giftwrap",
+     "note"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-thirtyone-cart-option-store-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Maison Rouge: Option store cart",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "themes/demo-thirtyone/cart-03.html",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "extra": [
+     "note"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-thirtyone-checkout-short-numbered-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Maison Rouge: Short numbered checkout",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "themes/demo-thirtyone/checkout-02.html",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "compact": true,
+    "sections": [
+     "address",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-thirtyone-checkout-flat-numbered-steps",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Maison Rouge: Flat numbered steps",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "themes/demo-thirtyone/checkout-03.html",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-thirtyone-my-account-tile-dashboard",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Maison Rouge: Tile dashboard",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "themes/demo-thirtyone/my-account-03.html",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "dash": [
+     "hello",
+     "tiles",
+     "orders"
+    ],
+    "layout": "side",
+    "navstyle": "card"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-thirtyone-order-complete-soft-title-two-columns",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Maison Rouge: Soft title, two columns",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "themes/demo-thirtyone/order-complete-02.html",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "hero": "card",
+    "layout": "two",
+    "main": [
+     "details",
+     "addresses"
+    ],
+    "aside": [
+     "next",
+     "help"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-thirtyone-order-complete-receipt-with-suggestions",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Maison Rouge: Receipt with suggestions",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "themes/demo-thirtyone/order-complete-03.html",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "hero": "card",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-thirtyone-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Maison Rouge: Left filters, three columns",
+   "theme": {
+    "id": "store-thirtyone",
+    "name": "Maison Rouge"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#a3123a",
+    "hf": "Italiana",
+    "bf": "Jost",
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-thirtyone/product-03.html": "t-store-thirtyone-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-thirtyone/cart-02.html": "t-store-thirtyone-cart-gift-cart-with-wrap-option",
+  "themes/demo-thirtyone/cart-03.html": "t-store-thirtyone-cart-option-store-cart",
+  "themes/demo-thirtyone/checkout-02.html": "t-store-thirtyone-checkout-short-numbered-checkout",
+  "themes/demo-thirtyone/checkout-03.html": "t-store-thirtyone-checkout-flat-numbered-steps",
+  "themes/demo-thirtyone/my-account-03.html": "t-store-thirtyone-my-account-tile-dashboard",
+  "themes/demo-thirtyone/order-complete-02.html": "t-store-thirtyone-order-complete-soft-title-two-columns",
+  "themes/demo-thirtyone/order-complete-03.html": "t-store-thirtyone-order-complete-receipt-with-suggestions",
+  "demo-thirtyone/shop.html": "t-store-thirtyone-shop-left-filters-three-columns",
+  "demo-thirtyone/shop-list.html": "t-store-thirtyone-shop-left-filters-three-columns",
+  "demo-thirtyone/shop-full-width.html": "t-store-thirtyone-shop-left-filters-three-columns",
+  "demo-thirtyone/product-detail.html": "t-store-thirtyone-product-classic-gallery-with-boxed-tabs",
+  "demo-thirtyone/product-variable.html": "t-store-thirtyone-product-classic-gallery-with-boxed-tabs",
+  "demo-thirtyone/cart.html": "t-store-thirtyone-cart-gift-cart-with-wrap-option",
+  "demo-thirtyone/checkout.html": "t-store-thirtyone-checkout-short-numbered-checkout",
+  "demo-thirtyone/my-account.html": "t-store-thirtyone-my-account-tile-dashboard",
+  "demo-thirtyone/account-dashboard.html": "t-store-thirtyone-my-account-tile-dashboard",
+  "demo-thirtyone/order-complete.html": "t-store-thirtyone-order-complete-soft-title-two-columns"
+ }
+}

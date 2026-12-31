@@ -1,0 +1,397 @@
+{
+ "format": 1,
+ "id": "store-sixtytwo",
+ "name": "Terra & Pot",
+ "slug": "shopglut-terra-pot",
+ "tier": "free",
+ "style": {
+  "accent": "#b25b35",
+  "hf": "Gloock",
+  "bf": "DM Sans",
+  "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-circle",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#b25b35",
+  "bg": "#fbf6f1",
+  "ink": "#2a1f19",
+  "hf": "Gloock",
+  "bf": "DM Sans"
+ },
+ "designs": [
+  {
+   "id": "t-store-sixtytwo-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Terra & Pot: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "themes/demo-sixtytwo/product-03.html",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-sixtytwo-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Terra & Pot: Free delivery meter cart",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "themes/demo-sixtytwo/cart-02.html",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-sixtytwo-cart-gift-cart-with-wrap-option",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Terra & Pot: Gift cart with wrap option",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "themes/demo-sixtytwo/cart-03.html",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table",
+    "shipstyle": "cards",
+    "extra": [
+     "giftwrap",
+     "note"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-sixtytwo-checkout-delivery-slots-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Terra & Pot: Delivery slots checkout",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "themes/demo-sixtytwo/checkout-02.html",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ],
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-sixtytwo-checkout-short-numbered-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Terra & Pot: Short numbered checkout",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "themes/demo-sixtytwo/checkout-03.html",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "compact": true,
+    "sections": [
+     "address",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-sixtytwo-my-account-orders-and-account-details",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Terra & Pot: Orders and account details",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "themes/demo-sixtytwo/my-account-03.html",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "dash": [
+     "hello",
+     "orders",
+     "details"
+    ],
+    "layout": "side",
+    "navstyle": "dark"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-sixtytwo-order-complete-market-confirmation-with-reward",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Terra & Pot: Market confirmation with reward",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "themes/demo-sixtytwo/order-complete-02.html",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "reward",
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-sixtytwo-order-complete-soft-title-two-columns",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Terra & Pot: Soft title, two columns",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "themes/demo-sixtytwo/order-complete-03.html",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "hero": "card",
+    "layout": "two",
+    "main": [
+     "details",
+     "addresses"
+    ],
+    "aside": [
+     "next",
+     "help"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-sixtytwo-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Terra & Pot: Left filters, three columns",
+   "theme": {
+    "id": "store-sixtytwo",
+    "name": "Terra & Pot"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#b25b35",
+    "hf": "Gloock",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-sixtytwo/product-03.html": "t-store-sixtytwo-product-dark-jewellery-spotlight",
+  "themes/demo-sixtytwo/cart-02.html": "t-store-sixtytwo-cart-free-delivery-meter-cart",
+  "themes/demo-sixtytwo/cart-03.html": "t-store-sixtytwo-cart-gift-cart-with-wrap-option",
+  "themes/demo-sixtytwo/checkout-02.html": "t-store-sixtytwo-checkout-delivery-slots-checkout",
+  "themes/demo-sixtytwo/checkout-03.html": "t-store-sixtytwo-checkout-short-numbered-checkout",
+  "themes/demo-sixtytwo/my-account-03.html": "t-store-sixtytwo-my-account-orders-and-account-details",
+  "themes/demo-sixtytwo/order-complete-02.html": "t-store-sixtytwo-order-complete-market-confirmation-with-reward",
+  "themes/demo-sixtytwo/order-complete-03.html": "t-store-sixtytwo-order-complete-soft-title-two-columns",
+  "demo-sixtytwo/shop.html": "t-store-sixtytwo-shop-left-filters-three-columns",
+  "demo-sixtytwo/shop-list.html": "t-store-sixtytwo-shop-left-filters-three-columns",
+  "demo-sixtytwo/shop-full-width.html": "t-store-sixtytwo-shop-left-filters-three-columns",
+  "demo-sixtytwo/product-detail.html": "t-store-sixtytwo-product-dark-jewellery-spotlight",
+  "demo-sixtytwo/product-variable.html": "t-store-sixtytwo-product-dark-jewellery-spotlight",
+  "demo-sixtytwo/cart.html": "t-store-sixtytwo-cart-free-delivery-meter-cart",
+  "demo-sixtytwo/checkout.html": "t-store-sixtytwo-checkout-delivery-slots-checkout",
+  "demo-sixtytwo/my-account.html": "t-store-sixtytwo-my-account-orders-and-account-details",
+  "demo-sixtytwo/account-dashboard.html": "t-store-sixtytwo-my-account-orders-and-account-details",
+  "demo-sixtytwo/order-complete.html": "t-store-sixtytwo-order-complete-market-confirmation-with-reward"
+ }
+}

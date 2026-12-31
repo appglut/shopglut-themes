@@ -1,0 +1,721 @@
+{
+ "format": 1,
+ "id": "store-onehundredeight",
+ "name": "Greenway",
+ "slug": "shopglut-greenway",
+ "tier": "free",
+ "style": {
+  "accent": "#809e3b",
+  "hf": "Plus Jakarta Sans",
+  "bf": "Plus Jakarta Sans",
+  "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [],
+ "colors": {
+  "accent": "#c4f05a",
+  "bg": "#f4f7f2",
+  "ink": "#10241c",
+  "hf": "Plus Jakarta Sans",
+  "bf": "Plus Jakarta Sans"
+ },
+ "designs": [
+  {
+   "id": "t-store-onehundredeight-shop-four-up-catalogue-with-chips",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Greenway: Four-up catalogue with chips",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/shop-01.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "toolbar": "chips",
+    "card": "framed",
+    "cols": 4,
+    "n": 12
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-shop-full-filter-sidebar",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Greenway: Full filter sidebar",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/shop-02.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "side": "left",
+    "filters": [
+     "search",
+     "cats",
+     "price",
+     "rating",
+     "stock",
+     "tags",
+     "toprated",
+     "promo"
+    ],
+    "card": "centre",
+    "cols": 3,
+    "applied": true
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-shop-photo-banner-two-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Greenway: Photo banner, two columns",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/shop-03.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "side": "left",
+    "filters": [
+     "search",
+     "cats",
+     "price",
+     "toprated"
+    ],
+    "card": "centre",
+    "cols": 2
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-product-thumbnails-with-framed-related-items",
+   "kind": "product",
+   "tier": "free",
+   "title": "Greenway: Thumbnails with framed related items",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/product-01.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "underline",
+    "card": "framed",
+    "mid": [
+     "stockbar"
+    ],
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related",
+     "perks"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-product-soft-title-band-vertical-thumbs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Greenway: Soft title band, vertical thumbs",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/product-02.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "desc-media",
+    "card": "pill",
+    "buy": "stacked",
+    "blocks": [
+     "deliv",
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-product-fresh-market-product",
+   "kind": "product",
+   "tier": "free",
+   "title": "Greenway: Fresh market product",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/product-03.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "pill",
+    "mid": [
+     "postcode"
+    ],
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "rail"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-cart-split-title-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Greenway: Split title cart",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/cart-01.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "layout": "side",
+    "items": "table",
+    "sumstyle": "tint",
+    "card": "overlay"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Greenway: Free delivery meter cart",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/cart-02.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-cart-stacked-totals-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Greenway: Stacked totals cart",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/cart-03.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "layout": "stacked",
+    "items": "table",
+    "sumstyle": "tint",
+    "card": "overlay"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-checkout-pill-steps-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Greenway: Pill steps checkout",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/checkout-01.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "sumstyle": "tint",
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-checkout-tinted-panels-numbered",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Greenway: Tinted panels, numbered",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/checkout-02.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-checkout-compact-single-column",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Greenway: Compact single column",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/checkout-03.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "single",
+    "secstyle": "tint",
+    "compact": true,
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-my-account-photo-panel-with-tabs",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Greenway: Photo panel with tabs",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/my-account-01.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "auth": "split-photo"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-my-account-single-login-card",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Greenway: Single login card",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/my-account-02.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "auth": "centre-login"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-my-account-centred-tabbed-sign-in",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Greenway: Centred tabbed sign in",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/my-account-03.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "auth": "centre-tabs"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-order-complete-pantry-confirmation-with-timeline",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Greenway: Pantry confirmation with timeline",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/order-complete-01.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "timeline",
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-order-complete-centred-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Greenway: Centred receipt",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/order-complete-02.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredeight-order-complete-inline-thank-you-bar",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Greenway: Inline thank-you bar",
+   "theme": {
+    "id": "store-onehundredeight",
+    "name": "Greenway"
+   },
+   "preview": "themes/demo-onehundredeight/order-complete-03.html",
+   "style": {
+    "accent": "#809e3b",
+    "hf": "Plus Jakarta Sans",
+    "bf": "Plus Jakarta Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "inline",
+    "strip": "tint",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "summary",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-onehundredeight/shop-01.html": "t-store-onehundredeight-shop-four-up-catalogue-with-chips",
+  "themes/demo-onehundredeight/shop-02.html": "t-store-onehundredeight-shop-full-filter-sidebar",
+  "themes/demo-onehundredeight/shop-03.html": "t-store-onehundredeight-shop-photo-banner-two-columns",
+  "themes/demo-onehundredeight/product-01.html": "t-store-onehundredeight-product-thumbnails-with-framed-related-items",
+  "themes/demo-onehundredeight/product-02.html": "t-store-onehundredeight-product-soft-title-band-vertical-thumbs",
+  "themes/demo-onehundredeight/product-03.html": "t-store-onehundredeight-product-fresh-market-product",
+  "themes/demo-onehundredeight/cart-01.html": "t-store-onehundredeight-cart-split-title-cart",
+  "themes/demo-onehundredeight/cart-02.html": "t-store-onehundredeight-cart-free-delivery-meter-cart",
+  "themes/demo-onehundredeight/cart-03.html": "t-store-onehundredeight-cart-stacked-totals-cart",
+  "themes/demo-onehundredeight/checkout-01.html": "t-store-onehundredeight-checkout-pill-steps-checkout",
+  "themes/demo-onehundredeight/checkout-02.html": "t-store-onehundredeight-checkout-tinted-panels-numbered",
+  "themes/demo-onehundredeight/checkout-03.html": "t-store-onehundredeight-checkout-compact-single-column",
+  "themes/demo-onehundredeight/my-account-01.html": "t-store-onehundredeight-my-account-photo-panel-with-tabs",
+  "themes/demo-onehundredeight/my-account-02.html": "t-store-onehundredeight-my-account-single-login-card",
+  "themes/demo-onehundredeight/my-account-03.html": "t-store-onehundredeight-my-account-centred-tabbed-sign-in",
+  "themes/demo-onehundredeight/order-complete-01.html": "t-store-onehundredeight-order-complete-pantry-confirmation-with-timeline",
+  "themes/demo-onehundredeight/order-complete-02.html": "t-store-onehundredeight-order-complete-centred-receipt",
+  "themes/demo-onehundredeight/order-complete-03.html": "t-store-onehundredeight-order-complete-inline-thank-you-bar"
+ }
+}

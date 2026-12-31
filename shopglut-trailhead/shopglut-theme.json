@@ -1,0 +1,408 @@
+{
+ "format": 1,
+ "id": "store-twentythree",
+ "name": "Trailhead",
+ "slug": "shopglut-trailhead",
+ "tier": "free",
+ "style": {
+  "accent": "#3f7d4e",
+  "hf": "Montserrat",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-tile",
+  "hs-box"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 5,
+   "card": "<article class=\"fc\"><div class=\"media\" style=\"--ar:1\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"></div><h3><a href=\"{{url}}\">{{name}}</a></h3><p class=\"price\">{{price}}</p></article>"
+  },
+  {
+   "count": 8,
+   "card": "<article class=\"card\" data-in=\"j\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to cart</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to cart</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#3f7d4e",
+  "bg": "#fbfaf5",
+  "ink": "#17201a",
+  "hf": "Montserrat",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-twentythree-product-thumbnails-with-framed-related-items",
+   "kind": "product",
+   "tier": "free",
+   "title": "Trailhead: Thumbnails with framed related items",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "themes/demo-twentythree/product-03.html",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "underline",
+    "card": "framed",
+    "mid": [
+     "stockbar"
+    ],
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related",
+     "perks"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-twentythree-cart-steps-table-and-totals",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Trailhead: Steps, table and totals",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "themes/demo-twentythree/cart-02.html",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "below": [
+     "perks",
+     "cross"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-twentythree-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Trailhead: Free delivery meter cart",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "themes/demo-twentythree/cart-03.html",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-twentythree-checkout-notices-billing-and-order-box",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Trailhead: Notices, billing and order box",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "themes/demo-twentythree/checkout-02.html",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login",
+     "code"
+    ],
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-twentythree-checkout-four-part-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Trailhead: Four-part checkout",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "themes/demo-twentythree/checkout-03.html",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-twentythree-my-account-login-and-register-cards",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Trailhead: Login and register cards",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "themes/demo-twentythree/my-account-03.html",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "auth": "two-cards"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-twentythree-order-complete-details-with-address-column",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Trailhead: Details with address column",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "themes/demo-twentythree/order-complete-02.html",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-twentythree-order-complete-address-column-first",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Trailhead: Address column first",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "themes/demo-twentythree/order-complete-03.html",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "tint",
+    "layout": "two-rev",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-twentythree-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Trailhead: Left filters, three columns",
+   "theme": {
+    "id": "store-twentythree",
+    "name": "Trailhead"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#3f7d4e",
+    "hf": "Montserrat",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-twentythree/product-03.html": "t-store-twentythree-product-thumbnails-with-framed-related-items",
+  "themes/demo-twentythree/cart-02.html": "t-store-twentythree-cart-steps-table-and-totals",
+  "themes/demo-twentythree/cart-03.html": "t-store-twentythree-cart-free-delivery-meter-cart",
+  "themes/demo-twentythree/checkout-02.html": "t-store-twentythree-checkout-notices-billing-and-order-box",
+  "themes/demo-twentythree/checkout-03.html": "t-store-twentythree-checkout-four-part-checkout",
+  "themes/demo-twentythree/my-account-03.html": "t-store-twentythree-my-account-login-and-register-cards",
+  "themes/demo-twentythree/order-complete-02.html": "t-store-twentythree-order-complete-details-with-address-column",
+  "themes/demo-twentythree/order-complete-03.html": "t-store-twentythree-order-complete-address-column-first",
+  "demo-twentythree/shop.html": "t-store-twentythree-shop-left-filters-three-columns",
+  "demo-twentythree/shop-list.html": "t-store-twentythree-shop-left-filters-three-columns",
+  "demo-twentythree/shop-full-width.html": "t-store-twentythree-shop-left-filters-three-columns",
+  "demo-twentythree/product-detail.html": "t-store-twentythree-product-thumbnails-with-framed-related-items",
+  "demo-twentythree/product-variable.html": "t-store-twentythree-product-thumbnails-with-framed-related-items",
+  "demo-twentythree/cart.html": "t-store-twentythree-cart-steps-table-and-totals",
+  "demo-twentythree/checkout.html": "t-store-twentythree-checkout-notices-billing-and-order-box",
+  "demo-twentythree/my-account.html": "t-store-twentythree-my-account-login-and-register-cards",
+  "demo-twentythree/account-dashboard.html": "t-store-twentythree-my-account-login-and-register-cards",
+  "demo-twentythree/order-complete.html": "t-store-twentythree-order-complete-details-with-address-column"
+ }
+}

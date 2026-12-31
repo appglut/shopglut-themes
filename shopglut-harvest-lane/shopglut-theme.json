@@ -1,0 +1,386 @@
+{
+ "format": 1,
+ "id": "store-twentyseven",
+ "name": "Harvest Lane",
+ "slug": "shopglut-harvest-lane",
+ "tier": "free",
+ "style": {
+  "accent": "#c8581a",
+  "hf": "Fraunces",
+  "bf": "Karla",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-minimal",
+  "hs-rule"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to basket</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><p class=\"unit\" style=\"font-size:13px;color:var(--muted);margin-top:-4px\">Bunch</p><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to basket</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#c8581a",
+  "bg": "#fbf7ef",
+  "ink": "#2b2118",
+  "hf": "Fraunces",
+  "bf": "Karla"
+ },
+ "designs": [
+  {
+   "id": "t-store-twentyseven-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Harvest Lane: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "themes/demo-twentyseven/product-03.html",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-twentyseven-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Harvest Lane: Free delivery meter cart",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "themes/demo-twentyseven/cart-02.html",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-twentyseven-cart-item-cards-with-tinted-summary",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Harvest Lane: Item cards with tinted summary",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "themes/demo-twentyseven/cart-03.html",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "layout": "side",
+    "items": "cards",
+    "sumstyle": "tint",
+    "extra": [
+     "note"
+    ],
+    "card": "overlay"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-twentyseven-checkout-pill-steps-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Harvest Lane: Pill steps checkout",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "themes/demo-twentyseven/checkout-02.html",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "sumstyle": "tint",
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-twentyseven-checkout-tinted-panels-numbered",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Harvest Lane: Tinted panels, numbered",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "themes/demo-twentyseven/checkout-03.html",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-twentyseven-my-account-photo-panel-with-tabs",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Harvest Lane: Photo panel with tabs",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "themes/demo-twentyseven/my-account-03.html",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "auth": "split-photo"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-twentyseven-order-complete-pantry-confirmation-with-timeline",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Harvest Lane: Pantry confirmation with timeline",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "themes/demo-twentyseven/order-complete-02.html",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "timeline",
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-twentyseven-order-complete-centred-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Harvest Lane: Centred receipt",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "themes/demo-twentyseven/order-complete-03.html",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-twentyseven-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Harvest Lane: Left filters, three columns",
+   "theme": {
+    "id": "store-twentyseven",
+    "name": "Harvest Lane"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#c8581a",
+    "hf": "Fraunces",
+    "bf": "Karla",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Karla:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-twentyseven/product-03.html": "t-store-twentyseven-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-twentyseven/cart-02.html": "t-store-twentyseven-cart-free-delivery-meter-cart",
+  "themes/demo-twentyseven/cart-03.html": "t-store-twentyseven-cart-item-cards-with-tinted-summary",
+  "themes/demo-twentyseven/checkout-02.html": "t-store-twentyseven-checkout-pill-steps-checkout",
+  "themes/demo-twentyseven/checkout-03.html": "t-store-twentyseven-checkout-tinted-panels-numbered",
+  "themes/demo-twentyseven/my-account-03.html": "t-store-twentyseven-my-account-photo-panel-with-tabs",
+  "themes/demo-twentyseven/order-complete-02.html": "t-store-twentyseven-order-complete-pantry-confirmation-with-timeline",
+  "themes/demo-twentyseven/order-complete-03.html": "t-store-twentyseven-order-complete-centred-receipt",
+  "demo-twentyseven/shop.html": "t-store-twentyseven-shop-left-filters-three-columns",
+  "demo-twentyseven/shop-list.html": "t-store-twentyseven-shop-left-filters-three-columns",
+  "demo-twentyseven/shop-full-width.html": "t-store-twentyseven-shop-left-filters-three-columns",
+  "demo-twentyseven/product-detail.html": "t-store-twentyseven-product-classic-gallery-with-boxed-tabs",
+  "demo-twentyseven/product-variable.html": "t-store-twentyseven-product-classic-gallery-with-boxed-tabs",
+  "demo-twentyseven/cart.html": "t-store-twentyseven-cart-free-delivery-meter-cart",
+  "demo-twentyseven/checkout.html": "t-store-twentyseven-checkout-pill-steps-checkout",
+  "demo-twentyseven/my-account.html": "t-store-twentyseven-my-account-photo-panel-with-tabs",
+  "demo-twentyseven/account-dashboard.html": "t-store-twentyseven-my-account-photo-panel-with-tabs",
+  "demo-twentyseven/order-complete.html": "t-store-twentyseven-order-complete-pantry-confirmation-with-timeline"
+ }
+}

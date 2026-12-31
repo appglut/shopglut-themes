@@ -1,0 +1,397 @@
+{
+ "format": 1,
+ "id": "store-seventytwo",
+ "name": "Leaf & Kettle",
+ "slug": "shopglut-leaf-kettle",
+ "tier": "free",
+ "style": {
+  "accent": "#3f6f4a",
+  "hf": "Cormorant Garamond",
+  "bf": "Work Sans",
+  "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-bordered",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to caddy\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to caddy</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><p class=\"unit\" style=\"font-size:13px;color:var(--muted);margin-top:-4px\">100 g caddy</p><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to caddy\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to caddy</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#3f6f4a",
+  "bg": "#f4f6f1",
+  "ink": "#1f2a22",
+  "hf": "Cormorant Garamond",
+  "bf": "Work Sans"
+ },
+ "designs": [
+  {
+   "id": "t-store-seventytwo-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Leaf & Kettle: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "themes/demo-seventytwo/product-03.html",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-seventytwo-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Leaf & Kettle: Free delivery meter cart",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "themes/demo-seventytwo/cart-02.html",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-seventytwo-cart-steps-table-and-totals",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Leaf & Kettle: Steps, table and totals",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "themes/demo-seventytwo/cart-03.html",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "below": [
+     "perks",
+     "cross"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-seventytwo-checkout-soft-title-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Leaf & Kettle: Soft title checkout",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "themes/demo-seventytwo/checkout-02.html",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "layout": "side",
+    "secstyle": "flat",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-seventytwo-checkout-notices-billing-and-order-box",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Leaf & Kettle: Notices, billing and order box",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "themes/demo-seventytwo/checkout-03.html",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login",
+     "code"
+    ],
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-seventytwo-my-account-dark-order-history",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Leaf & Kettle: Dark order history",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "themes/demo-seventytwo/my-account-03.html",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "dash": [
+     "orders",
+     "track"
+    ],
+    "layout": "top"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-seventytwo-order-complete-dark-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Leaf & Kettle: Dark receipt",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "themes/demo-seventytwo/order-complete-02.html",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "hero": "card",
+    "strip": "tint",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-seventytwo-order-complete-details-with-address-column",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Leaf & Kettle: Details with address column",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "themes/demo-seventytwo/order-complete-03.html",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-seventytwo-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Leaf & Kettle: Left filters, three columns",
+   "theme": {
+    "id": "store-seventytwo",
+    "name": "Leaf & Kettle"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#3f6f4a",
+    "hf": "Cormorant Garamond",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-seventytwo/product-03.html": "t-store-seventytwo-product-dark-jewellery-spotlight",
+  "themes/demo-seventytwo/cart-02.html": "t-store-seventytwo-cart-free-delivery-meter-cart",
+  "themes/demo-seventytwo/cart-03.html": "t-store-seventytwo-cart-steps-table-and-totals",
+  "themes/demo-seventytwo/checkout-02.html": "t-store-seventytwo-checkout-soft-title-checkout",
+  "themes/demo-seventytwo/checkout-03.html": "t-store-seventytwo-checkout-notices-billing-and-order-box",
+  "themes/demo-seventytwo/my-account-03.html": "t-store-seventytwo-my-account-dark-order-history",
+  "themes/demo-seventytwo/order-complete-02.html": "t-store-seventytwo-order-complete-dark-receipt",
+  "themes/demo-seventytwo/order-complete-03.html": "t-store-seventytwo-order-complete-details-with-address-column",
+  "demo-seventytwo/shop.html": "t-store-seventytwo-shop-left-filters-three-columns",
+  "demo-seventytwo/shop-list.html": "t-store-seventytwo-shop-left-filters-three-columns",
+  "demo-seventytwo/shop-full-width.html": "t-store-seventytwo-shop-left-filters-three-columns",
+  "demo-seventytwo/product-detail.html": "t-store-seventytwo-product-dark-jewellery-spotlight",
+  "demo-seventytwo/product-variable.html": "t-store-seventytwo-product-dark-jewellery-spotlight",
+  "demo-seventytwo/cart.html": "t-store-seventytwo-cart-free-delivery-meter-cart",
+  "demo-seventytwo/checkout.html": "t-store-seventytwo-checkout-soft-title-checkout",
+  "demo-seventytwo/my-account.html": "t-store-seventytwo-my-account-dark-order-history",
+  "demo-seventytwo/account-dashboard.html": "t-store-seventytwo-my-account-dark-order-history",
+  "demo-seventytwo/order-complete.html": "t-store-seventytwo-order-complete-dark-receipt"
+ }
+}

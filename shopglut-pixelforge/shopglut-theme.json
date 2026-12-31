@@ -1,0 +1,400 @@
+{
+ "format": 1,
+ "id": "store-sixteen",
+ "name": "Pixelforge",
+ "slug": "shopglut-pixelforge",
+ "tier": "free",
+ "style": {
+  "accent": "#8b5cf6",
+  "hf": "Rubik",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+ },
+ "body_class": [
+  "cs-glow",
+  "hs-big"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 5,
+   "card": "<article class=\"fc\"><div class=\"media\" style=\"--ar:1\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"></div><h3><a href=\"{{url}}\">{{name}}</a></h3><p class=\"price\">{{price}}</p></article>"
+  },
+  {
+   "count": 6,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to cart</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to cart</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#8b5cf6",
+  "bg": "#0b0a12",
+  "ink": "#f3f4f6",
+  "hf": "Rubik",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-sixteen-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Pixelforge: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "themes/demo-sixteen/product-03.html",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-sixteen-cart-option-store-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Pixelforge: Option store cart",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "themes/demo-sixteen/cart-02.html",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "extra": [
+     "note"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-sixteen-cart-cart-with-saved-items",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Pixelforge: Cart with saved items",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "themes/demo-sixteen/cart-03.html",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "sumstyle": "tint",
+    "below": [
+     "cross",
+     "wishlist"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-sixteen-checkout-flat-numbered-steps",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Pixelforge: Flat numbered steps",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "themes/demo-sixteen/checkout-02.html",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-sixteen-checkout-flat-checkout-with-notes",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Pixelforge: Flat checkout with notes",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "themes/demo-sixteen/checkout-03.html",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-sixteen-my-account-account-details-form",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Pixelforge: Account details form",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "themes/demo-sixteen/my-account-03.html",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "dash": [
+     "details",
+     "addresses"
+    ],
+    "layout": "side"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-sixteen-order-complete-receipt-with-suggestions",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Pixelforge: Receipt with suggestions",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "themes/demo-sixteen/order-complete-02.html",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "hero": "card",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-sixteen-order-complete-receipt-with-perks",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Pixelforge: Receipt with perks",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "themes/demo-sixteen/order-complete-03.html",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "hero": "centre",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "addresses",
+     "buttons",
+     "perks"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-sixteen-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Pixelforge: Left filters, three columns",
+   "theme": {
+    "id": "store-sixteen",
+    "name": "Pixelforge"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#8b5cf6",
+    "hf": "Rubik",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-sixteen/product-03.html": "t-store-sixteen-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-sixteen/cart-02.html": "t-store-sixteen-cart-option-store-cart",
+  "themes/demo-sixteen/cart-03.html": "t-store-sixteen-cart-cart-with-saved-items",
+  "themes/demo-sixteen/checkout-02.html": "t-store-sixteen-checkout-flat-numbered-steps",
+  "themes/demo-sixteen/checkout-03.html": "t-store-sixteen-checkout-flat-checkout-with-notes",
+  "themes/demo-sixteen/my-account-03.html": "t-store-sixteen-my-account-account-details-form",
+  "themes/demo-sixteen/order-complete-02.html": "t-store-sixteen-order-complete-receipt-with-suggestions",
+  "themes/demo-sixteen/order-complete-03.html": "t-store-sixteen-order-complete-receipt-with-perks",
+  "demo-sixteen/shop.html": "t-store-sixteen-shop-left-filters-three-columns",
+  "demo-sixteen/shop-list.html": "t-store-sixteen-shop-left-filters-three-columns",
+  "demo-sixteen/shop-full-width.html": "t-store-sixteen-shop-left-filters-three-columns",
+  "demo-sixteen/product-detail.html": "t-store-sixteen-product-classic-gallery-with-boxed-tabs",
+  "demo-sixteen/product-variable.html": "t-store-sixteen-product-classic-gallery-with-boxed-tabs",
+  "demo-sixteen/cart.html": "t-store-sixteen-cart-option-store-cart",
+  "demo-sixteen/checkout.html": "t-store-sixteen-checkout-flat-numbered-steps",
+  "demo-sixteen/my-account.html": "t-store-sixteen-my-account-account-details-form",
+  "demo-sixteen/account-dashboard.html": "t-store-sixteen-my-account-account-details-form",
+  "demo-sixteen/order-complete.html": "t-store-sixteen-order-complete-receipt-with-suggestions"
+ }
+}

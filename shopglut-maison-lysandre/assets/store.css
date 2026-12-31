@@ -1,0 +1,2870 @@
+.sgt-scope *,.sgt-scope *::before,.sgt-scope *::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@property --liquid{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: #d99a4e;
+}
+@property --glow{
+    syntax: '<color>';
+    inherits: true;
+    initial-value: #d99a4e;
+}
+:root{
+    --bg: #0e0c0b;
+    --bg-2: #151211;
+    --bg-3: #1d1917;
+    --ink: #f4ede4;
+    --ink-soft: #cdc2b6;
+    --muted: #8f847a;
+    --gold: #d4ae6a;
+    --gold-light: #f0d9a4;
+    --gold-dark: #a8823f;
+    --gold-soft: rgba(212, 174, 106, 0.12);
+    --rose: #eab3a6;
+    --line: rgba(244, 237, 228, 0.1);
+    --line-strong: rgba(244, 237, 228, 0.18);
+    --cream: #f5efe6;
+    --cream-2: #ebe2d5;
+    --cream-ink: #221c18;
+    --cream-muted: #7b6f64;
+    --radius: 24px;
+    --radius-sm: 14px;
+    --shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8);
+    --gold-grad: linear-gradient(120deg, #a8823f 0%, #e9cf8f 35%, #fff1c9 50%, #d4ae6a 70%, #a8823f 100%);
+    --display: 'Bodoni Moda', 'Didot', Georgia, serif;
+    --body: 'Manrope', system-ui, sans-serif;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+body .sgt-scope{
+    scroll-behavior: smooth;
+}
+body .sgt-scope{
+    font-family: var(--body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--ink);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+body.menu-open .sgt-scope{
+    overflow: hidden;
+}
+.sgt-scope a{
+    color: inherit;
+    text-decoration: none;
+}
+.sgt-scope img{
+    display: block;
+    max-width: 100%;
+}
+.sgt-scope button{
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+.sgt-scope ul,.sgt-scope ol{
+    list-style: none;
+}
+.sgt-scope ::selection{
+    background: var(--gold);
+    color: var(--bg);
+}
+.sgt-scope .sr-only{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+.sgt-scope .container{
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.sgt-scope .section{
+    padding: 120px 0;
+}
+.sgt-scope .display{
+    font-family: var(--display);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+}
+.sgt-scope .display em{
+    font-style: italic;
+    background: var(--gold-grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.sgt-scope .eyebrow{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 18px;
+}
+.sgt-scope .eyebrow::before{
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: currentColor;
+}
+.sgt-scope .section-head{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 56px;
+}
+.sgt-scope .section-head h2{
+    font-size: clamp(34px, 4vw, 56px);
+    max-width: 640px;
+}
+.sgt-scope .section-head > p{
+    max-width: 400px;
+    color: var(--ink-soft);
+}
+.sgt-scope .section-head.is-center{
+    justify-content: center;
+    text-align: center;
+}
+.sgt-scope .section-head.is-center .eyebrow::after{
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: currentColor;
+}
+.sgt-scope .btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    height: 54px;
+    padding: 0 30px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), background-color 0.3s, color 0.3s;
+}
+.sgt-scope .btn i{
+    font-size: 12px;
+    transition: transform 0.3s var(--ease);
+}
+.sgt-scope .btn:hover i{
+    transform: translateX(4px);
+}
+.sgt-scope .btn-gold{
+    background: var(--gold-grad);
+    background-size: 200% 100%;
+    background-position: 0 0;
+    color: #1a140e;
+    box-shadow: 0 14px 30px -14px rgba(212, 174, 106, 0.7);
+}
+.sgt-scope .btn-gold:hover{
+    background-position: 100% 0;
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px -16px rgba(212, 174, 106, 0.8);
+    transition: background-position 0.8s var(--ease), transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+.sgt-scope .btn-line{
+    border: 1px solid var(--line-strong);
+    color: var(--ink);
+}
+.sgt-scope .btn-line:hover{
+    border-color: var(--gold);
+    color: var(--gold);
+}
+.sgt-scope .btn-dark{
+    background: var(--cream-ink);
+    color: var(--cream);
+}
+.sgt-scope .btn-dark:hover{
+    background: #000;
+    transform: translateY(-2px);
+}
+.sgt-scope .link-arrow{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-bottom: 4px;
+    background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat;
+    transition: color 0.3s, background-size 0.4s var(--ease);
+}
+.sgt-scope .link-arrow::after{
+    content: "\2192";
+    transition: transform 0.3s var(--ease);
+}
+.sgt-scope .link-arrow:hover{
+    color: var(--gold);
+}
+.sgt-scope .link-arrow:hover::after{
+    transform: translateX(4px);
+}
+.sgt-scope .bottle{
+    --metal: linear-gradient(90deg, #5c431d 0%, #a8823f 14%, #e9cf8f 34%, #fff5d6 44%, #d4ae6a 60%, #8a6a33 82%, #4d3818 100%);
+    --cap-bg: var(--metal);
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    font-size: var(--s, 10px);
+    transition: --liquid 0.8s var(--ease), opacity 0.32s ease, transform 0.32s var(--ease);
+}
+.sgt-scope .bottle > span{
+    position: relative;
+    z-index: 1;
+    display: block;
+}
+.sgt-scope .bottle::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -1.3em;
+    width: 150%;
+    height: 2.8em;
+    transform: translateX(-50%);
+    background: radial-gradient(closest-side, rgba(0, 0, 0, 0.6), transparent);
+    z-index: 0;
+}
+.sgt-scope .bottle.is-swapping{
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+}
+.sgt-scope .flacon .b-body,.sgt-scope .dropper .b-body{
+    background:
+        linear-gradient(90deg, transparent 7%, rgba(255, 255, 255, 0.42) 10%, rgba(255, 255, 255, 0.08) 16%, transparent 22%, transparent 80%, rgba(255, 255, 255, 0.16) 86%, transparent 91%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.34) 0 13%, rgba(255, 255, 255, 0.55) 13% calc(13% + 0.22em), transparent calc(13% + 0.22em)),
+        linear-gradient(180deg, color-mix(in srgb, var(--liquid) 72%, #fff) 0%, var(--liquid) 45%, color-mix(in srgb, var(--liquid) 60%, #000) 100%);
+    box-shadow:
+        inset 0 0 0 0.28em rgba(255, 255, 255, 0.24),
+        inset 0 -2.4em 3em -1.2em rgba(0, 0, 0, 0.38),
+        inset 0.8em 0 1.4em -0.6em rgba(255, 255, 255, 0.22),
+        0 2em 4em -1.8em color-mix(in srgb, var(--liquid) 70%, transparent);
+}
+.sgt-scope .b-label{
+    position: absolute;
+    left: 50%;
+    top: 57%;
+    transform: translate(-50%, -50%);
+    width: 70%;
+    padding: 1em 0.4em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35em;
+    text-align: center;
+    color: #2a211c;
+    background: rgba(250, 245, 236, 0.93);
+    border-radius: 0.2em;
+    box-shadow: 0 0.3em 0.8em rgba(0, 0, 0, 0.18);
+}
+.sgt-scope .b-label b{
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 1.7em;
+    line-height: 1;
+}
+.sgt-scope .b-label small{
+    max-width: 100%;
+    font-size: 0.78em;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.sgt-scope .flacon .b-cap{
+    width: 5.4em;
+    height: 4.6em;
+    border-radius: 0.6em 0.6em 0.25em 0.25em;
+    background: var(--cap-bg);
+    box-shadow: inset 0 -0.4em 0.6em rgba(0, 0, 0, 0.28), inset 0 0.2em 0.3em rgba(255, 255, 255, 0.35);
+}
+.sgt-scope .flacon .b-neck{
+    width: 3em;
+    height: 1.2em;
+    background: linear-gradient(90deg, #8a7a66, #efe6d6 40%, #b7a58c 70%, #6b5c4b);
+}
+.sgt-scope .flacon .b-body{
+    width: 13em;
+    height: 15em;
+    border-radius: 1.6em;
+}
+.sgt-scope .dropper .b-cap{
+    width: 3.2em;
+    height: 5.6em;
+    border-radius: 1.6em 1.6em 0.4em 0.4em;
+    background: linear-gradient(90deg, #0d0b0a, #3d3835 30%, #5a534e 42%, #1c1917 70%, #070606);
+}
+.sgt-scope .dropper .b-neck{
+    width: 4.8em;
+    height: 2.2em;
+    border-radius: 0.3em;
+    background: var(--metal);
+}
+.sgt-scope .dropper .b-body{
+    width: 8.6em;
+    height: 12.5em;
+    border-radius: 1.2em 1.2em 1.7em 1.7em;
+}
+.sgt-scope .dropper .b-label{
+    width: 76%;
+    top: 58%;
+}
+.sgt-scope .dropper .b-label b{
+    font-size: 1.35em;
+    font-style: italic;
+}
+.sgt-scope .bottle.jar{
+    font-size: calc(var(--s, 10px) * 1.2);
+}
+.sgt-scope .jar .b-cap{
+    width: 15em;
+    height: 4em;
+    border-radius: 0.9em 0.9em 0.3em 0.3em;
+    background: var(--metal);
+    box-shadow: inset 0 -0.4em 0.6em rgba(0, 0, 0, 0.25);
+}
+.sgt-scope .jar .b-neck{
+    width: 14em;
+    height: 0.6em;
+    background: rgba(0, 0, 0, 0.4);
+}
+.sgt-scope .jar .b-body{
+    width: 15.6em;
+    height: 9em;
+    border-radius: 1.1em 1.1em 2.4em 2.4em;
+    background:
+        linear-gradient(90deg, transparent 6%, rgba(255, 255, 255, 0.5) 9%, transparent 16%),
+        linear-gradient(180deg, color-mix(in srgb, var(--liquid) 85%, #fff), var(--liquid) 55%, color-mix(in srgb, var(--liquid) 78%, #000));
+    box-shadow: inset 0 -1.6em 2em -1em rgba(0, 0, 0, 0.3), 0 2em 4em -2em rgba(0, 0, 0, 0.6);
+}
+.sgt-scope .jar .b-label{
+    top: 50%;
+    width: 60%;
+    padding: 0.7em 0.4em;
+    background: transparent;
+    box-shadow: none;
+    border-top: 0.1em solid rgba(42, 33, 28, 0.5);
+    border-bottom: 0.1em solid rgba(42, 33, 28, 0.5);
+    border-radius: 0;
+}
+.sgt-scope .jar .b-label b{
+    font-size: 1.35em;
+    font-style: italic;
+    white-space: nowrap;
+}
+.sgt-scope .bottle.tube{
+    flex-direction: column-reverse;
+}
+.sgt-scope .tube .b-body{
+    width: 8.6em;
+    height: 17em;
+    clip-path: polygon(0 0, 100% 0, 86% 100%, 14% 100%);
+    background: linear-gradient(90deg, color-mix(in srgb, var(--liquid) 68%, #000) 0%, var(--liquid) 20%, color-mix(in srgb, var(--liquid) 55%, #fff) 38%, var(--liquid) 58%, color-mix(in srgb, var(--liquid) 72%, #000) 100%);
+}
+.sgt-scope .tube .b-body::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1.5em;
+    background: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.13) 0 0.3em, transparent 0.3em 0.6em), rgba(255, 255, 255, 0.18);
+}
+.sgt-scope .tube .b-neck{
+    width: 4.4em;
+    height: 0.9em;
+    background: var(--metal);
+}
+.sgt-scope .tube .b-cap{
+    width: 5.8em;
+    height: 3.6em;
+    border-radius: 0.3em 0.3em 0.8em 0.8em;
+    background: var(--metal);
+}
+.sgt-scope .tube .b-label{
+    top: 52%;
+    width: auto;
+    padding: 0;
+    writing-mode: vertical-rl;
+    transform: translate(-50%, -50%) rotate(180deg);
+    background: transparent;
+    box-shadow: none;
+}
+.sgt-scope .tube .b-label b{
+    font-size: 1.6em;
+    font-style: italic;
+    white-space: nowrap;
+}
+.sgt-scope .bottle.is-noir .b-body{
+    background:
+        linear-gradient(90deg, transparent 7%, rgba(255, 255, 255, 0.2) 10%, rgba(255, 255, 255, 0.03) 16%, transparent 22%, transparent 82%, rgba(255, 255, 255, 0.08) 87%, transparent 91%),
+        linear-gradient(160deg, #3a3431, #121010 50%, #050404);
+    box-shadow: inset 0 0 0 0.28em rgba(212, 174, 106, 0.28), 0 2em 5em -1.6em rgba(212, 174, 106, 0.5);
+}
+.sgt-scope .bottle.is-noir .b-label{
+    background: transparent;
+    border: 0.12em solid var(--gold);
+    color: var(--gold-light);
+    box-shadow: none;
+}
+.sgt-scope .announce{
+    background: #080706;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--ink-soft);
+}
+.sgt-scope .announce .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 42px;
+}
+.sgt-scope .announce-center b{
+    color: var(--gold);
+    font-weight: 600;
+}
+.sgt-scope .announce-side{
+    display: flex;
+    gap: 22px;
+    flex: 1;
+}
+.sgt-scope .announce-side:last-child{
+    justify-content: flex-end;
+}
+.sgt-scope .announce-side a{
+    transition: color 0.3s;
+}
+.sgt-scope .announce-side a:hover{
+    color: var(--gold);
+}
+.sgt-scope .announce-side i{
+    color: var(--gold);
+    margin-right: 6px;
+}
+.sgt-scope .header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(14, 12, 11, 0.72);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+.sgt-scope .header.is-scrolled{
+    background: rgba(14, 12, 11, 0.9);
+    border-color: var(--line);
+}
+.sgt-scope .header .container{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    height: 88px;
+}
+.sgt-scope .logo{
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+}
+.sgt-scope .logo-mark{
+    position: relative;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+}
+.sgt-scope .logo-mark::before,.sgt-scope .logo-mark::after{
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1.5px solid var(--gold);
+    transform: rotate(45deg);
+}
+.sgt-scope .logo-mark::after{
+    inset: 11px;
+    background: var(--gold-grad);
+    border: 0;
+}
+.sgt-scope .logo-text{
+    display: flex;
+    flex-direction: column;
+    font-family: var(--display);
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: 0.02em;
+}
+.sgt-scope .logo-text small{
+    font-family: var(--body);
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-top: 6px;
+}
+.sgt-scope .header nav{
+    margin: 0 auto;
+}
+.sgt-scope .nav{
+    display: flex;
+    gap: 6px;
+}
+.sgt-scope .nav > li > a{
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 88px;
+    padding: 0 16px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--ink-soft);
+    transition: color 0.3s;
+}
+.sgt-scope .nav > li > a i{
+    font-size: 9px;
+    transition: transform 0.3s;
+}
+.sgt-scope .nav > li > a::after{
+    content: "";
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 26px;
+    height: 1px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s var(--ease);
+}
+.sgt-scope .nav > li > a:hover,.sgt-scope .nav > li > a.active{
+    color: var(--ink);
+}
+.sgt-scope .nav > li > a:hover::after,.sgt-scope .nav > li > a.active::after{
+    transform: scaleX(1);
+}
+.sgt-scope .nav > li:hover > a i{
+    transform: rotate(180deg);
+}
+.sgt-scope .mega{
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    width: min(960px, calc(100vw - 48px));
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 1.2fr;
+    gap: 36px;
+    padding: 40px;
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, 12px);
+    transition: opacity 0.35s var(--ease), transform 0.35s var(--ease), visibility 0.35s;
+}
+.sgt-scope .nav > li:hover .mega,.sgt-scope .nav > li:focus-within .mega{
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+.sgt-scope .mega h4{
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 18px;
+}
+.sgt-scope .mega ul li + li{
+    margin-top: 12px;
+}
+.sgt-scope .mega ul a{
+    font-size: 15px;
+    color: var(--ink-soft);
+    transition: color 0.3s, padding 0.3s var(--ease);
+}
+.sgt-scope .mega ul a:hover{
+    color: var(--ink);
+    padding-left: 6px;
+}
+.sgt-scope .mega-promo{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 220px;
+    padding: 24px;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    background: radial-gradient(90% 80% at 75% 35%, rgba(212, 174, 106, 0.28), transparent 60%), var(--bg-3);
+    border: 1px solid var(--line);
+}
+.sgt-scope .mega-promo .bottle{
+    position: absolute;
+    right: 28px;
+    top: 26px;
+    transition: transform 0.6s var(--ease);
+}
+.sgt-scope .mega-promo:hover .bottle{
+    transform: translateY(-6px) rotate(-4deg);
+}
+.sgt-scope .mega-promo span{
+    position: relative;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+.sgt-scope .mega-promo strong{
+    position: relative;
+    font-family: var(--display);
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.05;
+    margin-top: 8px;
+}
+.sgt-scope .mega-promo strong em{
+    color: var(--gold-light);
+}
+.sgt-scope .header-actions{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.sgt-scope .h-icon{
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 17px;
+    color: var(--ink);
+    transition: background-color 0.3s, color 0.3s;
+}
+.sgt-scope .h-icon:hover{
+    background: var(--gold-soft);
+    color: var(--gold);
+}
+.sgt-scope .h-count{
+    position: absolute;
+    top: 3px;
+    right: 1px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 999px;
+    background: var(--gold-grad);
+    color: #1a140e;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 18px;
+    text-align: center;
+    transition: transform 0.25s var(--ease);
+}
+.sgt-scope .h-count.bump{
+    transform: scale(1.35);
+}
+.sgt-scope .menu-toggle{
+    display: none;
+}
+.sgt-scope .mobile-overlay{
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.35s, visibility 0.35s;
+}
+.sgt-scope .mobile-panel{
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 201;
+    width: min(360px, 88vw);
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 24px;
+    background: var(--bg-2);
+    border-right: 1px solid var(--line);
+    transform: translateX(-100%);
+    transition: transform 0.45s var(--ease);
+    overflow-y: auto;
+}
+.sgt-scope .menu-open .mobile-overlay{
+    opacity: 1;
+    visibility: visible;
+}
+.sgt-scope .menu-open .mobile-panel{
+    transform: none;
+}
+.sgt-scope .mobile-panel-head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sgt-scope .mobile-panel nav{
+    display: flex;
+    flex-direction: column;
+}
+.sgt-scope .mobile-panel nav a{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--display);
+    font-size: 24px;
+}
+.sgt-scope .mobile-panel nav a i{
+    font-size: 13px;
+    color: var(--gold);
+}
+.sgt-scope .mobile-panel .btn{
+    margin-top: auto;
+}
+.sgt-scope .hero{
+    position: relative;
+    overflow: hidden;
+    padding: 70px 0 90px;
+    transition: --glow 0.9s var(--ease);
+}
+.sgt-scope .hero-bg{
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(40% 55% at 72% 45%, color-mix(in srgb, var(--glow) 30%, transparent), transparent 70%),
+        radial-gradient(30% 40% at 10% 90%, rgba(212, 174, 106, 0.08), transparent 70%);
+    pointer-events: none;
+}
+.sgt-scope .hero .container{
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    align-items: center;
+    gap: 40px;
+}
+.sgt-scope .hero h1{
+    font-size: clamp(46px, 6.2vw, 92px);
+    margin-bottom: 28px;
+}
+.sgt-scope .hero-copy > p{
+    max-width: 480px;
+    font-size: 18px;
+    color: var(--ink-soft);
+    margin-bottom: 40px;
+}
+.sgt-scope .hero-cta{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 32px;
+    margin-bottom: 56px;
+}
+.sgt-scope .hero-stats{
+    display: flex;
+    gap: 44px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+}
+.sgt-scope .hero-stats b{
+    display: block;
+    font-family: var(--display);
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--gold-light);
+}
+.sgt-scope .hero-stats span{
+    font-size: 13px;
+    color: var(--muted);
+}
+.sgt-scope .hero-visual{
+    position: relative;
+    height: clamp(560px, 46vw, 660px);
+}
+.sgt-scope .hero-arch{
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 70px;
+    width: min(76%, 430px);
+    transform: translateX(-50%);
+    border-radius: 999px 999px 28px 28px;
+    border: 1px solid rgba(212, 174, 106, 0.3);
+    background:
+        radial-gradient(70% 50% at 50% 40%, color-mix(in srgb, var(--glow) 32%, transparent), transparent 75%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0));
+}
+.sgt-scope .hero-arch::before{
+    content: "";
+    position: absolute;
+    inset: 14px;
+    border-radius: inherit;
+    border: 1px solid rgba(212, 174, 106, 0.12);
+}
+.sgt-scope .hero-rings{
+    position: absolute;
+    left: 50%;
+    top: 44%;
+    transform: translate(-50%, -50%);
+    width: min(88%, 520px);
+    aspect-ratio: 1;
+    pointer-events: none;
+}
+.sgt-scope .hero-rings i{
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px dashed rgba(212, 174, 106, 0.18);
+    animation: spin 60s linear infinite;
+}
+.sgt-scope .hero-rings i + i{
+    inset: 12%;
+    border-style: solid;
+    border-color: transparent;
+    border-top-color: rgba(212, 174, 106, 0.45);
+    animation-duration: 14s;
+    animation-direction: reverse;
+}
+.sgt-scope .hero-stage{
+    position: absolute;
+    left: 50%;
+    bottom: 110px;
+    transform: translateX(-50%);
+    animation: float 7s ease-in-out infinite;
+}
+.sgt-scope .hero-notes li{
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    padding: 12px 18px;
+    border-radius: var(--radius-sm);
+    background: rgba(21, 18, 17, 0.72);
+    border: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: var(--shadow);
+    animation: float 8s ease-in-out infinite;
+}
+.sgt-scope .hero-notes small{
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+.sgt-scope .hero-notes span{
+    font-family: var(--display);
+    font-size: 17px;
+    white-space: nowrap;
+}
+.sgt-scope .hero-notes .n-top{
+    top: 12%;
+    left: 0;
+}
+.sgt-scope .hero-notes .n-heart{
+    top: 36%;
+    right: 0;
+    animation-delay: -2.5s;
+}
+.sgt-scope .hero-notes .n-base{
+    bottom: 32%;
+    left: 4%;
+    animation-delay: -5s;
+}
+.sgt-scope .hero-card{
+    position: absolute;
+    z-index: 2;
+    right: 2%;
+    bottom: 76px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 18px 18px 18px 22px;
+    border-radius: 20px;
+    background: rgba(245, 239, 230, 0.96);
+    color: var(--cream-ink);
+    box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.8);
+}
+.sgt-scope .hero-card small{
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+}
+.sgt-scope .hero-card strong{
+    display: block;
+    font-family: var(--display);
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.sgt-scope .hero-card span{
+    font-weight: 700;
+    font-size: 15px;
+}
+.sgt-scope .hero-card span em{
+    font-style: normal;
+    font-weight: 400;
+    color: var(--cream-muted);
+    font-size: 13px;
+}
+.sgt-scope .add{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--cream-ink);
+    color: var(--cream);
+    transition: transform 0.3s var(--ease), background-color 0.3s;
+}
+.sgt-scope .add:hover{
+    transform: rotate(90deg);
+    background: var(--gold-dark);
+}
+.sgt-scope .hero-swatches{
+    position: absolute;
+    left: 50%;
+    bottom: 8px;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 14px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: rgba(21, 18, 17, 0.7);
+}
+.sgt-scope .hero-swatches button{
+    position: relative;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--c) 60%, #fff), var(--c) 55%, color-mix(in srgb, var(--c) 65%, #000));
+    transition: transform 0.3s var(--ease);
+}
+.sgt-scope .hero-swatches button::after{
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    opacity: 0;
+    transform: scale(0.7);
+    transition: opacity 0.3s, transform 0.3s var(--ease);
+}
+.sgt-scope .hero-swatches button:hover{
+    transform: scale(1.12);
+}
+.sgt-scope .hero-swatches button.active::after{
+    opacity: 1;
+    transform: none;
+}
+.sgt-scope .scroll-cue{
+    position: absolute;
+    left: 24px;
+    bottom: 30px;
+    width: 24px;
+    height: 40px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+}
+.sgt-scope .scroll-cue span{
+    position: absolute;
+    left: 50%;
+    top: 8px;
+    width: 3px;
+    height: 8px;
+    margin-left: -1.5px;
+    border-radius: 2px;
+    background: var(--gold);
+    animation: cue 2s ease-in-out infinite;
+}
+.sgt-scope .marquee{
+    overflow: hidden;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: var(--bg-2);
+    padding: 22px 0;
+}
+.sgt-scope .marquee-track{
+    display: flex;
+    width: max-content;
+    animation: marquee 36s linear infinite;
+}
+.sgt-scope .marquee-track span{
+    display: inline-flex;
+    align-items: center;
+    gap: 48px;
+    padding-right: 48px;
+    font-family: var(--display);
+    font-size: 26px;
+    font-style: italic;
+    white-space: nowrap;
+    color: var(--ink-soft);
+}
+.sgt-scope .marquee-track span::after{
+    content: "";
+    width: 9px;
+    height: 9px;
+    background: var(--gold);
+    transform: rotate(45deg);
+}
+.sgt-scope .cats-grid{
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    grid-template-rows: repeat(2, 310px);
+    gap: 20px;
+}
+.sgt-scope .cat{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 26px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    background: radial-gradient(110% 85% at 50% 10%, color-mix(in srgb, var(--tint) 80%, #fff 12%), var(--tint) 45%, color-mix(in srgb, var(--tint) 55%, #000));
+    transition: border-color 0.4s, transform 0.5s var(--ease);
+}
+.sgt-scope .cat:hover{
+    border-color: rgba(212, 174, 106, 0.45);
+}
+.sgt-scope .cat.is-feature{
+    grid-row: span 2;
+}
+.sgt-scope .cat-art{
+    position: absolute;
+    inset: 0 0 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.7s var(--ease);
+}
+.sgt-scope .cat.is-feature .cat-art{
+    inset: 0 0 150px;
+}
+.sgt-scope .cat:hover .cat-art{
+    transform: translateY(-8px) scale(1.05);
+}
+.sgt-scope .cat-art.trio{
+    align-items: center;
+    gap: 0.4em;
+}
+.sgt-scope .cat-art.trio .bottle:nth-child(2){
+    margin-bottom: 1.2em;
+}
+.sgt-scope .cat-info{
+    position: relative;
+}
+.sgt-scope .count{
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+.sgt-scope .cat h3{
+    font-family: var(--display);
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-top: 4px;
+}
+.sgt-scope .cat.is-feature h3{
+    font-size: 38px;
+}
+.sgt-scope .cat-info p{
+    max-width: 320px;
+    margin-top: 8px;
+    color: var(--ink-soft);
+    font-size: 15px;
+}
+.sgt-scope .go{
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--line-strong);
+    font-size: 13px;
+    transform: rotate(-45deg);
+    transition: background-color 0.3s, color 0.3s, transform 0.4s var(--ease), border-color 0.3s;
+}
+.sgt-scope .cat:hover .go{
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #1a140e;
+    transform: none;
+}
+.sgt-scope .tabs{
+    display: flex;
+    gap: 4px;
+    padding: 5px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--bg-2);
+}
+.sgt-scope .tabs button{
+    height: 42px;
+    padding: 0 22px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink-soft);
+    transition: background-color 0.3s, color 0.3s;
+}
+.sgt-scope .tabs button:hover{
+    color: var(--ink);
+}
+.sgt-scope .tabs button.active{
+    background: var(--gold-grad);
+    color: #1a140e;
+    font-weight: 600;
+}
+.sgt-scope .products-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 36px 24px;
+}
+.sgt-scope .product[hidden]{
+    display: none;
+}
+.sgt-scope .p-media{
+    position: relative;
+    aspect-ratio: 4 / 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    background: radial-gradient(90% 70% at 50% 35%, color-mix(in srgb, var(--tint) 80%, #fff 14%), var(--tint) 50%, color-mix(in srgb, var(--tint) 45%, #000));
+    transition: border-color 0.4s;
+}
+.sgt-scope .p-media::before{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 18%;
+    width: 70%;
+    height: 12%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.sgt-scope .product:hover .p-media{
+    border-color: rgba(212, 174, 106, 0.4);
+}
+.sgt-scope .p-media .bottle{
+    margin-top: -8%;
+    transition: transform 0.7s var(--ease);
+}
+.sgt-scope .product:hover .p-media .bottle{
+    transform: translateY(-8px) rotate(-3deg);
+}
+.sgt-scope .p-badge{
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 2;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(245, 239, 230, 0.95);
+    color: var(--cream-ink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+.sgt-scope .p-badge.is-sale{
+    background: var(--gold-grad);
+    color: #1a140e;
+}
+.sgt-scope .p-actions{
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.sgt-scope .p-actions button{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(14, 12, 11, 0.55);
+    border: 1px solid var(--line);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-size: 14px;
+    opacity: 0;
+    transform: translateX(10px);
+    transition: opacity 0.35s, transform 0.35s var(--ease), background-color 0.3s, color 0.3s;
+}
+.sgt-scope .p-actions button:nth-child(2){
+    transition-delay: 0.05s;
+}
+.sgt-scope .product:hover .p-actions button,.sgt-scope .p-actions button.is-active{
+    opacity: 1;
+    transform: none;
+}
+.sgt-scope .p-actions button:hover{
+    background: var(--cream);
+    color: var(--cream-ink);
+}
+.sgt-scope .p-actions button.is-active{
+    color: var(--rose);
+}
+.sgt-scope .p-add{
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    z-index: 2;
+    height: 48px;
+    border-radius: 999px;
+    background: var(--cream);
+    color: var(--cream-ink);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.35s, transform 0.35s var(--ease), background-color 0.3s, color 0.3s;
+}
+.sgt-scope .product:hover .p-add,.sgt-scope .p-add:focus-visible{
+    opacity: 1;
+    transform: none;
+}
+.sgt-scope .p-add:hover,.sgt-scope .p-add.is-added{
+    background: var(--gold-grad);
+    color: #1a140e;
+}
+.sgt-scope .p-info{
+    padding: 20px 4px 0;
+}
+.sgt-scope .p-meta{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+.sgt-scope .p-meta i{
+    color: var(--gold);
+}
+.sgt-scope .p-info h3{
+    font-family: var(--display);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-top: 8px;
+}
+.sgt-scope .p-info h3 a{
+    transition: color 0.3s;
+}
+.sgt-scope .p-info h3 a:hover{
+    color: var(--gold-light);
+}
+.sgt-scope .p-notes{
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+.sgt-scope .p-foot{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 14px;
+}
+.sgt-scope .p-price{
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+.sgt-scope .p-price b{
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gold-light);
+}
+.sgt-scope .p-price s{
+    font-size: 14px;
+    color: var(--muted);
+}
+.sgt-scope .sizes{
+    display: flex;
+    gap: 4px;
+}
+.sgt-scope .sizes button{
+    height: 28px;
+    padding: 0 9px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    transition: border-color 0.3s, color 0.3s;
+}
+.sgt-scope .sizes button:hover{
+    color: var(--ink);
+}
+.sgt-scope .sizes button.active{
+    border-color: var(--gold);
+    color: var(--gold-light);
+}
+.sgt-scope .products-foot{
+    display: flex;
+    justify-content: center;
+    margin-top: 64px;
+}
+.sgt-scope .finder{
+    padding-top: 60px;
+    background: linear-gradient(180deg, var(--bg), var(--bg-2) 30%, var(--bg-2) 70%, var(--bg));
+}
+.sgt-scope .finder .section-head{
+    margin-bottom: 36px;
+}
+.sgt-scope .families{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+.sgt-scope .families button{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    height: 52px;
+    padding: 0 26px 0 20px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    font-family: var(--display);
+    font-size: 19px;
+    color: var(--ink-soft);
+    transition: border-color 0.3s, color 0.3s, background-color 0.3s;
+}
+.sgt-scope .families button i{
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--c);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 20%, transparent);
+}
+.sgt-scope .families button:hover{
+    color: var(--ink);
+    border-color: var(--line-strong);
+}
+.sgt-scope .families button.active{
+    color: var(--ink);
+    border-color: var(--gold);
+    background: var(--gold-soft);
+}
+.sgt-scope .finder-panel{
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 56px;
+    border-radius: 32px;
+    border: 1px solid var(--line);
+    background:
+        radial-gradient(45% 70% at 22% 50%, color-mix(in srgb, var(--glow) 26%, transparent), transparent 70%),
+        var(--bg-3);
+    transition: --glow 0.9s var(--ease);
+}
+.sgt-scope .finder-visual{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 420px;
+}
+.sgt-scope .finder-visual::before{
+    content: "";
+    position: absolute;
+    width: min(360px, 90%);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid rgba(212, 174, 106, 0.22);
+    background: radial-gradient(circle, color-mix(in srgb, var(--glow) 20%, transparent), transparent 70%);
+}
+.sgt-scope .finder-copy{
+    transition: opacity 0.32s, transform 0.32s var(--ease);
+}
+.sgt-scope .finder-panel.is-swapping .finder-copy,.sgt-scope .finder-panel.is-swapping .bottle{
+    opacity: 0;
+    transform: translateY(12px);
+}
+.sgt-scope .finder-copy h3{
+    font-size: clamp(36px, 4vw, 54px);
+    margin-bottom: 18px;
+}
+.sgt-scope .finder-copy > p{
+    max-width: 540px;
+    color: var(--ink-soft);
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+.sgt-scope .pyramid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 26px;
+}
+.sgt-scope .pyramid div{
+    padding: 20px 20px 20px 0;
+}
+.sgt-scope .pyramid div + div{
+    padding-left: 20px;
+    border-left: 1px solid var(--line);
+}
+.sgt-scope .pyramid small{
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+}
+.sgt-scope .pyramid span{
+    font-family: var(--display);
+    font-size: 17px;
+    line-height: 1.35;
+}
+.sgt-scope .finder-meta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 36px;
+}
+.sgt-scope .finder-meta i{
+    color: var(--gold);
+    margin-right: 6px;
+}
+.sgt-scope .finder-meta b{
+    color: var(--ink);
+    font-weight: 600;
+}
+.sgt-scope .finder-cta{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+.sgt-scope .craft .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 90px;
+}
+.sgt-scope .craft-visual{
+    position: relative;
+    padding: 0 40px;
+}
+.sgt-scope .craft-arch{
+    position: relative;
+    height: 580px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 70px;
+    border-radius: 999px 999px var(--radius) var(--radius);
+    overflow: hidden;
+    background: linear-gradient(180deg, #3b2616 0%, #7a4a26 45%, #c98c52 75%, #e7b77a 100%);
+}
+.sgt-scope .craft-arch::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 180px;
+    background: linear-gradient(180deg, rgba(14, 12, 11, 0), rgba(14, 12, 11, 0.65));
+}
+.sgt-scope .craft-sun{
+    position: absolute;
+    left: 50%;
+    top: 22%;
+    width: 220px;
+    height: 220px;
+    margin-left: -110px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #fff1c9, #f0c985 55%, rgba(240, 201, 133, 0) 72%);
+    opacity: 0.85;
+}
+.sgt-scope .craft-arch .bottle{
+    z-index: 1;
+}
+.sgt-scope .craft-chip{
+    position: absolute;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: rgba(21, 18, 17, 0.85);
+    border: 1px solid var(--line);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    box-shadow: var(--shadow);
+    animation: float 8s ease-in-out infinite;
+}
+.sgt-scope .craft-chip i{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--c);
+}
+.sgt-scope .craft-chip.c1{
+    top: 18%;
+    left: 0;
+}
+.sgt-scope .craft-chip.c2{
+    top: 42%;
+    right: 0;
+    animation-delay: -3s;
+}
+.sgt-scope .craft-chip.c3{
+    bottom: 26%;
+    left: 4%;
+    animation-delay: -5s;
+}
+.sgt-scope .craft-badge{
+    position: absolute;
+    right: 8px;
+    bottom: -20px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    background: var(--gold-grad);
+    color: #1a140e;
+    text-align: center;
+    box-shadow: 0 20px 40px -18px rgba(212, 174, 106, 0.7);
+}
+.sgt-scope .craft-badge b{
+    font-family: var(--display);
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1;
+}
+.sgt-scope .craft-badge span{
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+.sgt-scope .craft-copy h2{
+    font-size: clamp(34px, 4vw, 56px);
+    margin-bottom: 22px;
+}
+.sgt-scope .craft-copy > p{
+    color: var(--ink-soft);
+    font-size: 17px;
+    margin-bottom: 36px;
+}
+.sgt-scope .craft-steps{
+    margin-bottom: 40px;
+}
+.sgt-scope .craft-steps li{
+    display: flex;
+    gap: 24px;
+    padding: 22px 0;
+    border-top: 1px solid var(--line);
+}
+.sgt-scope .craft-steps li:last-child{
+    border-bottom: 1px solid var(--line);
+}
+.sgt-scope .craft-steps b{
+    font-family: var(--display);
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--gold);
+    line-height: 1.5;
+}
+.sgt-scope .craft-steps h4{
+    font-family: var(--display);
+    font-size: 21px;
+    font-weight: 400;
+    margin-bottom: 4px;
+}
+.sgt-scope .craft-steps p{
+    font-size: 15px;
+    color: var(--muted);
+}
+.sgt-scope .ritual{
+    background: var(--cream);
+    color: var(--cream-ink);
+}
+.sgt-scope .ritual .eyebrow{
+    color: var(--gold-dark);
+}
+.sgt-scope .ritual .display em{
+    background: linear-gradient(120deg, #8a6a33, #b88d45 50%, #8a6a33);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+.sgt-scope .ritual-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    counter-reset: step;
+}
+.sgt-scope .step{
+    position: relative;
+}
+.sgt-scope .step:not(:last-child)::after{
+    content: "";
+    position: absolute;
+    top: 150px;
+    right: -24px;
+    width: 24px;
+    height: 1px;
+    background: rgba(34, 28, 24, 0.25);
+}
+.sgt-scope .step-no{
+    position: absolute;
+    top: 16px;
+    left: 18px;
+    z-index: 1;
+    font-family: var(--display);
+    font-size: 15px;
+    font-style: italic;
+    color: var(--gold-dark);
+}
+.sgt-scope .step-art{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius);
+    background: radial-gradient(80% 70% at 50% 40%, #fff, var(--tint));
+    margin-bottom: 22px;
+    overflow: hidden;
+}
+.sgt-scope .step-art .bottle{
+    transition: transform 0.7s var(--ease);
+}
+.sgt-scope .step:hover .step-art .bottle{
+    transform: translateY(-8px);
+}
+.sgt-scope .step-art .bottle::after{
+    background: radial-gradient(closest-side, rgba(60, 40, 20, 0.28), transparent);
+}
+.sgt-scope .step h3{
+    font-family: var(--display);
+    font-size: 26px;
+    font-weight: 400;
+}
+.sgt-scope .step p{
+    color: var(--cream-muted);
+    font-size: 15px;
+    margin: 6px 0 14px;
+}
+.sgt-scope .step-link{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+}
+.sgt-scope .step-link i{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid rgba(34, 28, 24, 0.25);
+    font-size: 11px;
+    transition: background-color 0.3s, color 0.3s, transform 0.4s var(--ease);
+}
+.sgt-scope .step-link:hover i{
+    background: var(--cream-ink);
+    color: var(--cream);
+    transform: rotate(90deg);
+}
+.sgt-scope .edition{
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 40px;
+    padding: 72px;
+    border-radius: 32px;
+    overflow: hidden;
+    background:
+        radial-gradient(50% 80% at 80% 50%, rgba(212, 174, 106, 0.2), transparent 70%),
+        linear-gradient(135deg, #1a1614, #0b0a09);
+    border: 1px solid rgba(212, 174, 106, 0.28);
+}
+.sgt-scope .edition::before{
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border-radius: 24px;
+    border: 1px solid rgba(212, 174, 106, 0.1);
+    pointer-events: none;
+}
+.sgt-scope .edition-copy{
+    position: relative;
+}
+.sgt-scope .edition h2{
+    font-size: clamp(44px, 5.5vw, 80px);
+    margin-bottom: 20px;
+}
+.sgt-scope .edition-copy > p{
+    max-width: 500px;
+    color: var(--ink-soft);
+    font-size: 17px;
+    margin-bottom: 34px;
+}
+.sgt-scope .countdown{
+    display: flex;
+    gap: 12px;
+    margin-bottom: 38px;
+}
+.sgt-scope .countdown div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 82px;
+    padding: 14px 10px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.03);
+}
+.sgt-scope .countdown b{
+    font-family: var(--display);
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--gold-light);
+    font-variant-numeric: tabular-nums;
+}
+.sgt-scope .countdown span{
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+.sgt-scope .edition-cta{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.sgt-scope .stock{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--ink-soft);
+}
+.sgt-scope .stock i{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #e0785a;
+    box-shadow: 0 0 0 0 rgba(224, 120, 90, 0.6);
+    animation: pulse 2s infinite;
+}
+.sgt-scope .edition-visual{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 44px;
+    min-height: 460px;
+}
+.sgt-scope .edition-glow{
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, transparent, rgba(212, 174, 106, 0.35), transparent 40%, rgba(212, 174, 106, 0.2), transparent 75%);
+    filter: blur(30px);
+    animation: spin 18s linear infinite;
+}
+.sgt-scope .edition-visual .bottle{
+    animation: float 7s ease-in-out infinite;
+}
+.sgt-scope .edition-num{
+    position: relative;
+    font-family: var(--display);
+    font-style: italic;
+    font-size: 18px;
+    color: var(--gold);
+}
+.sgt-scope .testimonials{
+    text-align: center;
+}
+.sgt-scope .testimonials .eyebrow::after{
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: currentColor;
+}
+.sgt-scope .quotes{
+    display: grid;
+    max-width: 920px;
+    margin: 10px auto 0;
+}
+.sgt-scope .quote{
+    grid-area: 1 / 1;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(14px);
+    transition: opacity 0.6s var(--ease), transform 0.6s var(--ease), visibility 0.6s;
+}
+.sgt-scope .quote.active{
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+.sgt-scope .stars{
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+}
+.sgt-scope .quote blockquote{
+    font-size: clamp(24px, 3vw, 38px);
+    line-height: 1.35;
+    margin-bottom: 36px;
+}
+.sgt-scope .quote figcaption{
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    text-align: left;
+}
+.sgt-scope .avatar{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--c) 60%, #fff), var(--c));
+    color: #1a140e;
+    font-weight: 700;
+    font-size: 15px;
+}
+.sgt-scope .quote figcaption b{
+    display: block;
+    font-weight: 600;
+}
+.sgt-scope .quote figcaption small{
+    font-size: 13px;
+    color: var(--muted);
+}
+.sgt-scope .quote-dots{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+.sgt-scope .quote-dots button{
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: var(--line-strong);
+    transition: width 0.4s var(--ease), background-color 0.3s;
+}
+.sgt-scope .quote-dots button.active{
+    width: 34px;
+    background: var(--gold);
+}
+.sgt-scope .journal-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+.sgt-scope .post-cover{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background:
+        radial-gradient(60% 60% at 70% 30%, color-mix(in srgb, var(--a) 70%, transparent), transparent 70%),
+        radial-gradient(50% 50% at 20% 90%, color-mix(in srgb, var(--a) 30%, transparent), transparent 70%),
+        var(--b);
+    margin-bottom: 22px;
+}
+.sgt-scope .post-cover::before{
+    content: "";
+    position: absolute;
+    inset: 16px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.sgt-scope .post-cover span{
+    font-family: var(--display);
+    font-size: 150px;
+    font-style: italic;
+    line-height: 1;
+    color: rgba(255, 255, 255, 0.85);
+    mix-blend-mode: overlay;
+    transition: transform 0.8s var(--ease);
+}
+.sgt-scope .post:hover .post-cover span{
+    transform: scale(1.12) rotate(-4deg);
+}
+.sgt-scope .post-meta{
+    display: flex;
+    gap: 16px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+.sgt-scope .post-meta span + span{
+    color: var(--muted);
+}
+.sgt-scope .post h3{
+    font-family: var(--display);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+.sgt-scope .post h3 a{
+    background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+    transition: background-size 0.5s var(--ease);
+}
+.sgt-scope .post:hover h3 a{
+    background-size: 100% 1px;
+}
+.sgt-scope .post p{
+    color: var(--muted);
+    font-size: 15px;
+}
+.sgt-scope .services{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+.sgt-scope .service{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 34px 24px;
+}
+.sgt-scope .service + .service{
+    border-left: 1px solid var(--line);
+}
+.sgt-scope .service i{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--gold-soft);
+    color: var(--gold);
+    font-size: 18px;
+}
+.sgt-scope .service b{
+    display: block;
+    font-weight: 600;
+}
+.sgt-scope .service span{
+    font-size: 14px;
+    color: var(--muted);
+}
+.sgt-scope .newsletter{
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 40px;
+    padding: 64px;
+    border-radius: 32px;
+    background:
+        radial-gradient(60% 90% at 15% 60%, rgba(234, 179, 166, 0.2), transparent 70%),
+        var(--bg-3);
+    border: 1px solid var(--line);
+}
+.sgt-scope .news-art{
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 1.2em;
+    min-height: 240px;
+    padding-bottom: 20px;
+}
+.sgt-scope .news-art .bottle:nth-child(1){
+    transform: rotate(-8deg);
+}
+.sgt-scope .news-art .bottle:nth-child(3){
+    transform: rotate(8deg);
+}
+.sgt-scope .news-copy h2{
+    font-size: clamp(32px, 3.6vw, 48px);
+    margin-bottom: 14px;
+}
+.sgt-scope .news-copy > p{
+    color: var(--ink-soft);
+    margin-bottom: 28px;
+}
+.sgt-scope .news-form{
+    display: flex;
+    gap: 10px;
+    max-width: 540px;
+    padding: 6px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: rgba(0, 0, 0, 0.25);
+    transition: border-color 0.3s;
+}
+.sgt-scope .news-form:focus-within{
+    border-color: var(--gold);
+}
+.sgt-scope .news-form input{
+    flex: 1;
+    min-width: 0;
+    padding: 0 20px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    color: var(--ink);
+}
+.sgt-scope .news-form input::placeholder{
+    color: var(--muted);
+}
+.sgt-scope .news-form .btn{
+    height: 48px;
+}
+.sgt-scope p.news-note{
+    font-size: 13px;
+    color: var(--muted);
+    margin: 14px 0 0 20px;
+}
+.sgt-scope p.news-note.is-success{
+    color: var(--gold-light);
+}
+.sgt-scope .footer{
+    margin-top: 120px;
+    padding-top: 90px;
+    background: #080706;
+    border-top: 1px solid var(--line);
+}
+.sgt-scope .footer-top{
+    display: grid;
+    grid-template-columns: 1.6fr repeat(3, 1fr) 1.4fr;
+    gap: 40px;
+    padding-bottom: 70px;
+}
+.sgt-scope .footer-about p{
+    max-width: 320px;
+    color: var(--muted);
+    font-size: 15px;
+    margin: 24px 0 28px;
+}
+.sgt-scope .socials{
+    display: flex;
+    gap: 10px;
+}
+.sgt-scope .socials a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+.sgt-scope .socials a:hover{
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #1a140e;
+}
+.sgt-scope .footer-col h4{
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 22px;
+}
+.sgt-scope .footer-col li + li{
+    margin-top: 12px;
+}
+.sgt-scope .footer-col a{
+    color: var(--ink-soft);
+    font-size: 15px;
+    transition: color 0.3s;
+}
+.sgt-scope .footer-col a:hover{
+    color: var(--gold-light);
+}
+.sgt-scope .footer-contact li{
+    display: flex;
+    gap: 14px;
+    color: var(--ink-soft);
+    font-size: 15px;
+}
+.sgt-scope .footer-contact i{
+    width: 16px;
+    margin-top: 5px;
+    color: var(--gold);
+}
+.sgt-scope .footer-bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 28px 0;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    color: var(--muted);
+}
+.sgt-scope .footer-bottom .fa-heart{
+    color: var(--rose);
+}
+.sgt-scope .payments{
+    display: flex;
+    gap: 12px;
+    font-size: 26px;
+    color: var(--ink-soft);
+}
+.sgt-scope .to-top{
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 90;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--gold-grad);
+    color: #1a140e;
+    box-shadow: 0 14px 30px -12px rgba(212, 174, 106, 0.7);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(16px);
+    transition: opacity 0.35s, transform 0.35s var(--ease), visibility 0.35s;
+}
+.sgt-scope .to-top.is-visible{
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+.sgt-scope .to-top:hover{
+    transform: translateY(-3px);
+}
+.sgt-scope .toast{
+    position: fixed;
+    left: 50%;
+    bottom: 28px;
+    z-index: 300;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px;
+    border-radius: 999px;
+    background: var(--cream);
+    color: var(--cream-ink);
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 20px 40px -14px rgba(0, 0, 0, 0.8);
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, 20px);
+    transition: opacity 0.35s, transform 0.35s var(--ease), visibility 0.35s;
+}
+.sgt-scope .toast i{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--gold-grad);
+    font-size: 11px;
+}
+.sgt-scope .toast.is-visible{
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+.sgt-scope .reveal{
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+.sgt-scope .reveal.is-visible{
+    opacity: 1;
+    transform: none;
+}
+.sgt-scope .products-grid .reveal:nth-child(4n + 2),.sgt-scope .cats-grid .reveal:nth-child(2),.sgt-scope .ritual-grid .reveal:nth-child(2),.sgt-scope .journal-grid .reveal:nth-child(2){
+    transition-delay: 0.08s;
+}
+.sgt-scope .products-grid .reveal:nth-child(4n + 3),.sgt-scope .cats-grid .reveal:nth-child(3),.sgt-scope .ritual-grid .reveal:nth-child(3),.sgt-scope .journal-grid .reveal:nth-child(3){
+    transition-delay: 0.16s;
+}
+.sgt-scope .products-grid .reveal:nth-child(4n + 4),.sgt-scope .cats-grid .reveal:nth-child(4),.sgt-scope .ritual-grid .reveal:nth-child(4){
+    transition-delay: 0.24s;
+}
+@keyframes float{
+    0%, 100% { translate: 0 0; }
+    50% { translate: 0 -12px; }
+}
+@keyframes spin{
+    to { transform: rotate(360deg); }
+}
+@keyframes marquee{
+    to { transform: translateX(-50%); }
+}
+@keyframes cue{
+    0% { opacity: 0; transform: translateY(0); }
+    30% { opacity: 1; }
+    100% { opacity: 0; transform: translateY(14px); }
+}
+@keyframes pulse{
+    70% { box-shadow: 0 0 0 10px rgba(224, 120, 90, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(224, 120, 90, 0); }
+}
+@media (max-width: 1199.98px){.sgt-scope .header .container{
+        gap: 24px;
+    }
+.sgt-scope .nav > li > a{
+        padding: 0 12px;
+    }
+.sgt-scope .products-grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+.sgt-scope .products-grid .reveal{
+        transition-delay: 0s !important;
+    }
+.sgt-scope .craft .container{
+        gap: 56px;
+    }
+.sgt-scope .footer-top{
+        grid-template-columns: 1.4fr repeat(3, 1fr);
+    }
+.sgt-scope .footer-contact-col{
+        grid-column: 1 / -1;
+    }
+.sgt-scope .footer-contact{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px 40px;
+    }
+.sgt-scope .footer-contact li + li{
+        margin-top: 0;
+    }}
+@media (max-width: 991.98px){.sgt-scope .section{
+        padding: 90px 0;
+    }
+.sgt-scope .header .container{
+        height: 74px;
+    }
+.sgt-scope .header nav{
+        display: none;
+    }
+.sgt-scope .menu-toggle{
+        display: inline-flex;
+    }
+.sgt-scope .logo{
+        margin-right: auto;
+    }
+.sgt-scope .hero{
+        padding: 50px 0 70px;
+    }
+.sgt-scope .hero .container{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+.sgt-scope .hero-copy{
+        text-align: center;
+    }
+.sgt-scope .hero-copy > p{
+        margin-left: auto;
+        margin-right: auto;
+    }
+.sgt-scope .hero-cta,.sgt-scope .hero-stats{
+        justify-content: center;
+    }
+.sgt-scope .hero-visual{
+        max-width: 620px;
+        width: 100%;
+        margin: 0 auto;
+        height: 600px;
+    }
+.sgt-scope .scroll-cue{
+        display: none;
+    }
+.sgt-scope .section-head{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+.sgt-scope .section-head.is-center{
+        align-items: center;
+    }
+.sgt-scope .cats-grid{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 380px repeat(2, 280px);
+    }
+.sgt-scope .cat.is-feature{
+        grid-row: auto;
+        grid-column: 1 / -1;
+    }
+.sgt-scope .cat.is-feature .cat-art{
+        inset: 0 0 0 40%;
+    }
+.sgt-scope .cat.is-feature .cat-info{
+        max-width: 50%;
+    }
+.sgt-scope .finder-panel{
+        grid-template-columns: 1fr;
+        padding: 40px;
+        gap: 10px;
+        text-align: center;
+    }
+.sgt-scope .finder-visual{
+        min-height: 360px;
+    }
+.sgt-scope .finder-copy > p{
+        margin-left: auto;
+        margin-right: auto;
+    }
+.sgt-scope .pyramid{
+        text-align: left;
+    }
+.sgt-scope .finder-meta,.sgt-scope .finder-cta{
+        justify-content: center;
+    }
+.sgt-scope .craft .container{
+        grid-template-columns: 1fr;
+    }
+.sgt-scope .craft-visual{
+        max-width: 560px;
+        width: 100%;
+        margin: 0 auto;
+    }
+.sgt-scope .ritual-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 24px;
+    }
+.sgt-scope .step::after{
+        display: none;
+    }
+.sgt-scope .edition{
+        grid-template-columns: 1fr;
+        padding: 56px 40px;
+        text-align: center;
+    }
+.sgt-scope .edition-copy > p{
+        margin-left: auto;
+        margin-right: auto;
+    }
+.sgt-scope .countdown,.sgt-scope .edition-cta{
+        justify-content: center;
+    }
+.sgt-scope .edition-visual{
+        min-height: 400px;
+        order: -1;
+    }
+.sgt-scope .journal-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+.sgt-scope .journal-grid .post:last-child{
+        display: none;
+    }
+.sgt-scope .services{
+        grid-template-columns: repeat(2, 1fr);
+    }
+.sgt-scope .service:nth-child(3){
+        border-left: 0;
+    }
+.sgt-scope .service:nth-child(n + 3){
+        border-top: 1px solid var(--line);
+    }
+.sgt-scope .newsletter{
+        grid-template-columns: 1fr;
+        padding: 48px 40px;
+        text-align: center;
+    }
+.sgt-scope .news-art{
+        min-height: 200px;
+    }
+.sgt-scope .news-form{
+        margin: 0 auto;
+    }
+.sgt-scope p.news-note{
+        margin-left: 0;
+    }
+.sgt-scope .footer{
+        margin-top: 90px;
+    }
+.sgt-scope .footer-top{
+        grid-template-columns: repeat(3, 1fr);
+    }
+.sgt-scope .footer-about{
+        grid-column: 1 / -1;
+    }}
+@media (max-width: 767.98px){.sgt-scope .announce-side{
+        display: none;
+    }
+.sgt-scope .announce .container{
+        justify-content: center;
+        text-align: center;
+    }
+.sgt-scope .hide-md{
+        display: none;
+    }
+.sgt-scope .section{
+        padding: 72px 0;
+    }
+.sgt-scope .section-head{
+        margin-bottom: 40px;
+    }
+.sgt-scope .hero-stats{
+        gap: 28px;
+    }
+.sgt-scope .hero-stats b{
+        font-size: 30px;
+    }
+.sgt-scope .hero-visual{
+        height: 540px;
+    }
+.sgt-scope .hero-notes span{
+        font-size: 15px;
+    }
+.sgt-scope .tabs{
+        width: 100%;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+.sgt-scope .tabs button{
+        flex: 1;
+        padding: 0 16px;
+    }
+.sgt-scope .products-grid{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px 16px;
+    }
+.sgt-scope .p-actions button{
+        opacity: 1;
+        transform: none;
+    }
+.sgt-scope .p-add{
+        opacity: 1;
+        transform: none;
+        height: 42px;
+        font-size: 12px;
+    }
+.sgt-scope .p-media .bottle{
+        margin-top: -18%;
+    }
+.sgt-scope .p-foot{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+.sgt-scope .pyramid{
+        grid-template-columns: 1fr;
+    }
+.sgt-scope .pyramid div,.sgt-scope .pyramid div + div{
+        padding: 14px 0;
+        border-left: 0;
+    }
+.sgt-scope .pyramid div + div{
+        border-top: 1px solid var(--line);
+    }
+.sgt-scope .craft-arch{
+        height: 480px;
+    }
+.sgt-scope .edition{
+        padding: 44px 24px;
+    }
+.sgt-scope .countdown div{
+        min-width: 0;
+        flex: 1;
+        max-width: 82px;
+    }
+.sgt-scope .footer-bottom{
+        flex-direction: column;
+        text-align: center;
+    }}
+@media (max-width: 575.98px){.sgt-scope .container{
+        padding: 0 16px;
+    }
+.sgt-scope .hide-sm{
+        display: none;
+    }
+.sgt-scope .header .container{
+        gap: 8px;
+    }
+.sgt-scope .logo-text{
+        font-size: 21px;
+    }
+.sgt-scope .logo-text small{
+        display: none;
+    }
+.sgt-scope .logo-mark{
+        width: 30px;
+        height: 30px;
+    }
+.sgt-scope .hero h1{
+        font-size: 44px;
+    }
+.sgt-scope .hero-copy > p{
+        font-size: 16px;
+    }
+.sgt-scope .hero-cta{
+        flex-direction: column;
+        gap: 22px;
+    }
+.sgt-scope .hero-stats{
+        gap: 18px;
+        justify-content: space-between;
+    }
+.sgt-scope .hero-stats b{
+        font-size: 26px;
+    }
+.sgt-scope .hero-stats span{
+        font-size: 12px;
+    }
+.sgt-scope .hero-visual{
+        height: 500px;
+    }
+.sgt-scope .hero-stage{
+        bottom: 118px;
+    }
+.sgt-scope .hero-arch{
+        width: 80%;
+        bottom: 80px;
+    }
+.sgt-scope .hero-notes li{
+        padding: 9px 14px;
+    }
+.sgt-scope .hero-notes .n-heart{
+        top: 30%;
+    }
+.sgt-scope .hero-notes .n-base{
+        left: 0;
+        bottom: 38%;
+    }
+.sgt-scope .hero-card{
+        right: 0;
+        left: auto;
+        bottom: 70px;
+        padding: 12px 12px 12px 16px;
+        gap: 14px;
+    }
+.sgt-scope .hero-card strong{
+        font-size: 18px;
+    }
+.sgt-scope .add{
+        width: 40px;
+        height: 40px;
+    }
+.sgt-scope .marquee-track span{
+        font-size: 20px;
+        gap: 32px;
+        padding-right: 32px;
+    }
+.sgt-scope .cats-grid{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 340px repeat(2, 230px);
+        gap: 12px;
+    }
+.sgt-scope .cat{
+        padding: 18px;
+    }
+.sgt-scope .cat h3{
+        font-size: 20px;
+    }
+.sgt-scope .cat .go{
+        width: 36px;
+        height: 36px;
+        top: 14px;
+        right: 14px;
+    }
+.sgt-scope .cat-art{
+        inset: 0 0 60px;
+    }
+.sgt-scope .cat.is-feature .cat-art{
+        inset: 0 0 110px;
+    }
+.sgt-scope .cat.is-feature .cat-info{
+        max-width: none;
+    }
+.sgt-scope .cat.is-feature h3{
+        font-size: 28px;
+    }
+.sgt-scope .cat-info p{
+        display: none;
+    }
+.sgt-scope .cat-art .bottle{
+        font-size: calc(var(--s) * 0.8);
+    }
+.sgt-scope .cat-art .bottle.jar{
+        font-size: calc(var(--s) * 0.96);
+    }
+.sgt-scope .p-info h3{
+        font-size: 18px;
+    }
+.sgt-scope .p-notes{
+        font-size: 13px;
+    }
+.sgt-scope .p-meta{
+        font-size: 10px;
+        letter-spacing: 0.08em;
+    }
+.sgt-scope .p-meta span:first-child{
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+.sgt-scope .p-media .bottle{
+        font-size: calc(var(--s) * 0.78);
+    }
+.sgt-scope .p-media .bottle.jar{
+        font-size: calc(var(--s) * 0.94);
+    }
+.sgt-scope .p-badge{
+        top: 10px;
+        left: 10px;
+        padding: 5px 9px;
+        font-size: 9px;
+    }
+.sgt-scope .p-actions{
+        top: 8px;
+        right: 8px;
+    }
+.sgt-scope .p-actions button{
+        width: 34px;
+        height: 34px;
+        font-size: 12px;
+    }
+.sgt-scope .p-actions button:nth-child(2){
+        display: none;
+    }
+.sgt-scope .p-add{
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        height: 38px;
+        font-size: 11px;
+        letter-spacing: 0.06em;
+    }
+.sgt-scope .families button{
+        height: 46px;
+        padding: 0 18px 0 14px;
+        font-size: 17px;
+    }
+.sgt-scope .finder-panel{
+        padding: 28px 18px;
+        border-radius: 24px;
+    }
+.sgt-scope .finder-visual{
+        min-height: 300px;
+    }
+.sgt-scope .finder-cta{
+        flex-direction: column;
+        gap: 20px;
+    }
+.sgt-scope .craft-visual{
+        padding: 0 10px;
+    }
+.sgt-scope .craft-arch{
+        height: 420px;
+    }
+.sgt-scope .craft-chip{
+        padding: 9px 14px;
+        font-size: 12px;
+    }
+.sgt-scope .craft-badge{
+        width: 100px;
+        height: 100px;
+        right: 0;
+    }
+.sgt-scope .craft-badge b{
+        font-size: 26px;
+    }
+.sgt-scope .ritual-grid{
+        gap: 32px 12px;
+    }
+.sgt-scope .step-art{
+        height: 220px;
+    }
+.sgt-scope .step-art .bottle{
+        font-size: calc(var(--s) * 0.8);
+    }
+.sgt-scope .step-art .bottle.jar{
+        font-size: calc(var(--s) * 0.96);
+    }
+.sgt-scope .step h3{
+        font-size: 21px;
+    }
+.sgt-scope .step p{
+        font-size: 14px;
+    }
+.sgt-scope .ritual .section-head .btn{
+        width: 100%;
+    }
+.sgt-scope .countdown{
+        gap: 8px;
+    }
+.sgt-scope .countdown b{
+        font-size: 28px;
+    }
+.sgt-scope .countdown span{
+        font-size: 9px;
+        letter-spacing: 0.12em;
+    }
+.sgt-scope .edition-cta .btn{
+        width: 100%;
+    }
+.sgt-scope .edition-visual{
+        min-height: 340px;
+    }
+.sgt-scope .edition-glow{
+        width: 260px;
+        height: 260px;
+    }
+.sgt-scope .journal-grid{
+        grid-template-columns: 1fr;
+    }
+.sgt-scope .journal-grid .post:last-child{
+        display: block;
+    }
+.sgt-scope .services{
+        grid-template-columns: 1fr;
+    }
+.sgt-scope .service + .service{
+        border-left: 0;
+        border-top: 1px solid var(--line);
+    }
+.sgt-scope .service{
+        padding: 22px 4px;
+    }
+.sgt-scope .newsletter{
+        padding: 36px 18px;
+    }
+.sgt-scope .news-form{
+        flex-direction: column;
+        border-radius: 22px;
+        background: transparent;
+        border: 0;
+        padding: 0;
+    }
+.sgt-scope .news-form input{
+        height: 52px;
+        border-radius: 999px;
+        border: 1px solid var(--line-strong);
+    }
+.sgt-scope .news-form .btn{
+        height: 52px;
+    }
+.sgt-scope .footer-top{
+        grid-template-columns: 1fr 1fr;
+        gap: 36px 20px;
+    }
+.sgt-scope .to-top{
+        right: 16px;
+        bottom: 16px;
+        width: 44px;
+        height: 44px;
+    }}
+@media (prefers-reduced-motion: reduce){.sgt-scope *,.sgt-scope *::before,.sgt-scope *::after{
+        animation: none !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+.sgt-scope .reveal{
+        opacity: 1;
+        transform: none;
+    }}
+.sgt-scope .rv,.sgt-scope .reveal{opacity:1;transform:none}
+:root{--sgs-price:#d4ae6a;--sgs-radius:10px;--sgs-field:8px;--sgs-shadow:0 12px 32px rgba(0,0,0,.14);--sgs-bg:#0e0c0b;--sgs-text:#f4ede4;--sgs-input:#0e0c0b;--sgs-button:#d4ae6a;--sgs-accent:#d4ae6a;--sgs-button-text:#0e0c0b;--sgs-mark:color-mix(in srgb,#d4ae6a 28%,transparent);--sgs-hover:color-mix(in srgb,#d4ae6a 9%,transparent);--sgs-border:color-mix(in srgb,#f4ede4 16%,transparent)}
+.sg-search,.sg-search-results,#sg-search-popup{font-family:'Manrope',system-ui,sans-serif}
+.sg-search-results .sg-s-h,.sg-search-results strong{font-family:'Bodoni Moda',system-ui,sans-serif}
+.sg-search-results .sg-s-banner{background:color-mix(in srgb,#d4ae6a 14%,#0e0c0b)}

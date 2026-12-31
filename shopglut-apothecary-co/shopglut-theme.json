@@ -1,0 +1,404 @@
+{
+ "format": 1,
+ "id": "store-fortyeight",
+ "name": "Apothecary & Co",
+ "slug": "shopglut-apothecary-co",
+ "tier": "free",
+ "style": {
+  "accent": "#2f5d50",
+  "hf": "Libre Baskerville",
+  "bf": "Source Sans 3",
+  "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-minimal",
+  "hs-rule"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to basket</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><p class=\"unit\" style=\"font-size:13px;color:var(--muted);margin-top:-4px\">20 sachets</p><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to basket\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to basket</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#2f5d50",
+  "bg": "#f4f1ea",
+  "ink": "#1e2b26",
+  "hf": "Libre Baskerville",
+  "bf": "Source Sans 3"
+ },
+ "designs": [
+  {
+   "id": "t-store-fortyeight-product-thumbnails-with-framed-related-items",
+   "kind": "product",
+   "tier": "free",
+   "title": "Apothecary & Co: Thumbnails with framed related items",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "themes/demo-fortyeight/product-03.html",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "underline",
+    "card": "framed",
+    "mid": [
+     "stockbar"
+    ],
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related",
+     "perks"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-fortyeight-cart-steps-table-and-totals",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Apothecary & Co: Steps, table and totals",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "themes/demo-fortyeight/cart-02.html",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "below": [
+     "perks",
+     "cross"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fortyeight-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Apothecary & Co: Free delivery meter cart",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "themes/demo-fortyeight/cart-03.html",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fortyeight-checkout-notices-billing-and-order-box",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Apothecary & Co: Notices, billing and order box",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "themes/demo-fortyeight/checkout-02.html",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login",
+     "code"
+    ],
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fortyeight-checkout-four-part-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Apothecary & Co: Four-part checkout",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "themes/demo-fortyeight/checkout-03.html",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fortyeight-my-account-login-and-register-cards",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Apothecary & Co: Login and register cards",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "themes/demo-fortyeight/my-account-03.html",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "auth": "two-cards"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fortyeight-order-complete-details-with-address-column",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Apothecary & Co: Details with address column",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "themes/demo-fortyeight/order-complete-02.html",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fortyeight-order-complete-address-column-first",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Apothecary & Co: Address column first",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "themes/demo-fortyeight/order-complete-03.html",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "tint",
+    "layout": "two-rev",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-fortyeight-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Apothecary & Co: Left filters, three columns",
+   "theme": {
+    "id": "store-fortyeight",
+    "name": "Apothecary & Co"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#2f5d50",
+    "hf": "Libre Baskerville",
+    "bf": "Source Sans 3",
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-fortyeight/product-03.html": "t-store-fortyeight-product-thumbnails-with-framed-related-items",
+  "themes/demo-fortyeight/cart-02.html": "t-store-fortyeight-cart-steps-table-and-totals",
+  "themes/demo-fortyeight/cart-03.html": "t-store-fortyeight-cart-free-delivery-meter-cart",
+  "themes/demo-fortyeight/checkout-02.html": "t-store-fortyeight-checkout-notices-billing-and-order-box",
+  "themes/demo-fortyeight/checkout-03.html": "t-store-fortyeight-checkout-four-part-checkout",
+  "themes/demo-fortyeight/my-account-03.html": "t-store-fortyeight-my-account-login-and-register-cards",
+  "themes/demo-fortyeight/order-complete-02.html": "t-store-fortyeight-order-complete-details-with-address-column",
+  "themes/demo-fortyeight/order-complete-03.html": "t-store-fortyeight-order-complete-address-column-first",
+  "demo-fortyeight/shop.html": "t-store-fortyeight-shop-left-filters-three-columns",
+  "demo-fortyeight/shop-list.html": "t-store-fortyeight-shop-left-filters-three-columns",
+  "demo-fortyeight/shop-full-width.html": "t-store-fortyeight-shop-left-filters-three-columns",
+  "demo-fortyeight/product-detail.html": "t-store-fortyeight-product-thumbnails-with-framed-related-items",
+  "demo-fortyeight/product-variable.html": "t-store-fortyeight-product-thumbnails-with-framed-related-items",
+  "demo-fortyeight/cart.html": "t-store-fortyeight-cart-steps-table-and-totals",
+  "demo-fortyeight/checkout.html": "t-store-fortyeight-checkout-notices-billing-and-order-box",
+  "demo-fortyeight/my-account.html": "t-store-fortyeight-my-account-login-and-register-cards",
+  "demo-fortyeight/account-dashboard.html": "t-store-fortyeight-my-account-login-and-register-cards",
+  "demo-fortyeight/order-complete.html": "t-store-fortyeight-order-complete-details-with-address-column"
+ }
+}

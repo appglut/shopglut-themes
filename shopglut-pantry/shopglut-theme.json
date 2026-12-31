@@ -1,0 +1,390 @@
+{
+ "format": 1,
+ "id": "store-twentynine",
+ "name": "Pantry",
+ "slug": "shopglut-pantry",
+ "tier": "free",
+ "style": {
+  "accent": "#c2412d",
+  "hf": "Instrument Serif",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-stripe",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add to bag\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add to bag</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add to bag\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add to bag</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#c2412d",
+  "bg": "#fafaf7",
+  "ink": "#161616",
+  "hf": "Instrument Serif",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-twentynine-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Pantry: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "themes/demo-twentynine/product-03.html",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-twentynine-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Pantry: Free delivery meter cart",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "themes/demo-twentynine/cart-02.html",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-twentynine-cart-pantry-cart-compact-rows",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Pantry: Pantry cart, compact rows",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "themes/demo-twentynine/cart-03.html",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "compact",
+    "shipstyle": "cards",
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-twentynine-checkout-numbered-cards-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Pantry: Numbered cards checkout",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "themes/demo-twentynine/checkout-02.html",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "address",
+     "shipping",
+     "payment"
+    ],
+    "shipstyle": "cards",
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-twentynine-checkout-delivery-slots-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Pantry: Delivery slots checkout",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "themes/demo-twentynine/checkout-03.html",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ],
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-twentynine-my-account-dashboard-with-order-table",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Pantry: Dashboard with order table",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "themes/demo-twentynine/my-account-03.html",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "dash": [
+     "hello",
+     "orders",
+     "addresses"
+    ],
+    "layout": "side"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-twentynine-order-complete-parcel-preview",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Pantry: Parcel preview",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "themes/demo-twentynine/order-complete-02.html",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "gallery",
+     "totals",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-twentynine-order-complete-market-confirmation-with-reward",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Pantry: Market confirmation with reward",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "themes/demo-twentynine/order-complete-03.html",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "reward",
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-twentynine-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Pantry: Left filters, three columns",
+   "theme": {
+    "id": "store-twentynine",
+    "name": "Pantry"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#c2412d",
+    "hf": "Instrument Serif",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-twentynine/product-03.html": "t-store-twentynine-product-dark-jewellery-spotlight",
+  "themes/demo-twentynine/cart-02.html": "t-store-twentynine-cart-free-delivery-meter-cart",
+  "themes/demo-twentynine/cart-03.html": "t-store-twentynine-cart-pantry-cart-compact-rows",
+  "themes/demo-twentynine/checkout-02.html": "t-store-twentynine-checkout-numbered-cards-checkout",
+  "themes/demo-twentynine/checkout-03.html": "t-store-twentynine-checkout-delivery-slots-checkout",
+  "themes/demo-twentynine/my-account-03.html": "t-store-twentynine-my-account-dashboard-with-order-table",
+  "themes/demo-twentynine/order-complete-02.html": "t-store-twentynine-order-complete-parcel-preview",
+  "themes/demo-twentynine/order-complete-03.html": "t-store-twentynine-order-complete-market-confirmation-with-reward",
+  "demo-twentynine/shop.html": "t-store-twentynine-shop-left-filters-three-columns",
+  "demo-twentynine/shop-list.html": "t-store-twentynine-shop-left-filters-three-columns",
+  "demo-twentynine/shop-full-width.html": "t-store-twentynine-shop-left-filters-three-columns",
+  "demo-twentynine/product-detail.html": "t-store-twentynine-product-dark-jewellery-spotlight",
+  "demo-twentynine/product-variable.html": "t-store-twentynine-product-dark-jewellery-spotlight",
+  "demo-twentynine/cart.html": "t-store-twentynine-cart-free-delivery-meter-cart",
+  "demo-twentynine/checkout.html": "t-store-twentynine-checkout-numbered-cards-checkout",
+  "demo-twentynine/my-account.html": "t-store-twentynine-my-account-dashboard-with-order-table",
+  "demo-twentynine/account-dashboard.html": "t-store-twentynine-my-account-dashboard-with-order-table",
+  "demo-twentynine/order-complete.html": "t-store-twentynine-order-complete-parcel-preview"
+ }
+}

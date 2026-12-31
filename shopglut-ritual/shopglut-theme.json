@@ -1,0 +1,381 @@
+{
+ "format": 1,
+ "id": "store-ninetyeight",
+ "name": "Ritual",
+ "slug": "shopglut-ritual",
+ "tier": "free",
+ "style": {
+  "accent": "#b45a2c",
+  "hf": "Fraunces",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-circle",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#b45a2c",
+  "bg": "#faf6f1",
+  "ink": "#21160f",
+  "hf": "Fraunces",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-ninetyeight-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Ritual: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "themes/demo-ninetyeight/product-03.html",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-ninetyeight-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Ritual: Free delivery meter cart",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "themes/demo-ninetyeight/cart-02.html",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-ninetyeight-cart-nursery-cart-with-delivery-area",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Ritual: Nursery cart with delivery area",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "themes/demo-ninetyeight/cart-03.html",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table-framed",
+    "below": [],
+    "shipstyle": "cards"
+   },
+   "slots": [
+    "coupon",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-ninetyeight-checkout-compact-single-column",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Ritual: Compact single column",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "themes/demo-ninetyeight/checkout-02.html",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "single",
+    "secstyle": "tint",
+    "compact": true,
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-ninetyeight-checkout-numbered-cards-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Ritual: Numbered cards checkout",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "themes/demo-ninetyeight/checkout-03.html",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "address",
+     "shipping",
+     "payment"
+    ],
+    "shipstyle": "cards",
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-ninetyeight-my-account-centred-tabbed-sign-in",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Ritual: Centred tabbed sign in",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "themes/demo-ninetyeight/my-account-03.html",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "auth": "centre-tabs"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-ninetyeight-order-complete-inline-thank-you-bar",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Ritual: Inline thank-you bar",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "themes/demo-ninetyeight/order-complete-02.html",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "inline",
+    "strip": "tint",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "summary",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-ninetyeight-order-complete-parcel-preview",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Ritual: Parcel preview",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "themes/demo-ninetyeight/order-complete-03.html",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "gallery",
+     "totals",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-ninetyeight-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Ritual: Left filters, three columns",
+   "theme": {
+    "id": "store-ninetyeight",
+    "name": "Ritual"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#b45a2c",
+    "hf": "Fraunces",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-ninetyeight/product-03.html": "t-store-ninetyeight-product-dark-jewellery-spotlight",
+  "themes/demo-ninetyeight/cart-02.html": "t-store-ninetyeight-cart-free-delivery-meter-cart",
+  "themes/demo-ninetyeight/cart-03.html": "t-store-ninetyeight-cart-nursery-cart-with-delivery-area",
+  "themes/demo-ninetyeight/checkout-02.html": "t-store-ninetyeight-checkout-compact-single-column",
+  "themes/demo-ninetyeight/checkout-03.html": "t-store-ninetyeight-checkout-numbered-cards-checkout",
+  "themes/demo-ninetyeight/my-account-03.html": "t-store-ninetyeight-my-account-centred-tabbed-sign-in",
+  "themes/demo-ninetyeight/order-complete-02.html": "t-store-ninetyeight-order-complete-inline-thank-you-bar",
+  "themes/demo-ninetyeight/order-complete-03.html": "t-store-ninetyeight-order-complete-parcel-preview",
+  "demo-ninetyeight/shop.html": "t-store-ninetyeight-shop-left-filters-three-columns",
+  "demo-ninetyeight/shop-list.html": "t-store-ninetyeight-shop-left-filters-three-columns",
+  "demo-ninetyeight/shop-full-width.html": "t-store-ninetyeight-shop-left-filters-three-columns",
+  "demo-ninetyeight/product-detail.html": "t-store-ninetyeight-product-dark-jewellery-spotlight",
+  "demo-ninetyeight/product-variable.html": "t-store-ninetyeight-product-dark-jewellery-spotlight",
+  "demo-ninetyeight/cart.html": "t-store-ninetyeight-cart-free-delivery-meter-cart",
+  "demo-ninetyeight/checkout.html": "t-store-ninetyeight-checkout-compact-single-column",
+  "demo-ninetyeight/my-account.html": "t-store-ninetyeight-my-account-centred-tabbed-sign-in",
+  "demo-ninetyeight/account-dashboard.html": "t-store-ninetyeight-my-account-centred-tabbed-sign-in",
+  "demo-ninetyeight/order-complete.html": "t-store-ninetyeight-order-complete-inline-thank-you-bar"
+ }
+}

@@ -1,0 +1,47 @@
+/* What the store website's own sheet does not cover: WordPress pages and the room between header and footer. */
+body.sgwt { margin: 0; }
+.sgwt-top, .sgwt-bottom { display: contents; }
+.sgwt-home { display: block; }
+.sgwt-main { display: block; min-height: 40vh; }
+.sgwt-page { max-width: 1120px; margin: 0 auto; padding: 32px 20px 56px; }
+.sgwt-page img { max-width: 100%; height: auto; }
+.sgwt-comments input:not([type=checkbox]):not([type=submit]), .sgwt-comments textarea { display: block; width: 100%; max-width: 560px; box-sizing: border-box; padding: 10px 12px; border: 1px solid #c9ccd1; border-radius: 6px; font: inherit; }
+.sgwt-comments .comment-list { padding-left: 20px; }
+.sgt-scope .sgwt-count:empty { display: none; }
+/* A product rail clips what sits inside it, the hidden price texts of WooCommerce included (they widened the page). */
+.sgt-scope .scroll { position: relative; }
+/* The number on a cart button. */
+.sgt-scope .sgwt-btn-count { display: inline-block; min-width: 20px; margin-left: 6px; padding: 0 6px; border-radius: 99px; background: rgba(255, 255, 255, .25); color: inherit; font-size: 12px; font-weight: 700; line-height: 20px; text-align: center; }
+.sgt-scope .sgwt-btn-count:empty { display: none; }
+.admin-bar .sgt-scope header[class] { top: 32px; }
+@media (max-width: 782px) { .admin-bar .sgt-scope header[class] { top: 46px; } }
+/* Demo counters without a live number leave no empty dot. */
+.sgt-scope a > b:empty { display: none; }
+.sgwt-card-swatches{padding:6px 0 12px}.sgwt-scope .card .shopglut-wl-btn--on-image,.sgt-scope .card .shopglut-wl-btn--on-image{top:10px;right:10px}
+.sgwt .shopglut-wl-btn--on-image{background:#fff;color:#1f2937}.sgwt .shopglut-wl-btn--on-image:hover{color:#e11d48}.sgwt .shopglut-wl-btn--on-image.is-added{color:#e11d48}
+.sgwt .shopglut-wl-btn--on-image .shopglut-wl-icons{color:inherit}
+.sgwt [data-sgwt-heart="row"]>.shopglut-wl-btn--on-image{left:12px;right:auto;top:12px;width:32px;height:32px}
+*:has(>.sgwt-card-swatches){grid-template-columns:minmax(0,1fr);min-width:0}.sgwt-card-swatches{min-width:0;max-width:100%;box-sizing:border-box}.sgwt-card-swatches .sgs-items{flex-wrap:wrap}
+
+.sgwt-card-buttons{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sgwt-wishlist-spot{display:inline-flex;align-items:center;margin-right:12px}
+.sgwt-wishlist-spot a{color:inherit;text-decoration:none}
+/* The account icon and its menu (Login & Register module). */
+.sgwt-account-spot{display:inline-flex;align-items:center;margin-right:12px}
+.sgt-scope .sglr-account ul{display:block}
+/* Module badges above a product name; a menu row also has its image badges there. */
+.sgwt-card-badges{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:0 0 6px}
+.sgwt-card-badges .shopglut-badges{position:static;display:inline-flex;flex-wrap:wrap;gap:4px;transform:none}
+.sgwt-card-badges .shopglut-badges-inline{margin:0}
+.mt>.sgwt-card-badges{margin:0;flex:none}
+/* Phones: a cart button beside the wishlist and search icons keeps its icon and number only, so the header fits. */
+@media (max-width:560px){
+.sgt-scope .hIr>.btn[href]{font-size:0;gap:0;padding:0 7px;min-height:42px;display:inline-flex;align-items:center}
+.sgt-scope .hI{gap:6px}
+.sgt-scope .hIr{gap:4px}
+.sgt-scope .hIr>.btn[href] i{font-size:16px;margin:0}
+.sgt-scope .hIr>.btn[href] .sgwt-btn-count{margin-left:4px;padding:0 5px}
+.sgt-scope .hIr .sgwt-wishlist-spot,.sgt-scope .hIr .sgwt-account-spot{margin-right:0}
+}
+/* The smallest phones: the name and the icons fit without the logo's square. */
+@media (max-width:389px){.sgt-scope .hI .brand .bm{display:none}}

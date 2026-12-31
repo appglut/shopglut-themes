@@ -1,0 +1,392 @@
+{
+ "format": 1,
+ "id": "store-thirtyfour",
+ "name": "Bloom Lab",
+ "slug": "shopglut-bloom-lab",
+ "tier": "free",
+ "style": {
+  "accent": "#ff4f9a",
+  "hf": "Unbounded",
+  "bf": "DM Sans",
+  "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-brutal",
+  "hs-box"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 5,
+   "card": "<article class=\"fc\"><div class=\"media\" style=\"--ar:1\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"></div><h3><a href=\"{{url}}\">{{name}}</a></h3><p class=\"price\">{{price}}</p></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#ff4f9a",
+  "bg": "#fff6fa",
+  "ink": "#1a1020",
+  "hf": "Unbounded",
+  "bf": "DM Sans"
+ },
+ "designs": [
+  {
+   "id": "t-store-thirtyfour-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Bloom Lab: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "themes/demo-thirtyfour/product-03.html",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-thirtyfour-cart-fresh-basket-rows",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Bloom Lab: Fresh basket rows",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "themes/demo-thirtyfour/cart-02.html",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "side",
+    "items": "compact",
+    "before": [
+     "freebar-done"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-thirtyfour-cart-soft-title-cart-with-rail",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Bloom Lab: Soft title cart with rail",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "themes/demo-thirtyfour/cart-03.html",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "layout": "side",
+    "items": "cards",
+    "below": [
+     "cross-rail"
+    ],
+    "card": "pill"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-thirtyfour-checkout-market-checkout-with-free-delivery",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Bloom Lab: Market checkout with free delivery",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "themes/demo-thirtyfour/checkout-02.html",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "side",
+    "before": [
+     "freebar"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-thirtyfour-checkout-soft-title-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Bloom Lab: Soft title checkout",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "themes/demo-thirtyfour/checkout-03.html",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "layout": "side",
+    "secstyle": "flat",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-thirtyfour-my-account-soft-dashboard-with-tiles",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Bloom Lab: Soft dashboard with tiles",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "themes/demo-thirtyfour/my-account-03.html",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "dash": [
+     "hello",
+     "tiles",
+     "info"
+    ],
+    "layout": "top",
+    "navstyle": "pills"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-thirtyfour-order-complete-create-account-prompt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Bloom Lab: Create-account prompt",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "themes/demo-thirtyfour/order-complete-02.html",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "details",
+     "account",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-thirtyfour-order-complete-dark-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Bloom Lab: Dark receipt",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "themes/demo-thirtyfour/order-complete-03.html",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "hero": "card",
+    "strip": "tint",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-thirtyfour-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Bloom Lab: Left filters, three columns",
+   "theme": {
+    "id": "store-thirtyfour",
+    "name": "Bloom Lab"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#ff4f9a",
+    "hf": "Unbounded",
+    "bf": "DM Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-thirtyfour/product-03.html": "t-store-thirtyfour-product-dark-jewellery-spotlight",
+  "themes/demo-thirtyfour/cart-02.html": "t-store-thirtyfour-cart-fresh-basket-rows",
+  "themes/demo-thirtyfour/cart-03.html": "t-store-thirtyfour-cart-soft-title-cart-with-rail",
+  "themes/demo-thirtyfour/checkout-02.html": "t-store-thirtyfour-checkout-market-checkout-with-free-delivery",
+  "themes/demo-thirtyfour/checkout-03.html": "t-store-thirtyfour-checkout-soft-title-checkout",
+  "themes/demo-thirtyfour/my-account-03.html": "t-store-thirtyfour-my-account-soft-dashboard-with-tiles",
+  "themes/demo-thirtyfour/order-complete-02.html": "t-store-thirtyfour-order-complete-create-account-prompt",
+  "themes/demo-thirtyfour/order-complete-03.html": "t-store-thirtyfour-order-complete-dark-receipt",
+  "demo-thirtyfour/shop.html": "t-store-thirtyfour-shop-left-filters-three-columns",
+  "demo-thirtyfour/shop-list.html": "t-store-thirtyfour-shop-left-filters-three-columns",
+  "demo-thirtyfour/shop-full-width.html": "t-store-thirtyfour-shop-left-filters-three-columns",
+  "demo-thirtyfour/product-detail.html": "t-store-thirtyfour-product-dark-jewellery-spotlight",
+  "demo-thirtyfour/product-variable.html": "t-store-thirtyfour-product-dark-jewellery-spotlight",
+  "demo-thirtyfour/cart.html": "t-store-thirtyfour-cart-fresh-basket-rows",
+  "demo-thirtyfour/checkout.html": "t-store-thirtyfour-checkout-market-checkout-with-free-delivery",
+  "demo-thirtyfour/my-account.html": "t-store-thirtyfour-my-account-soft-dashboard-with-tiles",
+  "demo-thirtyfour/account-dashboard.html": "t-store-thirtyfour-my-account-soft-dashboard-with-tiles",
+  "demo-thirtyfour/order-complete.html": "t-store-thirtyfour-order-complete-create-account-prompt"
+ }
+}

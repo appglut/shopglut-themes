@@ -1,0 +1,392 @@
+{
+ "format": 1,
+ "id": "store-eightythree",
+ "name": "Grain",
+ "slug": "shopglut-grain",
+ "tier": "free",
+ "style": {
+  "accent": "#b0603a",
+  "hf": "Syne",
+  "bf": "Manrope",
+  "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-stripe",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#b0603a",
+  "bg": "#f3efe9",
+  "ink": "#1b1814",
+  "hf": "Syne",
+  "bf": "Manrope"
+ },
+ "designs": [
+  {
+   "id": "t-store-eightythree-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Grain: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "themes/demo-eightythree/product-03.html",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-eightythree-cart-fresh-basket-rows",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Grain: Fresh basket rows",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "themes/demo-eightythree/cart-02.html",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "side",
+    "items": "compact",
+    "before": [
+     "freebar-done"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eightythree-cart-soft-title-cart-with-rail",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Grain: Soft title cart with rail",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "themes/demo-eightythree/cart-03.html",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "layout": "side",
+    "items": "cards",
+    "below": [
+     "cross-rail"
+    ],
+    "card": "pill"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eightythree-checkout-market-checkout-with-free-delivery",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Grain: Market checkout with free delivery",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "themes/demo-eightythree/checkout-02.html",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "side",
+    "before": [
+     "freebar"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eightythree-checkout-soft-title-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Grain: Soft title checkout",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "themes/demo-eightythree/checkout-03.html",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "layout": "side",
+    "secstyle": "flat",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eightythree-my-account-soft-dashboard-with-tiles",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Grain: Soft dashboard with tiles",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "themes/demo-eightythree/my-account-03.html",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "dash": [
+     "hello",
+     "tiles",
+     "info"
+    ],
+    "layout": "top",
+    "navstyle": "pills"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eightythree-order-complete-create-account-prompt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Grain: Create-account prompt",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "themes/demo-eightythree/order-complete-02.html",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "details",
+     "account",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eightythree-order-complete-dark-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Grain: Dark receipt",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "themes/demo-eightythree/order-complete-03.html",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "hero": "card",
+    "strip": "tint",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-eightythree-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Grain: Left filters, three columns",
+   "theme": {
+    "id": "store-eightythree",
+    "name": "Grain"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#b0603a",
+    "hf": "Syne",
+    "bf": "Manrope",
+    "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-eightythree/product-03.html": "t-store-eightythree-product-dark-jewellery-spotlight",
+  "themes/demo-eightythree/cart-02.html": "t-store-eightythree-cart-fresh-basket-rows",
+  "themes/demo-eightythree/cart-03.html": "t-store-eightythree-cart-soft-title-cart-with-rail",
+  "themes/demo-eightythree/checkout-02.html": "t-store-eightythree-checkout-market-checkout-with-free-delivery",
+  "themes/demo-eightythree/checkout-03.html": "t-store-eightythree-checkout-soft-title-checkout",
+  "themes/demo-eightythree/my-account-03.html": "t-store-eightythree-my-account-soft-dashboard-with-tiles",
+  "themes/demo-eightythree/order-complete-02.html": "t-store-eightythree-order-complete-create-account-prompt",
+  "themes/demo-eightythree/order-complete-03.html": "t-store-eightythree-order-complete-dark-receipt",
+  "demo-eightythree/shop.html": "t-store-eightythree-shop-left-filters-three-columns",
+  "demo-eightythree/shop-list.html": "t-store-eightythree-shop-left-filters-three-columns",
+  "demo-eightythree/shop-full-width.html": "t-store-eightythree-shop-left-filters-three-columns",
+  "demo-eightythree/product-detail.html": "t-store-eightythree-product-dark-jewellery-spotlight",
+  "demo-eightythree/product-variable.html": "t-store-eightythree-product-dark-jewellery-spotlight",
+  "demo-eightythree/cart.html": "t-store-eightythree-cart-fresh-basket-rows",
+  "demo-eightythree/checkout.html": "t-store-eightythree-checkout-market-checkout-with-free-delivery",
+  "demo-eightythree/my-account.html": "t-store-eightythree-my-account-soft-dashboard-with-tiles",
+  "demo-eightythree/account-dashboard.html": "t-store-eightythree-my-account-soft-dashboard-with-tiles",
+  "demo-eightythree/order-complete.html": "t-store-eightythree-order-complete-create-account-prompt"
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "format": 1,
+ "id": "store-eightyseven",
+ "name": "Woolly",
+ "slug": "shopglut-woolly",
+ "tier": "free",
+ "style": {
+  "accent": "#c0506d",
+  "hf": "DM Serif Display",
+  "bf": "Nunito Sans",
+  "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-circle",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\" data-in=\"kits\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#c0506d",
+  "bg": "#fbf6f3",
+  "ink": "#2b2224",
+  "hf": "DM Serif Display",
+  "bf": "Nunito Sans"
+ },
+ "designs": [
+  {
+   "id": "t-store-eightyseven-product-thumbnails-with-framed-related-items",
+   "kind": "product",
+   "tier": "free",
+   "title": "Woolly: Thumbnails with framed related items",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "themes/demo-eightyseven/product-03.html",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "underline",
+    "card": "framed",
+    "mid": [
+     "stockbar"
+    ],
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related",
+     "perks"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-eightyseven-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Woolly: Free delivery meter cart",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "themes/demo-eightyseven/cart-02.html",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eightyseven-cart-totals-with-login-notice",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Woolly: Totals with login notice",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "themes/demo-eightyseven/cart-03.html",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "cards",
+    "before": [
+     "notice"
+    ],
+    "extra": [
+     "perks"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eightyseven-checkout-four-part-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Woolly: Four-part checkout",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "themes/demo-eightyseven/checkout-02.html",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eightyseven-checkout-two-card-payment-grid",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Woolly: Two-card payment grid",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "themes/demo-eightyseven/checkout-03.html",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "code"
+    ],
+    "sections": [
+     "address",
+     "shipping",
+     "payment"
+    ],
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eightyseven-my-account-flat-two-column-sign-in",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Woolly: Flat two-column sign in",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "themes/demo-eightyseven/my-account-03.html",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "auth": "two-flat"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eightyseven-order-complete-address-column-first",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Woolly: Address column first",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "themes/demo-eightyseven/order-complete-02.html",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "tint",
+    "layout": "two-rev",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eightyseven-order-complete-narrow-confirmation",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Woolly: Narrow confirmation",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "themes/demo-eightyseven/order-complete-03.html",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-eightyseven-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Woolly: Left filters, three columns",
+   "theme": {
+    "id": "store-eightyseven",
+    "name": "Woolly"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#c0506d",
+    "hf": "DM Serif Display",
+    "bf": "Nunito Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-eightyseven/product-03.html": "t-store-eightyseven-product-thumbnails-with-framed-related-items",
+  "themes/demo-eightyseven/cart-02.html": "t-store-eightyseven-cart-free-delivery-meter-cart",
+  "themes/demo-eightyseven/cart-03.html": "t-store-eightyseven-cart-totals-with-login-notice",
+  "themes/demo-eightyseven/checkout-02.html": "t-store-eightyseven-checkout-four-part-checkout",
+  "themes/demo-eightyseven/checkout-03.html": "t-store-eightyseven-checkout-two-card-payment-grid",
+  "themes/demo-eightyseven/my-account-03.html": "t-store-eightyseven-my-account-flat-two-column-sign-in",
+  "themes/demo-eightyseven/order-complete-02.html": "t-store-eightyseven-order-complete-address-column-first",
+  "themes/demo-eightyseven/order-complete-03.html": "t-store-eightyseven-order-complete-narrow-confirmation",
+  "demo-eightyseven/shop.html": "t-store-eightyseven-shop-left-filters-three-columns",
+  "demo-eightyseven/shop-list.html": "t-store-eightyseven-shop-left-filters-three-columns",
+  "demo-eightyseven/shop-full-width.html": "t-store-eightyseven-shop-left-filters-three-columns",
+  "demo-eightyseven/product-detail.html": "t-store-eightyseven-product-thumbnails-with-framed-related-items",
+  "demo-eightyseven/product-variable.html": "t-store-eightyseven-product-thumbnails-with-framed-related-items",
+  "demo-eightyseven/cart.html": "t-store-eightyseven-cart-free-delivery-meter-cart",
+  "demo-eightyseven/checkout.html": "t-store-eightyseven-checkout-four-part-checkout",
+  "demo-eightyseven/my-account.html": "t-store-eightyseven-my-account-flat-two-column-sign-in",
+  "demo-eightyseven/account-dashboard.html": "t-store-eightyseven-my-account-flat-two-column-sign-in",
+  "demo-eightyseven/order-complete.html": "t-store-eightyseven-order-complete-address-column-first"
+ }
+}

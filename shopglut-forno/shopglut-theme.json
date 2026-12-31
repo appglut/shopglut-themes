@@ -1,0 +1,403 @@
+{
+ "format": 1,
+ "id": "store-nineteen",
+ "name": "Forno",
+ "slug": "shopglut-forno",
+ "tier": "free",
+ "style": {
+  "accent": "#c0392b",
+  "hf": "Montserrat",
+  "bf": "Work Sans",
+  "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+ },
+ "body_class": [
+  "cs-bordered",
+  "hs-left"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"mrow\" data-in=\"pz\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><div class=\"mi\"><div class=\"mt\"><h3><a href=\"{{url}}\">{{name}}</a></h3><i class=\"dots\"></i><b>{{price}}</b></div><div class=\"mf\"><span>{{cat}}</span><a class=\"add\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-plus\"></i> Add</a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#c0392b",
+  "bg": "#fdf8f0",
+  "ink": "#241a12",
+  "hf": "Montserrat",
+  "bf": "Work Sans"
+ },
+ "designs": [
+  {
+   "id": "t-store-nineteen-product-thumbnails-with-framed-related-items",
+   "kind": "product",
+   "tier": "free",
+   "title": "Forno: Thumbnails with framed related items",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "themes/demo-nineteen/product-03.html",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "underline",
+    "card": "framed",
+    "mid": [
+     "stockbar"
+    ],
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related",
+     "perks"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-nineteen-cart-gift-cart-with-wrap-option",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Forno: Gift cart with wrap option",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "themes/demo-nineteen/cart-02.html",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table",
+    "shipstyle": "cards",
+    "extra": [
+     "giftwrap",
+     "note"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-nineteen-cart-option-store-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Forno: Option store cart",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "themes/demo-nineteen/cart-03.html",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "extra": [
+     "note"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-nineteen-checkout-short-numbered-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Forno: Short numbered checkout",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "themes/demo-nineteen/checkout-02.html",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "compact": true,
+    "sections": [
+     "address",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-nineteen-checkout-flat-numbered-steps",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Forno: Flat numbered steps",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "themes/demo-nineteen/checkout-03.html",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "layout": "side",
+    "secstyle": "flat",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-nineteen-my-account-tile-dashboard",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Forno: Tile dashboard",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "themes/demo-nineteen/my-account-03.html",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "dash": [
+     "hello",
+     "tiles",
+     "orders"
+    ],
+    "layout": "side",
+    "navstyle": "card"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-nineteen-order-complete-soft-title-two-columns",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Forno: Soft title, two columns",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "themes/demo-nineteen/order-complete-02.html",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "hero": "card",
+    "layout": "two",
+    "main": [
+     "details",
+     "addresses"
+    ],
+    "aside": [
+     "next",
+     "help"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-nineteen-order-complete-receipt-with-suggestions",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Forno: Receipt with suggestions",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "themes/demo-nineteen/order-complete-03.html",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "photo",
+    "hero": "card",
+    "strip": "line",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-nineteen-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Forno: Left filters, three columns",
+   "theme": {
+    "id": "store-nineteen",
+    "name": "Forno"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#c0392b",
+    "hf": "Montserrat",
+    "bf": "Work Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-nineteen/product-03.html": "t-store-nineteen-product-thumbnails-with-framed-related-items",
+  "themes/demo-nineteen/cart-02.html": "t-store-nineteen-cart-gift-cart-with-wrap-option",
+  "themes/demo-nineteen/cart-03.html": "t-store-nineteen-cart-option-store-cart",
+  "themes/demo-nineteen/checkout-02.html": "t-store-nineteen-checkout-short-numbered-checkout",
+  "themes/demo-nineteen/checkout-03.html": "t-store-nineteen-checkout-flat-numbered-steps",
+  "themes/demo-nineteen/my-account-03.html": "t-store-nineteen-my-account-tile-dashboard",
+  "themes/demo-nineteen/order-complete-02.html": "t-store-nineteen-order-complete-soft-title-two-columns",
+  "themes/demo-nineteen/order-complete-03.html": "t-store-nineteen-order-complete-receipt-with-suggestions",
+  "demo-nineteen/shop.html": "t-store-nineteen-shop-left-filters-three-columns",
+  "demo-nineteen/shop-list.html": "t-store-nineteen-shop-left-filters-three-columns",
+  "demo-nineteen/shop-full-width.html": "t-store-nineteen-shop-left-filters-three-columns",
+  "demo-nineteen/product-detail.html": "t-store-nineteen-product-thumbnails-with-framed-related-items",
+  "demo-nineteen/product-variable.html": "t-store-nineteen-product-thumbnails-with-framed-related-items",
+  "demo-nineteen/cart.html": "t-store-nineteen-cart-gift-cart-with-wrap-option",
+  "demo-nineteen/checkout.html": "t-store-nineteen-checkout-short-numbered-checkout",
+  "demo-nineteen/my-account.html": "t-store-nineteen-my-account-tile-dashboard",
+  "demo-nineteen/account-dashboard.html": "t-store-nineteen-my-account-tile-dashboard",
+  "demo-nineteen/order-complete.html": "t-store-nineteen-order-complete-soft-title-two-columns"
+ }
+}

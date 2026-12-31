@@ -1,0 +1,387 @@
+{
+ "format": 1,
+ "id": "store-ninetytwo",
+ "name": "Packwise",
+ "slug": "shopglut-packwise",
+ "tier": "free",
+ "style": {
+  "accent": "#c1601d",
+  "hf": "Space Grotesk",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-brutal",
+  "hs-box"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><p class=\"unit\" style=\"font-size:13px;color:var(--muted);margin-top:-4px\">Pack of 100</p><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#c1601d",
+  "bg": "#f7f3ec",
+  "ink": "#1d1a16",
+  "hf": "Space Grotesk",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-ninetytwo-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Packwise: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "themes/demo-ninetytwo/product-03.html",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-ninetytwo-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Packwise: Free delivery meter cart",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "themes/demo-ninetytwo/cart-02.html",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-ninetytwo-cart-pantry-cart-compact-rows",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Packwise: Pantry cart, compact rows",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "themes/demo-ninetytwo/cart-03.html",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "compact",
+    "shipstyle": "cards",
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-ninetytwo-checkout-numbered-cards-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Packwise: Numbered cards checkout",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "themes/demo-ninetytwo/checkout-02.html",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "address",
+     "shipping",
+     "payment"
+    ],
+    "shipstyle": "cards",
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-ninetytwo-checkout-delivery-slots-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Packwise: Delivery slots checkout",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "themes/demo-ninetytwo/checkout-03.html",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ],
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-ninetytwo-my-account-dashboard-with-order-table",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Packwise: Dashboard with order table",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "themes/demo-ninetytwo/my-account-03.html",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "dash": [
+     "hello",
+     "orders",
+     "addresses"
+    ],
+    "layout": "side"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-ninetytwo-order-complete-parcel-preview",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Packwise: Parcel preview",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "themes/demo-ninetytwo/order-complete-02.html",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "layout": "centred",
+    "main": [
+     "gallery",
+     "totals",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-ninetytwo-order-complete-market-confirmation-with-reward",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Packwise: Market confirmation with reward",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "themes/demo-ninetytwo/order-complete-03.html",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "reward",
+     "details",
+     "buttons"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-ninetytwo-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Packwise: Left filters, three columns",
+   "theme": {
+    "id": "store-ninetytwo",
+    "name": "Packwise"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#c1601d",
+    "hf": "Space Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-ninetytwo/product-03.html": "t-store-ninetytwo-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-ninetytwo/cart-02.html": "t-store-ninetytwo-cart-free-delivery-meter-cart",
+  "themes/demo-ninetytwo/cart-03.html": "t-store-ninetytwo-cart-pantry-cart-compact-rows",
+  "themes/demo-ninetytwo/checkout-02.html": "t-store-ninetytwo-checkout-numbered-cards-checkout",
+  "themes/demo-ninetytwo/checkout-03.html": "t-store-ninetytwo-checkout-delivery-slots-checkout",
+  "themes/demo-ninetytwo/my-account-03.html": "t-store-ninetytwo-my-account-dashboard-with-order-table",
+  "themes/demo-ninetytwo/order-complete-02.html": "t-store-ninetytwo-order-complete-parcel-preview",
+  "themes/demo-ninetytwo/order-complete-03.html": "t-store-ninetytwo-order-complete-market-confirmation-with-reward",
+  "demo-ninetytwo/shop.html": "t-store-ninetytwo-shop-left-filters-three-columns",
+  "demo-ninetytwo/shop-list.html": "t-store-ninetytwo-shop-left-filters-three-columns",
+  "demo-ninetytwo/shop-full-width.html": "t-store-ninetytwo-shop-left-filters-three-columns",
+  "demo-ninetytwo/product-detail.html": "t-store-ninetytwo-product-classic-gallery-with-boxed-tabs",
+  "demo-ninetytwo/product-variable.html": "t-store-ninetytwo-product-classic-gallery-with-boxed-tabs",
+  "demo-ninetytwo/cart.html": "t-store-ninetytwo-cart-free-delivery-meter-cart",
+  "demo-ninetytwo/checkout.html": "t-store-ninetytwo-checkout-numbered-cards-checkout",
+  "demo-ninetytwo/my-account.html": "t-store-ninetytwo-my-account-dashboard-with-order-table",
+  "demo-ninetytwo/account-dashboard.html": "t-store-ninetytwo-my-account-dashboard-with-order-table",
+  "demo-ninetytwo/order-complete.html": "t-store-ninetytwo-order-complete-parcel-preview"
+ }
+}

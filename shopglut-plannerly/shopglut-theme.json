@@ -1,0 +1,397 @@
+{
+ "format": 1,
+ "id": "store-eightyfive",
+ "name": "Plannerly",
+ "slug": "shopglut-plannerly",
+ "tier": "free",
+ "style": {
+  "accent": "#e16a8a",
+  "hf": "Quicksand",
+  "bf": "Nunito",
+  "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-polaroid",
+  "hs-center"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#e16a8a",
+  "bg": "#fff7f4",
+  "ink": "#2b1f2a",
+  "hf": "Quicksand",
+  "bf": "Nunito"
+ },
+ "designs": [
+  {
+   "id": "t-store-eightyfive-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Plannerly: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "themes/demo-eightyfive/product-03.html",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-eightyfive-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Plannerly: Free delivery meter cart",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "themes/demo-eightyfive/cart-02.html",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eightyfive-cart-gift-cart-with-wrap-option",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Plannerly: Gift cart with wrap option",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "themes/demo-eightyfive/cart-03.html",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "items": "table",
+    "shipstyle": "cards",
+    "extra": [
+     "giftwrap",
+     "note"
+    ],
+    "card": "framed"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-eightyfive-checkout-delivery-slots-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Plannerly: Delivery slots checkout",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "themes/demo-eightyfive/checkout-02.html",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "sections": [
+     "contact",
+     "address",
+     "slot",
+     "payment"
+    ],
+    "pay": "grid"
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eightyfive-checkout-short-numbered-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Plannerly: Short numbered checkout",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "themes/demo-eightyfive/checkout-03.html",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "band",
+    "layout": "side",
+    "numbered": true,
+    "compact": true,
+    "sections": [
+     "address",
+     "payment",
+     "notes"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-eightyfive-my-account-orders-and-account-details",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Plannerly: Orders and account details",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "themes/demo-eightyfive/my-account-03.html",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "dash": [
+     "hello",
+     "orders",
+     "details"
+    ],
+    "layout": "side",
+    "navstyle": "dark"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eightyfive-order-complete-market-confirmation-with-reward",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Plannerly: Market confirmation with reward",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "themes/demo-eightyfive/order-complete-02.html",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "reward",
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-eightyfive-order-complete-soft-title-two-columns",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Plannerly: Soft title, two columns",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "themes/demo-eightyfive/order-complete-03.html",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "hero": "card",
+    "layout": "two",
+    "main": [
+     "details",
+     "addresses"
+    ],
+    "aside": [
+     "next",
+     "help"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-eightyfive-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Plannerly: Left filters, three columns",
+   "theme": {
+    "id": "store-eightyfive",
+    "name": "Plannerly"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#e16a8a",
+    "hf": "Quicksand",
+    "bf": "Nunito",
+    "fonts": "https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-eightyfive/product-03.html": "t-store-eightyfive-product-dark-jewellery-spotlight",
+  "themes/demo-eightyfive/cart-02.html": "t-store-eightyfive-cart-free-delivery-meter-cart",
+  "themes/demo-eightyfive/cart-03.html": "t-store-eightyfive-cart-gift-cart-with-wrap-option",
+  "themes/demo-eightyfive/checkout-02.html": "t-store-eightyfive-checkout-delivery-slots-checkout",
+  "themes/demo-eightyfive/checkout-03.html": "t-store-eightyfive-checkout-short-numbered-checkout",
+  "themes/demo-eightyfive/my-account-03.html": "t-store-eightyfive-my-account-orders-and-account-details",
+  "themes/demo-eightyfive/order-complete-02.html": "t-store-eightyfive-order-complete-market-confirmation-with-reward",
+  "themes/demo-eightyfive/order-complete-03.html": "t-store-eightyfive-order-complete-soft-title-two-columns",
+  "demo-eightyfive/shop.html": "t-store-eightyfive-shop-left-filters-three-columns",
+  "demo-eightyfive/shop-list.html": "t-store-eightyfive-shop-left-filters-three-columns",
+  "demo-eightyfive/shop-full-width.html": "t-store-eightyfive-shop-left-filters-three-columns",
+  "demo-eightyfive/product-detail.html": "t-store-eightyfive-product-dark-jewellery-spotlight",
+  "demo-eightyfive/product-variable.html": "t-store-eightyfive-product-dark-jewellery-spotlight",
+  "demo-eightyfive/cart.html": "t-store-eightyfive-cart-free-delivery-meter-cart",
+  "demo-eightyfive/checkout.html": "t-store-eightyfive-checkout-delivery-slots-checkout",
+  "demo-eightyfive/my-account.html": "t-store-eightyfive-my-account-orders-and-account-details",
+  "demo-eightyfive/account-dashboard.html": "t-store-eightyfive-my-account-orders-and-account-details",
+  "demo-eightyfive/order-complete.html": "t-store-eightyfive-order-complete-market-confirmation-with-reward"
+ }
+}

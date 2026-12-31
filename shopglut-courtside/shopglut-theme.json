@@ -1,0 +1,394 @@
+{
+ "format": 1,
+ "id": "store-fiftynine",
+ "name": "Courtside",
+ "slug": "shopglut-courtside",
+ "tier": "free",
+ "style": {
+  "accent": "#16a34a",
+  "hf": "Schibsted Grotesk",
+  "bf": "Inter",
+  "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+ },
+ "body_class": [
+  "cs-shadow",
+  "hs-box"
+ ],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap",
+  "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card\" data-in=\"tennis\"><div class=\"media\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\"><a href=\"{{url}}\" class=\"mlink\" aria-label=\"{{name}}\"></a><a class=\"quick\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i> Add</a></div><div class=\"cinf\"><div class=\"cmeta\"><span class=\"cat\">{{cat}}</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"cfoot\"><p class=\"price\">{{price}}</p><a class=\"cadd\" href=\"{{add}}\" aria-label=\"Add\" rel=\"nofollow\"><i class=\"fas fa-bag-shopping\"></i><span class=\"t\">Add</span></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#16a34a",
+  "bg": "#f7f9f4",
+  "ink": "#0b1f14",
+  "hf": "Schibsted Grotesk",
+  "bf": "Inter"
+ },
+ "designs": [
+  {
+   "id": "t-store-fiftynine-product-classic-gallery-with-boxed-tabs",
+   "kind": "product",
+   "tier": "free",
+   "title": "Courtside: Classic gallery with boxed tabs",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "themes/demo-fiftynine/product-03.html",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "boxed",
+    "card": "button",
+    "blocks": [
+     "meta"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-fiftynine-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Courtside: Free delivery meter cart",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "themes/demo-fiftynine/cart-02.html",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fiftynine-cart-steps-table-and-totals",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Courtside: Steps, table and totals",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "themes/demo-fiftynine/cart-03.html",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "below": [
+     "perks",
+     "cross"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-fiftynine-checkout-soft-title-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Courtside: Soft title checkout",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "themes/demo-fiftynine/checkout-02.html",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "soft",
+    "layout": "side",
+    "secstyle": "flat",
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fiftynine-checkout-notices-billing-and-order-box",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Courtside: Notices, billing and order box",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "themes/demo-fiftynine/checkout-03.html",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login",
+     "code"
+    ],
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-fiftynine-my-account-dark-order-history",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Courtside: Dark order history",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "themes/demo-fiftynine/my-account-03.html",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "dash": [
+     "orders",
+     "track"
+    ],
+    "layout": "top"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fiftynine-order-complete-dark-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Courtside: Dark receipt",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "themes/demo-fiftynine/order-complete-02.html",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "hero": "card",
+    "strip": "tint",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-fiftynine-order-complete-details-with-address-column",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Courtside: Details with address column",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "themes/demo-fiftynine/order-complete-03.html",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  },
+  {
+   "id": "t-store-fiftynine-shop-left-filters-three-columns",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Courtside: Left filters, three columns",
+   "theme": {
+    "id": "store-fiftynine",
+    "name": "Courtside"
+   },
+   "preview": "",
+   "style": {
+    "accent": "#16a34a",
+    "hf": "Schibsted Grotesk",
+    "bf": "Inter",
+    "fonts": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "side": "left",
+    "sidestyle": "soft",
+    "filters": [
+     "cats",
+     "price",
+     "rating"
+    ],
+    "card": "button",
+    "cols": 3
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-fiftynine/product-03.html": "t-store-fiftynine-product-classic-gallery-with-boxed-tabs",
+  "themes/demo-fiftynine/cart-02.html": "t-store-fiftynine-cart-free-delivery-meter-cart",
+  "themes/demo-fiftynine/cart-03.html": "t-store-fiftynine-cart-steps-table-and-totals",
+  "themes/demo-fiftynine/checkout-02.html": "t-store-fiftynine-checkout-soft-title-checkout",
+  "themes/demo-fiftynine/checkout-03.html": "t-store-fiftynine-checkout-notices-billing-and-order-box",
+  "themes/demo-fiftynine/my-account-03.html": "t-store-fiftynine-my-account-dark-order-history",
+  "themes/demo-fiftynine/order-complete-02.html": "t-store-fiftynine-order-complete-dark-receipt",
+  "themes/demo-fiftynine/order-complete-03.html": "t-store-fiftynine-order-complete-details-with-address-column",
+  "demo-fiftynine/shop.html": "t-store-fiftynine-shop-left-filters-three-columns",
+  "demo-fiftynine/shop-list.html": "t-store-fiftynine-shop-left-filters-three-columns",
+  "demo-fiftynine/shop-full-width.html": "t-store-fiftynine-shop-left-filters-three-columns",
+  "demo-fiftynine/product-detail.html": "t-store-fiftynine-product-classic-gallery-with-boxed-tabs",
+  "demo-fiftynine/product-variable.html": "t-store-fiftynine-product-classic-gallery-with-boxed-tabs",
+  "demo-fiftynine/cart.html": "t-store-fiftynine-cart-free-delivery-meter-cart",
+  "demo-fiftynine/checkout.html": "t-store-fiftynine-checkout-soft-title-checkout",
+  "demo-fiftynine/my-account.html": "t-store-fiftynine-my-account-dark-order-history",
+  "demo-fiftynine/account-dashboard.html": "t-store-fiftynine-my-account-dark-order-history",
+  "demo-fiftynine/order-complete.html": "t-store-fiftynine-order-complete-dark-receipt"
+ }
+}
