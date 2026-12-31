@@ -1,0 +1,449 @@
+{
+ "format": 1,
+ "id": "store-onehundredtwo",
+ "name": "Prodhania Agro Garden",
+ "slug": "shopglut-prodhania-agro-garden",
+ "tier": "free",
+ "style": {
+  "accent": "#789f45",
+  "hf": "Noto Sans",
+  "bf": "Noto Sans",
+  "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+ },
+ "body_class": [],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+ ],
+ "grids": [
+  {
+   "count": 8,
+   "card": "<article class=\"card c-green\" data-cat=\"grape\"><div class=\"c-media\"><a href=\"{{url}}\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\" style=\"width:100%;height:100%;object-fit:cover\"></a></div><div class=\"c-body\"><div class=\"c-meta\"><span>Grape · Seedless</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"c-foot\"><div class=\"price\">{{price}}</div><a class=\"add\" href=\"{{add}}\" aria-label=\"Add to cart\" rel=\"nofollow\"><svg><use href=\"#i-cart\"></use></svg></a></div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#b6f36b",
+  "bg": "#0b1410",
+  "ink": "#e8f1ea",
+  "hf": "Noto Sans",
+  "bf": "Noto Sans"
+ },
+ "designs": [
+  {
+   "id": "t-store-onehundredtwo-shop-overlay-list-view",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Overlay list view",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/shop-03.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "side": "left",
+    "sidestyle": "cards",
+    "filters": [
+     "cats",
+     "price",
+     "checks",
+     "rating"
+    ],
+    "grid": "list",
+    "card": "overlay"
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/product-02.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-product-full-option-store-product",
+   "kind": "product",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Full option store product",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/product-03.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "centre",
+    "card": "centre",
+    "mid": [
+     "wrap"
+    ],
+    "end": [
+     "postcode",
+     "share"
+    ],
+    "blocks": [
+     "meta",
+     "trust"
+    ],
+    "below": [
+     "bundle",
+     "related",
+     "recent"
+    ],
+    "stickybar": true
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "sticky_bar",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Free delivery meter cart",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/cart-02.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-cart-stacked-totals-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Stacked totals cart",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/cart-03.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "layout": "stacked",
+    "items": "table",
+    "sumstyle": "tint",
+    "card": "overlay"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-checkout-tinted-panels-numbered",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Tinted panels, numbered",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/checkout-02.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "side",
+    "secstyle": "tint",
+    "numbered": true,
+    "sumstyle": "tint",
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-checkout-compact-single-column",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Compact single column",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/checkout-03.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "steps": "pill",
+    "layout": "single",
+    "secstyle": "tint",
+    "compact": true,
+    "sections": [
+     "contact",
+     "address",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-my-account-single-login-card",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Single login card",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/my-account-03.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "auth": "centre-login"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-order-complete-centred-receipt",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Centred receipt",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/order-complete-02.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "centred",
+    "main": [
+     "details",
+     "buttons"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredtwo-order-complete-inline-thank-you-bar",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Prodhania Agro Garden: Inline thank-you bar",
+   "theme": {
+    "id": "store-onehundredtwo",
+    "name": "Prodhania Agro Garden"
+   },
+   "preview": "themes/demo-onehundredtwo/order-complete-03.html",
+   "style": {
+    "accent": "#789f45",
+    "hf": "Noto Sans",
+    "bf": "Noto Sans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "hero": "inline",
+    "strip": "tint",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "summary",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-onehundredtwo/shop-03.html": "t-store-onehundredtwo-shop-overlay-list-view",
+  "themes/demo-onehundredtwo/product-02.html": "t-store-onehundredtwo-product-dark-jewellery-spotlight",
+  "themes/demo-onehundredtwo/product-03.html": "t-store-onehundredtwo-product-full-option-store-product",
+  "themes/demo-onehundredtwo/cart-02.html": "t-store-onehundredtwo-cart-free-delivery-meter-cart",
+  "themes/demo-onehundredtwo/cart-03.html": "t-store-onehundredtwo-cart-stacked-totals-cart",
+  "themes/demo-onehundredtwo/checkout-02.html": "t-store-onehundredtwo-checkout-tinted-panels-numbered",
+  "themes/demo-onehundredtwo/checkout-03.html": "t-store-onehundredtwo-checkout-compact-single-column",
+  "themes/demo-onehundredtwo/my-account-03.html": "t-store-onehundredtwo-my-account-single-login-card",
+  "themes/demo-onehundredtwo/order-complete-02.html": "t-store-onehundredtwo-order-complete-centred-receipt",
+  "themes/demo-onehundredtwo/order-complete-03.html": "t-store-onehundredtwo-order-complete-inline-thank-you-bar",
+  "demo-onehundredtwo/shop.html": "t-store-onehundredtwo-shop-overlay-list-view",
+  "demo-onehundredtwo/product-category.html": "t-store-onehundredtwo-shop-overlay-list-view",
+  "demo-onehundredtwo/product-detail.html": "t-store-onehundredtwo-product-dark-jewellery-spotlight",
+  "demo-onehundredtwo/cart.html": "t-store-onehundredtwo-cart-free-delivery-meter-cart",
+  "demo-onehundredtwo/checkout.html": "t-store-onehundredtwo-checkout-tinted-panels-numbered",
+  "demo-onehundredtwo/my-account.html": "t-store-onehundredtwo-my-account-single-login-card",
+  "demo-onehundredtwo/account-dashboard.html": "t-store-onehundredtwo-my-account-single-login-card",
+  "demo-onehundredtwo/order-complete.html": "t-store-onehundredtwo-order-complete-centred-receipt"
+ }
+}

@@ -1,0 +1,465 @@
+{
+ "format": 1,
+ "id": "store-onehundredfour",
+ "name": "Prodhania Agro Fruit Shop",
+ "slug": "shopglut-prodhania-agro-fruit-shop",
+ "tier": "free",
+ "style": {
+  "accent": "#0b3b2c",
+  "hf": "Noto Serif",
+  "bf": "Hind",
+  "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+ },
+ "body_class": [],
+ "sheets": [
+  "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+ ],
+ "grids": [
+  {
+   "count": 4,
+   "card": "<article class=\"fcard\"><span class=\"off\">-18%</span><div class=\"f-art t-green\"><a href=\"{{url}}\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\" style=\"width:100%;height:100%;object-fit:cover\"></a></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"price\">{{price}}</div><div class=\"stock\"><i style=\"width:72%\"></i></div><div class=\"f-foot\"><a class=\"add f-add\" href=\"{{add}}\" aria-label=\"+\" rel=\"nofollow\">+</a></div></article>"
+  },
+  {
+   "count": 8,
+   "card": "<article class=\"card\" data-cat=\"grape\"><div class=\"c-media t-green\"><a href=\"{{url}}\"><img src=\"{{img}}\" alt=\"{{name}}\" loading=\"lazy\" style=\"width:100%;height:100%;object-fit:cover\"></a></div><div class=\"c-body\"><div class=\"c-meta\"><span>Grape · Seedless</span></div><h3><a href=\"{{url}}\">{{name}}</a></h3><div class=\"price\">{{price}}</div></div></article>"
+  }
+ ],
+ "colors": {
+  "accent": "#0b3b2c",
+  "bg": "#f7f5ef",
+  "ink": "#18231f",
+  "hf": "Noto Serif",
+  "bf": "Hind"
+ },
+ "designs": [
+  {
+   "id": "t-store-onehundredfour-shop-overlay-list-view",
+   "kind": "shop",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Overlay list view",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/shop-03.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "split",
+    "side": "left",
+    "sidestyle": "cards",
+    "filters": [
+     "cats",
+     "price",
+     "checks",
+     "rating"
+    ],
+    "grid": "list",
+    "card": "overlay"
+   },
+   "slots": [
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "brand_header",
+    "filters",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-product-dark-jewellery-spotlight",
+   "kind": "product",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Dark jewellery spotlight",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/product-02.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "bottom",
+    "tabs": "underline",
+    "card": "framed",
+    "blocks": [
+     "meta"
+    ],
+    "below": [
+     "related5"
+    ]
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-product-full-option-store-product",
+   "kind": "product",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Full option store product",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/product-03.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "crumbs",
+    "layout": "two",
+    "gallery": "left",
+    "tabs": "centre",
+    "card": "centre",
+    "mid": [
+     "wrap"
+    ],
+    "end": [
+     "postcode",
+     "share"
+    ],
+    "blocks": [
+     "meta",
+     "trust"
+    ],
+    "below": [
+     "bundle",
+     "related",
+     "recent"
+    ],
+    "stickybar": true
+   },
+   "slots": [
+    "wishlist",
+    "compare",
+    "badges",
+    "size_chart",
+    "urgency",
+    "video",
+    "file_preview",
+    "brands",
+    "swatches",
+    "tabs",
+    "qa",
+    "reviews",
+    "bought_together",
+    "sticky_bar",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "custom_fields",
+    "card_custom_fields"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-cart-steps-table-and-totals",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Steps, table and totals",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/cart-02.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "below": [
+     "perks",
+     "cross"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-cart-free-delivery-meter-cart",
+   "kind": "cart",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Free delivery meter cart",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/cart-03.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "items": "table",
+    "before": [
+     "freebar"
+    ],
+    "card": "button"
+   },
+   "slots": [
+    "coupon",
+    "free_shipping",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges",
+    "wishlist"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-checkout-notices-billing-and-order-box",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Notices, billing and order box",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/checkout-02.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login",
+     "code"
+    ],
+    "sections": [
+     "address",
+     "notes",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-checkout-four-part-checkout",
+   "kind": "checkout",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Four-part checkout",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/checkout-03.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "layout": "side",
+    "before": [
+     "login"
+    ],
+    "sections": [
+     "contact",
+     "address",
+     "shipping",
+     "payment"
+    ]
+   },
+   "slots": [
+    "checkout_fields",
+    "order_bump",
+    "coupon"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-my-account-login-and-register-cards",
+   "kind": "my-account",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Login and register cards",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/my-account-03.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "auth": "two-cards"
+   },
+   "slots": [
+    "login",
+    "wishlist",
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-order-complete-details-with-address-column",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Details with address column",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/order-complete-02.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "boxed",
+    "layout": "two",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ]
+   },
+   "slots": [
+    "order_tracking"
+   ]
+  },
+  {
+   "id": "t-store-onehundredfour-order-complete-address-column-first",
+   "kind": "order-complete",
+   "tier": "free",
+   "title": "Prodhania Agro Fruit Shop: Address column first",
+   "theme": {
+    "id": "store-onehundredfour",
+    "name": "Prodhania Agro Fruit Shop"
+   },
+   "preview": "themes/demo-onehundredfour/order-complete-03.html",
+   "style": {
+    "accent": "#0b3b2c",
+    "hf": "Noto Serif",
+    "bf": "Hind",
+    "fonts": "https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap"
+   },
+   "recipe": {
+    "title": "centre",
+    "steps": "line",
+    "hero": "centre",
+    "strip": "tint",
+    "layout": "two-rev",
+    "main": [
+     "details"
+    ],
+    "aside": [
+     "addresses",
+     "next"
+    ],
+    "below": [
+     "cross"
+    ],
+    "card": "centre"
+   },
+   "slots": [
+    "order_tracking",
+    "cross_sells",
+    "card_wishlist",
+    "card_quick_view",
+    "card_compare",
+    "card_file_preview",
+    "card_badges"
+   ]
+  }
+ ],
+ "versions": {
+  "themes/demo-onehundredfour/shop-03.html": "t-store-onehundredfour-shop-overlay-list-view",
+  "themes/demo-onehundredfour/product-02.html": "t-store-onehundredfour-product-dark-jewellery-spotlight",
+  "themes/demo-onehundredfour/product-03.html": "t-store-onehundredfour-product-full-option-store-product",
+  "themes/demo-onehundredfour/cart-02.html": "t-store-onehundredfour-cart-steps-table-and-totals",
+  "themes/demo-onehundredfour/cart-03.html": "t-store-onehundredfour-cart-free-delivery-meter-cart",
+  "themes/demo-onehundredfour/checkout-02.html": "t-store-onehundredfour-checkout-notices-billing-and-order-box",
+  "themes/demo-onehundredfour/checkout-03.html": "t-store-onehundredfour-checkout-four-part-checkout",
+  "themes/demo-onehundredfour/my-account-03.html": "t-store-onehundredfour-my-account-login-and-register-cards",
+  "themes/demo-onehundredfour/order-complete-02.html": "t-store-onehundredfour-order-complete-details-with-address-column",
+  "themes/demo-onehundredfour/order-complete-03.html": "t-store-onehundredfour-order-complete-address-column-first",
+  "demo-onehundredfour/shop.html": "t-store-onehundredfour-shop-overlay-list-view",
+  "demo-onehundredfour/product-category.html": "t-store-onehundredfour-shop-overlay-list-view",
+  "demo-onehundredfour/product-detail.html": "t-store-onehundredfour-product-dark-jewellery-spotlight",
+  "demo-onehundredfour/cart.html": "t-store-onehundredfour-cart-steps-table-and-totals",
+  "demo-onehundredfour/checkout.html": "t-store-onehundredfour-checkout-notices-billing-and-order-box",
+  "demo-onehundredfour/my-account.html": "t-store-onehundredfour-my-account-login-and-register-cards",
+  "demo-onehundredfour/account-dashboard.html": "t-store-onehundredfour-my-account-login-and-register-cards",
+  "demo-onehundredfour/order-complete.html": "t-store-onehundredfour-order-complete-details-with-address-column"
+ }
+}

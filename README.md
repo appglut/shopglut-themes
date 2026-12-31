@@ -44,6 +44,9 @@ Download a zip from [Releases](https://github.com/appglut/shopglut-themes/releas
 - shopglut-pharmaplus
 - shopglut-pixelforge
 - shopglut-plannerly
+- shopglut-prodhania-agro-fruit-shop
+- shopglut-prodhania-agro-garden
+- shopglut-prodhania-agro-saplings
 - shopglut-ritual
 - shopglut-ros
 - shopglut-smokehouse
